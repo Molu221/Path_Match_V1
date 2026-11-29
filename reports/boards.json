@@ -1,242 +1,349 @@
 {
- "at": "2026-11-22T17:25:28.638Z",
+ "at": "2026-11-29T18:16:20.472Z",
  "checked": 300,
- "found": 20,
+ "found": 39,
  "hits": {
-  "Jobgether": {
-   "lever": [
+  "Empire Roofing": {
+   "bamboohr": [
     {
-     "slug": "jobgether",
-     "montrealJobs": 315,
-     "company": "Jobgether",
+     "slug": "empireroofing",
+     "montrealJobs": 5,
+     "company": "Empireroofing",
      "sample": [
-      "Account Executive (Canada / Canada)",
-      "Account Executive, Mobility, SMB (Canada / Canada)",
-      "Account Manager - Cranial, Spine and Enabling Technologies (Canada / Canada)"
+      "Commercial Flat Roofer (Windsor) (Windsor, Ontario)",
+      "Commercial Flat Roofer (GTA) (Georgetown, Ontario)",
+      "Sheet Metal Roof Installer (GTA) (Georgetown, Ontario)"
      ]
     }
    ]
   },
-  "Best Version Media": {
+  "HelloFresh": {
    "greenhouse": [
     {
-     "slug": "bestversionmedia",
+     "slug": "hellofresh",
      "montrealJobs": 78,
-     "company": "Best Version Media",
+     "company": "HelloFresh",
      "sample": [
-      "Advertising Sales Representative (Edmonton, Alberta, Canada)",
-      "Advertising Sales Representative (Barrie, Ontario, Canada)",
-      "Advertising Sales Representative (Kitchener, Ontario, Canada)"
+      "Associate Manager, New Concepts (Product Development) (Toronto, Ontario, Canada)",
+      "Associate Strategy Manager, Produce Execution (Toronto, Ontario, Canada)",
+      "Backend Engineer, Consumer (Toronto, Ontario, Canada)"
      ]
     }
    ]
   },
-  "Eurofins Canada BioPharma": {
+  "J M Group Inc": {
    "smartrecruiters": [
     {
-     "slug": "eurofins",
-     "montrealJobs": 61,
-     "company": "Eurofins",
+     "slug": "jmgroupinc",
+     "montrealJobs": 4,
+     "company": "J&M Group Inc",
      "sample": [
-      "Manager, Drug Product Operations & Engineering - Eurofins CDMO Alphora, Inc. (Mississauga, ON, ca)",
-      "Senior Formulation Scientist (Drug Product) - Eurofins CDMO Alphora, Inc. (Mississauga, ON, ca)",
-      "Formulation Chemist (Drug Product) - Eurofins CDMO Alphora, Inc. (Mississauga, ON, ca)"
+      "Azure Developer (Toronto, ON, ca)",
+      "Java Developer-Kafka (Toronto, ON, ca)",
+      "Mule Solution Architect (Brampton, ON, ca)"
      ]
     }
    ]
   },
-  "Alliance Maintenance Ltd.": {
-   "greenhouse": [
-    {
-     "slug": "alliance",
-     "montrealJobs": 2,
-     "company": "Alliance",
-     "sample": [
-      "Director of Operations (Ontario, Canada)",
-      "Warehouse Associate (Ontario, Canada)"
-     ]
-    }
-   ],
-   "breezy": [
-    {
-     "slug": "alliance-maintenance-ltd",
-     "montrealJobs": 6,
-     "company": "Alliance Maintenance Ltd.",
-     "sample": [
-      "Building Cleaner (Vancouver, BC)",
-      "Building Cleaner (Vancouver, BC)",
-      "Building Manager (Vancouver, BC)"
-     ]
-    }
-   ]
-  },
-  "Technica Mining": {
-   "breezy": [
-    {
-     "slug": "technica-mining",
-     "montrealJobs": 27,
-     "company": "Technica Mining",
-     "sample": [
-      "Accounting Clerk (Sudbury, ON)",
-      "Construction Miner (Timmins, ON)",
-      "Coordonnateur(trice) de Projet (Abitibi-Témiscamingue, QC)"
-     ]
-    }
-   ]
-  },
-  "EQ Bank": {
-   "lever": [
-    {
-     "slug": "eqbank",
-     "montrealJobs": 81,
-     "company": "Eqbank",
-     "sample": [
-      "Account Manager, Special Accounts Management Unit (Toronto / Toronto)",
-      "AI Solutions Engineer, Technology Workplace Services (Toronto / Toronto)",
-      "Associate Director, Direct-to-Consumer (Toronto / Toronto)"
-     ]
-    }
-   ]
-  },
-  "Armstrong Fluid Technology": {
+  "McDonald's Restaurants": {
    "bamboohr": [
     {
-     "slug": "armstrongfluidtechnology",
-     "montrealJobs": 65,
-     "company": "Armstrongfluidtechnology",
-     "sample": [
-      "Offering Manager, Modular Performance Systems (Toronto, Ontario)",
-      "Program Manager - Strategic Marketing (Toronto, Ontario)",
-      "Armstrong Graduate Development Program – Operations & Supply Chain Stream (Toronto, Ontario)"
-     ]
-    }
-   ]
-  },
-  "Jetson Home": {
-   "greenhouse": [
-    {
-     "slug": "jetsonhome",
-     "montrealJobs": 19,
-     "company": "Jetson Home",
-     "sample": [
-      "AI Engineer (Kitchener, ON)",
-      "Community and Social Media Manager (North Vancouver, BC)",
-      "Customer Success Representative (North Vancouver, BC)"
-     ]
-    }
-   ]
-  },
-  "Kepler Academy": {
-   "lever": [
-    {
-     "slug": "kepler",
-     "montrealJobs": 12,
-     "company": "Kepler",
-     "sample": [
-      "Assembly Technician (Toronto, Ontario / Toronto, Ontario)",
-      "Director of Product - Platform, Payload & Services (United States / United States / United Kingdom / Germany / Canada)",
-      "Electrical Design Automation Engineer (Toronto, Ontario / Toronto, Ontario)"
-     ]
-    }
-   ]
-  },
-  "Amazing Danzel Renovations and Cleaning Services Limited": {
-   "bamboohr": [
-    {
-     "slug": "amazing",
+     "slug": "mcdonalds",
      "montrealJobs": 1,
-     "company": "Amazing",
+     "company": "Mcdonalds",
      "sample": [
-      "Video Editor / Camera Operator (150 Mile House, British Columbia)"
+      "Marketing Manager (Vancouver, British Columbia)"
      ]
     }
    ]
   },
-  "Andrews Senior Care": {
-   "breezy": [
+  "Poulet Rouge": {
+   "bamboohr": [
     {
-     "slug": "andrews-senior-care",
-     "montrealJobs": 19,
-     "company": "Andrews Senior Care",
+     "slug": "pouletrouge",
+     "montrealJobs": 1,
+     "company": "Pouletrouge",
      "sample": [
-      "Activities Coordinator (Andrews of Parkhill 216 Schurman Ave, Summerside, PE)",
-      "Care Supervisor (Part Time) (Andrews of Parkhill 216 Schurman Ave, Summerside, PE)",
-      "Care Supervisor, Certified (Full Time) (Andrews of Charlottetown 73 Malpeque Rd, Charlottetown, PE)"
+      "Academy Manager  (Mississauga, Ontario)"
      ]
     }
    ]
   },
-  "Blend360": {
+  "Take-Two Interactive Software, Inc.": {
+   "greenhouse": [
+    {
+     "slug": "taketwo",
+     "montrealJobs": 9,
+     "company": "Take-Two Interactive Software, Inc.",
+     "sample": [
+      "Business Intelligence Developer (Toronto, Ontario, Canada)",
+      "Employee Relations Specialist (Toronto, Ontario, Canada)",
+      "Global Immigration Operations Manager (New York, NY, USA; Toronto, Ontario, Canada)"
+     ]
+    }
+   ]
+  },
+  "Varicent": {
+   "greenhouse": [
+    {
+     "slug": "varicent",
+     "montrealJobs": 22,
+     "company": "Varicent ",
+     "sample": [
+      "Customer Education Trainer (Virtual, SaaS) (Toronto, Canada)",
+      "Director, Deal Desk (Vancouver, Canada)",
+      "Director, Deal Desk & Pricing Strategy (Toronto, Canada)"
+     ]
+    }
+   ]
+  },
+  "Farm Boy Inc.": {
    "smartrecruiters": [
     {
-     "slug": "blend360",
-     "montrealJobs": 3,
-     "company": "Blend360",
+     "slug": "farmboyinc",
+     "montrealJobs": 212,
+     "company": "Farm Boy Inc.",
      "sample": [
-      "Manager of Media Performance, Paid Search (Toronto, ON, ca)",
-      "Manager, Paid Media Strategy (Toronto, ON, ca)",
-      "AI and Data Engineer (Edmonton, AB, ca)"
+      "Customer Service Representative (Mississauga, ON, ca)",
+      "Customer Service Representative (Ottawa, ON, ca)",
+      "Customer Service Representative (Ottawa, ON, ca)"
      ]
     }
    ]
   },
-  "Capco": {
+  "Green First Forest Products": {
+   "bamboohr": [
+    {
+     "slug": "green",
+     "montrealJobs": 1,
+     "company": "Green",
+     "sample": [
+      "Financial Analyst (Ottawa, Ontario)"
+     ]
+    }
+   ]
+  },
+  "GeoSpectrum Technologies": {
+   "bamboohr": [
+    {
+     "slug": "geospectrum",
+     "montrealJobs": 33,
+     "company": "Geospectrum",
+     "sample": [
+      "Senior Project Accountant (Dartmouth, Nova Scotia)",
+      "Software Developer (Port Coquitlam, British Columbia)",
+      "Manufacturing Technician (Peterborough, Ontario)"
+     ]
+    }
+   ]
+  },
+  "Canadian Helicopters": {
+   "smartrecruiters": [
+    {
+     "slug": "canadianhelicopters",
+     "montrealJobs": 34,
+     "company": "Canadian Helicopters",
+     "sample": [
+      "Coordonnateur·trice des services techniques  (Les Cèdres, QC, ca)",
+      "Technical Services Coordinator  (Les Cèdres, QC, ca)",
+      "Préparateur de commandes (Les Cèdres, QC, ca)"
+     ]
+    }
+   ]
+  },
+  "PERGOLUX": {
+   "ashby": [
+    {
+     "slug": "pergolux",
+     "montrealJobs": 9,
+     "company": "Pergolux",
+     "sample": [
+      "Head of Performance Marketing (Vancouver Office)",
+      "Head of Sales (Vancouver Office)",
+      "Customer Experience Specialist – Reviews & Social Care (Vancouver Office)"
+     ]
+    }
+   ]
+  },
+  "1-800-Got-Junk?": {
    "greenhouse": [
     {
-     "slug": "capco",
-     "montrealJobs": 39,
-     "company": "Capco",
+     "slug": "1800gotjunk",
+     "montrealJobs": 4,
+     "company": "1-800-GOT-JUNK?",
      "sample": [
-      "AI Engineer – Corporate Actions & Asset Servicing (Canada - Toronto)",
-      "AI Engineer – Generative AI & Agentic Systems (Canada - Toronto)",
-      "AI Engineer – Market Surveillance (Canada - Toronto)"
+      "Customer Service & General Labour (Calgary, AB)",
+      "Junk Removal and Customer Service (Burnaby, BC)",
+      "Junk Removal Specialist (Victoria, BC)"
      ]
     }
    ]
   },
-  "Brand Momentum": {
-   "breezy": [
+  "Acden": {
+   "teamtailor": [
     {
-     "slug": "brandmomentum",
-     "montrealJobs": 128,
-     "company": "Brand Momentum",
+     "slug": "acden",
+     "montrealJobs": 8,
+     "company": "Acden",
      "sample": [
-      "Ambassadeur des ventes (Laval, QC)",
-      "Ambassadeur des ventes (Montréal, QC)",
-      "Ambassadeur des ventes (Québec, QC)"
+      "Heavy Equipment Technician - Field Service (Fort McMurray)",
+      "Senior Marketing & Communications Advisor (Fort McMurray)",
+      "Automotive Service Technician (Fort McMurray)"
      ]
     }
    ]
   },
-  "Coalition, Inc.": {
-   "greenhouse": [
+  "Airwallex": {
+   "ashby": [
     {
-     "slug": "coalition",
+     "slug": "airwallex",
      "montrealJobs": 11,
-     "company": "Coalition, Inc.",
+     "company": "Airwallex",
      "sample": [
-      "Claims Operations Associate (Any location, Canada)",
-      "Complex Cyber Claim Specialist (Any location, Canada)",
-      "Senior Data Scientist (Any location, Canada)"
+      "Head of SME & Growth, Canada (CA - Toronto)",
+      "Sales Development Representative, SME & Growth (CA - Toronto)",
+      "Senior Technical Account Manager (CA - Toronto)"
      ]
     }
    ]
   },
-  "City of Campbell River": {
+  "SGS": {
    "smartrecruiters": [
     {
-     "slug": "cityofcampbellriver",
-     "montrealJobs": 7,
-     "company": "City of Campbell River",
+     "slug": "sgs",
+     "montrealJobs": 166,
+     "company": "SGS",
      "sample": [
-      "Capital Projects Manager - (26-080) External Closes Dec 13/26 (Campbell River, British Columbia, ca)",
-      "Victim Services Case Worker - Term Contract (26-076-2) - External Closes Dec 8/26 (Campbell River, British Columbia, ca)",
-      "Human Resources Coordinator - (26-060-3) - External Closes Dec 8/26 (Campbell River, British Columbia, ca)"
+      "Material Coordinator – Mainline Optimization Project (MOP) (Calgary, AB, ca)",
+      "Construction Manager - Mainline Optimization Project  (Calgary, AB, ca)",
+      "Sample Preparation Technician (General Labourer)  (Red Lake, ON, ca)"
      ]
     }
    ]
   },
-  "College of the Rockies": {
+  "Ataccama": {
+   "lever": [
+    {
+     "slug": "ataccama",
+     "montrealJobs": 5,
+     "company": "Ataccama",
+     "sample": [
+      "Manager, Global Strategic Partnerships (Toronto, Ontario / Toronto, Ontario)",
+      "Platform Consultant (Calgary, Alberta / Calgary, Alberta)",
+      "Platform Consultant (Vancouver / Vancouver)"
+     ]
+    }
+   ]
+  },
+  "Ayming": {
+   "smartrecruiters": [
+    {
+     "slug": "ayming",
+     "montrealJobs": 11,
+     "company": "Ayming",
+     "sample": [
+      "Futures Opportunités: Consultant(e) en RS&DE (Montréal, QC, ca)",
+      "Future Opportunities: SR&ED Consultant (Toronto, ON, ca)",
+      "Senior Government Funding Consultant (Montréal, QC, ca)"
+     ]
+    }
+   ]
+  },
+  "AccorHotel": {
+   "smartrecruiters": [
+    {
+     "slug": "accorhotel",
+     "montrealJobs": 268,
+     "company": "AccorHotel",
+     "sample": [
+      "Assistant General Manager, Reign Restaurant & Monogram (Toronto, ON, ca)",
+      "Fairmont Gold Pantry Attendant (Part-Time) (Toronto, ON, ca)",
+      "Confederation Lounge Server (Full Time) (Edmonton, AB, ca)"
+     ]
+    }
+   ]
+  },
+  "BESTECH": {
+   "bamboohr": [
+    {
+     "slug": "bestech",
+     "montrealJobs": 6,
+     "company": "Bestech",
+     "sample": [
+      "Electrical EIT (Engineering Intern) (Greater Sudbury, Ontario)",
+      "Electrical Engineer (Owen Sound, Ontario)",
+      "Intermediate Electrical Technologist (Owen Sound, Ontario)"
+     ]
+    }
+   ]
+  },
+  "Brantford Police Service": {
+   "bamboohr": [
+    {
+     "slug": "brantfordpoliceservice",
+     "montrealJobs": 9,
+     "company": "Brantfordpoliceservice",
+     "sample": [
+      "Experienced Officers (Brantford, Ontario)",
+      "Experienced Part-Time Officers (Brantford, Ontario)",
+      "Sworn Constable  (Brantford, Ontario)"
+     ]
+    }
+   ]
+  },
+  "Burger King": {
+   "bamboohr": [
+    {
+     "slug": "burgerking",
+     "montrealJobs": 1,
+     "company": "Burgerking",
+     "sample": [
+      "Marketing Manager (Vancouver, British Columbia)"
+     ]
+    }
+   ]
+  },
+  "Calgary landscape": {
+   "bamboohr": [
+    {
+     "slug": "calgary",
+     "montrealJobs": 3,
+     "company": "Calgary",
+     "sample": [
+      "Senior Data Warehouse Developer (Calgary, Alberta)",
+      "System Planner (Calgary, Alberta)",
+      "Homeless Management Information Support Specialist  (Calgary, Alberta)"
+     ]
+    }
+   ]
+  },
+  "Capital Infrastructure Group Inc.": {
+   "lever": [
+    {
+     "slug": "capital",
+     "montrealJobs": 1,
+     "company": "Capital",
+     "sample": [
+      "Director (Ontario / Ontario)"
+     ]
+    }
+   ]
+  },
+  "Canoco": {
+   "bamboohr": [
+    {
+     "slug": "canoco",
+     "montrealJobs": 9,
+     "company": "Canoco",
+     "sample": [
+      "Journeyman Pipefitters - Fabrication Shop (Fort Saskatchewan, Alberta)",
+      "Journeyman Welders - Shop (Fort Saskatchewan, Alberta)",
+      "Civil Estimator  (Fort Saskatchewan, Alberta)"
+     ]
+    }
+   ]
+  },
+  "Collège Ahuntsic": {
    "bamboohr": [
     {
      "slug": "college",
@@ -248,82 +355,234 @@
     }
    ]
   },
-  "Cima2": {
-   "smartrecruiters": [
-    {
-     "slug": "cima2",
-     "montrealJobs": 245,
-     "company": "CIMA+",
-     "sample": [
-      "Intermediate Industrial Electrical Engineer (Edmonton, Alberta, ca)",
-      "Intermediate Industrial Electrical Engineer (Calgary, Alberta, ca)",
-      "Intermediate Industrial Electrical Engineer (Kelowna, British Columbia, ca)"
-     ]
-    }
-   ]
-  },
-  "joinpogo": {
+  "Directive": {
    "ashby": [
     {
-     "slug": "joinpogo",
-     "montrealJobs": 11,
-     "company": "Joinpogo",
+     "slug": "directive",
+     "montrealJobs": 30,
+     "company": "Directive",
      "sample": [
-      "Engagement Manager (United States/Canada)",
-      "Demand Gen Marketer (Future Openings) (United States/Canada)",
-      "GTM Engineer (United States/Canada)"
+      "GEO & SEO Strategist (Remote Canada) (Remote - Canada / Calgary, AB / Ottawa, ON / Toronto, ON / Vancouver, BC / Montreal, QC)",
+      "AEO & SEO Strategist (Remote Canada) (Remote - Canada / Calgary, AB / Ottawa, ON / Toronto, ON / Vancouver, BC / Montreal, QC)",
+      "Paid Social Manager (Remote Canada)-Future Opening (Remote - Canada / Calgary, AB / Ottawa, ON / Toronto, ON / Vancouver, BC / Montreal, QC)"
      ]
     }
    ]
   },
-  "ISAAC Instruments": {
+  "Distribution stox": {
    "smartrecruiters": [
     {
-     "slug": "isaacinstruments",
-     "montrealJobs": 10,
-     "company": "ISAAC Instruments",
+     "slug": "distributionstox",
+     "montrealJobs": 1,
+     "company": "Distribution Stox",
      "sample": [
-      "Chef de la direction financière - Hybride (Saint-Bruno-de-Montarville, QC, ca)",
-      "Chief Financial Officer (CFO) - Hybrid (Saint-Bruno-de-Montarville, QC, ca)",
-      "Développeur DevOps - Hybride (Saint-Bruno-de-Montarville, QC, ca)"
+      "Agent(e) au service à la clientèle (Granby, QC, ca)"
+     ]
+    }
+   ]
+  },
+  "emergiTEL": {
+   "smartrecruiters": [
+    {
+     "slug": "emergitel",
+     "montrealJobs": 2,
+     "company": "Emergitel",
+     "sample": [
+      "NodeJs Developer (Brampton, ON, ca)",
+      "Fiber Planner/ Coordinator (Vancouver, BC, ca)"
+     ]
+    }
+   ]
+  },
+  "Encorp Pacific Canada": {
+   "bamboohr": [
+    {
+     "slug": "encorppacificcanada",
+     "montrealJobs": 3,
+     "company": "Encorppacificcanada",
+     "sample": [
+      "Senior Assistant Controller (Burnaby, British Columbia)",
+      "Human Resources Coordinator (Burnaby, British Columbia)",
+      "Part-Time Return-It Associate (Vancouver, British Columbia)"
+     ]
+    }
+   ]
+  },
+  "EviSmart": {
+   "greenhouse": [
+    {
+     "slug": "evismart",
+     "montrealJobs": 5,
+     "company": "Evismart",
+     "sample": [
+      "Clinical Account Manager (Vancouver, BC, Canada)",
+      "Junior Full Stack Engineer  (Vancouver, BC, Canada)",
+      "Senior Product Manager, Command Centers (Vancouver BC Canada)"
+     ]
+    }
+   ]
+  },
+  "Foodtastic": {
+   "bamboohr": [
+    {
+     "slug": "foodtastic",
+     "montrealJobs": 6,
+     "company": "Foodtastic",
+     "sample": [
+      "Graphiste  (Montreal, Quebec)",
+      "Gestionnaire principal - Planification et analyse financières (Montreal, Quebec)",
+      "Spécialiste marketing- Montreal (Montreal, Quebec)"
+     ]
+    }
+   ]
+  },
+  "Eurofins Canada Food testing": {
+   "smartrecruiters": [
+    {
+     "slug": "eurofins",
+     "montrealJobs": 63,
+     "company": "Eurofins",
+     "sample": [
+      "Analyst I (Microbiology) - Eurofins Experchem Laboratories, Inc. (Toronto, ON, ca)",
+      "Laboratory Technician (Micro) - Eurofins Experchem Laboratories, Inc. (Toronto, ON, ca)",
+      "Engineering Specialist - Drug Product - Eurofins CDMO Alphora, Inc. (Mississauga, ON, ca)"
+     ]
+    }
+   ]
+  },
+  "Human Concern International": {
+   "ashby": [
+    {
+     "slug": "human",
+     "montrealJobs": 1,
+     "company": "Human",
+     "sample": [
+      "Bot Detection Researcher (Canada)"
+     ]
+    }
+   ]
+  },
+  "Hoskin Group": {
+   "bamboohr": [
+    {
+     "slug": "hoskin",
+     "montrealJobs": 7,
+     "company": "Hoskin",
+     "sample": [
+      "Technical Sales Representative - Food & Beverage (Lachine, Quebec)",
+      "Rental Coordinator (Calgary, Alberta)",
+      "Shipper/ Receiver - Contract (Calgary, Alberta)"
+     ]
+    }
+   ]
+  },
+  "JYSK Canada": {
+   "smartrecruiters": [
+    {
+     "slug": "jyskcanada",
+     "montrealJobs": 51,
+     "company": "JYSK Canada",
+     "sample": [
+      "Operations Manager (London, ON, ca)",
+      "Operations Manager (St. Thomas, ON, ca)",
+      "Sales Colleague (Richmond, BC, ca)"
+     ]
+    }
+   ]
+  },
+  "Mitacs": {
+   "bamboohr": [
+    {
+     "slug": "mitacs",
+     "montrealJobs": 4,
+     "company": "Mitacs",
+     "sample": [
+      "Advisor, Academic-Industry Partnerships - York University (Toronto, Ontario)",
+      "Senior Analyst, Transformation Management Office (Vancouver, British Columbia)",
+      "Advisor, Academic-Industry Partnerships - Halifax  (Halifax, Nova Scotia)"
+     ]
+    }
+   ]
+  },
+  "National Media Awards Foundation": {
+   "greenhouse": [
+    {
+     "slug": "national",
+     "montrealJobs": 2,
+     "company": "NATIONAL",
+     "sample": [
+      "Analyste junior (Montréal, Québec, Canada)",
+      "Director, Public Affairs and Regional Lead (Newfoundland and Labrador, Canada)"
+     ]
+    }
+   ]
+  },
+  "Newforce Energy": {
+   "bamboohr": [
+    {
+     "slug": "newforceenergy",
+     "montrealJobs": 8,
+     "company": "Newforceenergy",
+     "sample": [
+      "Pipeline Supervisor (Drayton Valley, Alberta)",
+      "Class One Truck Diver (Red Deer County, Alberta)",
+      "Drayton Valley Labourer (Drayton Valley, Alberta)"
      ]
     }
    ]
   }
  },
  "slugsByKind": {
-  "lever": [
-   "eqbank",
-   "jobgether",
-   "kepler"
+  "bamboohr": [
+   "bestech",
+   "brantfordpoliceservice",
+   "burgerking",
+   "calgary",
+   "canoco",
+   "college",
+   "empireroofing",
+   "encorppacificcanada",
+   "foodtastic",
+   "geospectrum",
+   "green",
+   "hoskin",
+   "mcdonalds",
+   "mitacs",
+   "newforceenergy",
+   "pouletrouge"
   ],
   "greenhouse": [
-   "alliance",
-   "bestversionmedia",
-   "capco",
-   "coalition",
-   "jetsonhome"
+   "1800gotjunk",
+   "evismart",
+   "hellofresh",
+   "national",
+   "taketwo",
+   "varicent"
   ],
   "smartrecruiters": [
-   "blend360",
-   "cima2",
-   "cityofcampbellriver",
+   "accorhotel",
+   "ayming",
+   "canadianhelicopters",
+   "distributionstox",
+   "emergitel",
    "eurofins",
-   "isaacinstruments"
-  ],
-  "breezy": [
-   "alliance-maintenance-ltd",
-   "andrews-senior-care",
-   "brandmomentum",
-   "technica-mining"
-  ],
-  "bamboohr": [
-   "amazing",
-   "armstrongfluidtechnology",
-   "college"
+   "farmboyinc",
+   "jmgroupinc",
+   "jyskcanada",
+   "sgs"
   ],
   "ashby": [
-   "joinpogo"
+   "airwallex",
+   "directive",
+   "human",
+   "pergolux"
+  ],
+  "teamtailor": [
+   "acden"
+  ],
+  "lever": [
+   "ataccama",
+   "capital"
   ]
  }
 }

@@ -211,7 +211,12 @@
   "alliance",
   "jetsonhome",
   "capco",
-  "coalition"
+  "coalition",
+  "hellofresh",
+  "taketwo",
+  "varicent",
+  "1800gotjunk",
+  "evismart"
  ],
  "lever": [
   "vention",
@@ -310,7 +315,8 @@
   "capital",
   "insomniacookies",
   "jobgether",
-  "kepler"
+  "kepler",
+  "ataccama"
  ],
  "ashby": [
   "ramp",
@@ -386,7 +392,11 @@
   "maintainx",
   "northvectordynamics",
   "junipersquare",
-  "joinpogo"
+  "joinpogo",
+  "pergolux",
+  "airwallex",
+  "directive",
+  "human"
  ],
  "smartrecruiters": [
   "bosch",
@@ -533,7 +543,16 @@
   "blend360",
   "cityofcampbellriver",
   "cima2",
-  "isaacinstruments"
+  "isaacinstruments",
+  "jmgroupinc",
+  "farmboyinc",
+  "canadianhelicopters",
+  "sgs",
+  "ayming",
+  "accorhotel",
+  "distributionstox",
+  "emergitel",
+  "jyskcanada"
  ],
  "workable": [
   "export-development-canada",
@@ -605,7 +624,22 @@
   "rhodeswellnesscollege",
   "tobogganlabs",
   "armstrongfluidtechnology",
-  "amazing"
+  "amazing",
+  "empireroofing",
+  "mcdonalds",
+  "pouletrouge",
+  "green",
+  "geospectrum",
+  "bestech",
+  "brantfordpoliceservice",
+  "burgerking",
+  "calgary",
+  "canoco",
+  "encorppacificcanada",
+  "foodtastic",
+  "hoskin",
+  "mitacs",
+  "newforceenergy"
  ],
  "personio": [],
  "teamtailor": [
@@ -613,7 +647,8 @@
   "cammecanique",
   "workinquebec",
   "brownsshoes",
-  "sanivac"
+  "sanivac",
+  "acden"
  ],
  "workday": [
   {
@@ -1241,6 +1276,12 @@
    "host": "bdo.wd3.myworkdayjobs.com",
    "tenant": "bdo",
    "site": "Bdo"
+  },
+  {
+   "name": "Greystar",
+   "host": "greystar.wd1.myworkdayjobs.com",
+   "tenant": "greystar",
+   "site": "External"
   }
  ],
  "pages": [],
