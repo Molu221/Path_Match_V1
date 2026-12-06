@@ -1,26 +1,7 @@
 {
- "at": "2026-11-29T18:18:10.142Z",
+ "at": "2026-12-06T18:15:36.687Z",
  "known": [],
- "checked": 57,
- "found": 1,
- "hits": {
-  "greystar": [
-   {
-    "host": "greystar.wd1.myworkdayjobs.com",
-    "tenant": "greystar",
-    "site": "External",
-    "total": 1384,
-    "canada": 18,
-    "facet": "locationCountry"
-   },
-   {
-    "host": "greystar.wd1.myworkdayjobs.com",
-    "tenant": "greystar",
-    "site": "Campus",
-    "total": 18,
-    "canada": null,
-    "facet": null
-   }
-  ]
- }
+ "checked": 49,
+ "found": 0,
+ "hits": {}
 }

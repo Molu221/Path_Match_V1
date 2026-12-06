@@ -1,62 +1,41 @@
 {
- "at": "2026-11-29T18:18:10.230Z",
+ "at": "2026-12-06T18:15:36.805Z",
  "boards": {
   "bamboohr": [
-   "empireroofing",
-   "mcdonalds",
-   "pouletrouge",
-   "green",
-   "geospectrum",
-   "bestech",
-   "brantfordpoliceservice",
-   "burgerking",
-   "calgary",
-   "canoco",
-   "encorppacificcanada",
-   "foodtastic",
-   "hoskin",
-   "mitacs",
-   "newforceenergy"
-  ],
-  "greenhouse": [
-   "hellofresh",
-   "taketwo",
-   "varicent",
-   "1800gotjunk",
-   "evismart"
+   "carepros",
+   "amacon",
+   "bakertillywm",
+   "labelink",
+   "popeyes",
+   "beem",
+   "fergusonmoving",
+   "palainteractive",
+   "paq"
   ],
   "smartrecruiters": [
-   "jmgroupinc",
-   "farmboyinc",
-   "canadianhelicopters",
-   "sgs",
-   "ayming",
-   "accorhotel",
-   "distributionstox",
-   "emergitel",
-   "jyskcanada"
+   "sodexocanadaltd",
+   "yeehongcentreforgeriatriccare",
+   "qsl",
+   "evolution"
   ],
   "ashby": [
-   "pergolux",
-   "airwallex",
-   "directive",
-   "human"
-  ],
-  "teamtailor": [
-   "acden"
+   "bankjoy",
+   "pragmatike"
   ],
   "lever": [
-   "ataccama"
+   "bloom"
+  ],
+  "breezy": [
+   "bloom",
+   "merchandising-consultants-associates"
+  ],
+  "greenhouse": [
+   "impact",
+   "khanacademy",
+   "proof"
   ]
  },
- "workday": [
-  {
-   "tenant": "greystar",
-   "site": "External",
-   "canada": 18,
-   "total": 1384
-  }
- ],
+ "workday": [],
  "review": [],
  "workdaySkipped": []
 }
