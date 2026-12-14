@@ -1,41 +1,37 @@
 {
- "at": "2026-12-06T18:15:36.805Z",
+ "at": "2026-12-14T01:24:43.777Z",
  "boards": {
+  "ashby": [
+   "accord",
+   "beaconholdings"
+  ],
   "bamboohr": [
-   "carepros",
-   "amacon",
-   "bakertillywm",
-   "labelink",
-   "popeyes",
-   "beem",
-   "fergusonmoving",
-   "palainteractive",
-   "paq"
+   "allrock",
+   "archmillhouse",
+   "associationfornewcanadians",
+   "bgcokanagan"
   ],
   "smartrecruiters": [
-   "sodexocanadaltd",
-   "yeehongcentreforgeriatriccare",
-   "qsl",
-   "evolution"
-  ],
-  "ashby": [
-   "bankjoy",
-   "pragmatike"
-  ],
-  "lever": [
-   "bloom"
-  ],
-  "breezy": [
-   "bloom",
-   "merchandising-consultants-associates"
+   "associationfornewcanadians"
   ],
   "greenhouse": [
-   "impact",
-   "khanacademy",
-   "proof"
+   "babylist"
   ]
  },
- "workday": [],
+ "workday": [
+  {
+   "tenant": "southlake",
+   "site": "southlake",
+   "canada": 69,
+   "total": 69
+  },
+  {
+   "tenant": "synechron",
+   "site": "synechroncareers",
+   "canada": 7,
+   "total": 124
+  }
+ ],
  "review": [],
  "workdaySkipped": []
 }

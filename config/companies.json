@@ -219,7 +219,8 @@
   "evismart",
   "impact",
   "khanacademy",
-  "proof"
+  "proof",
+  "babylist"
  ],
  "lever": [
   "vention",
@@ -402,7 +403,9 @@
   "directive",
   "human",
   "bankjoy",
-  "pragmatike"
+  "pragmatike",
+  "accord",
+  "beaconholdings"
  ],
  "smartrecruiters": [
   "bosch",
@@ -562,7 +565,8 @@
   "sodexocanadaltd",
   "yeehongcentreforgeriatriccare",
   "qsl",
-  "evolution"
+  "evolution",
+  "associationfornewcanadians"
  ],
  "workable": [
   "export-development-canada",
@@ -660,7 +664,11 @@
   "beem",
   "fergusonmoving",
   "palainteractive",
-  "paq"
+  "paq",
+  "allrock",
+  "archmillhouse",
+  "associationfornewcanadians",
+  "bgcokanagan"
  ],
  "personio": [],
  "teamtailor": [
@@ -1303,6 +1311,18 @@
    "host": "greystar.wd1.myworkdayjobs.com",
    "tenant": "greystar",
    "site": "External"
+  },
+  {
+   "name": "Southlake",
+   "host": "southlake.wd10.myworkdayjobs.com",
+   "tenant": "southlake",
+   "site": "southlake"
+  },
+  {
+   "name": "Synechron",
+   "host": "synechron.wd1.myworkdayjobs.com",
+   "tenant": "synechron",
+   "site": "synechroncareers"
   }
  ],
  "pages": [],

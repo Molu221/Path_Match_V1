@@ -1,376 +1,159 @@
 {
- "at": "2026-12-06T18:13:38.537Z",
+ "at": "2026-12-14T01:21:14.141Z",
  "checked": 300,
- "found": 24,
+ "found": 9,
  "hits": {
-  "CarePros": {
-   "bamboohr": [
+  "TELUS Health": {
+   "breezy": [
     {
-     "slug": "carepros",
-     "montrealJobs": 17,
-     "company": "Carepros",
+     "slug": "telus",
+     "montrealJobs": 1,
+     "company": "TELUS",
      "sample": [
-      "Lead Child and Youth Care Worker (Edmonton, Alberta)",
-      "Lead Community Support Worker (Edmonton, Alberta)",
-      "Community Support Worker (Full-Time) (Edmonton, Alberta)"
+      "Manager, Data & AI Transformations (Toronto, ON)"
      ]
     }
    ]
   },
-  "Amacon": {
-   "bamboohr": [
-    {
-     "slug": "amacon",
-     "montrealJobs": 14,
-     "company": "Amacon",
-     "sample": [
-      "Maintenance Worker, Commercial (Vancouver, British Columbia)",
-      "Maintenance Assistant, Commercial (Vancouver, British Columbia)",
-      "Maintenance Worker, Construction Customer Care (Site) (Greater Vancouver Area, British Columbia)"
-     ]
-    }
-   ]
-  },
-  "Sodexo Canada Ltd": {
-   "smartrecruiters": [
-    {
-     "slug": "sodexocanadaltd",
-     "montrealJobs": 293,
-     "company": "Sodexo Canada Ltd",
-     "sample": [
-      "Cook 1 (BATCH COOKING) (38844001) (Aurora, ON, ca)",
-      "Lead Hand, Starbucks Retail Food Services - General Helper (Full-Time, 1-Year Contract)(34444001) (Vaughan, ON, ca)",
-      "Copy of Global Transformation Director ERP (70311934) (Ottawa, ON, ca)"
-     ]
-    }
-   ]
-  },
-  "Yee Hong Centre for Geriatric Care": {
-   "smartrecruiters": [
-    {
-     "slug": "yeehongcentreforgeriatriccare",
-     "montrealJobs": 26,
-     "company": "Yee Hong Centre for Geriatric Care",
-     "sample": [
-      "Facility Aide (Toronto, ON, ca)",
-      "Maintenance Technician (Toronto, ON, ca)",
-      "Personal Support Worker (Toronto, ON, ca)"
-     ]
-    }
-   ]
-  },
-  "Bankjoy": {
+  "Accord Technologies Inc.": {
    "ashby": [
     {
-     "slug": "bankjoy",
-     "montrealJobs": 6,
-     "company": "Bankjoy",
-     "sample": [
-      "Senior iOS Engineer (Canada / Toronto, ON)",
-      "Senior Android Engineer (Canada / Toronto, ON)",
-      "Technical Product Manager III (Canada / Ontario / Toronto, ON)"
-     ]
-    }
-   ]
-  },
-  "Baker Tilly WM": {
-   "bamboohr": [
-    {
-     "slug": "bakertillywm",
-     "montrealJobs": 25,
-     "company": "Bakertillywm",
-     "sample": [
-      "Senior Manager, Valuations & Corporate Finance (CBV, CPA) (Toronto, Ontario)",
-      "Senior Manager, Indirect Tax (Toronto, Ontario)",
-      "Senior Manager, Indirect Tax (Vancouver, British Columbia)"
-     ]
-    }
-   ]
-  },
-  "Labelink": {
-   "bamboohr": [
-    {
-     "slug": "labelink",
-     "montrealJobs": 25,
-     "company": "Labelink",
-     "sample": [
-      "Opérateur(trice) guillotine (coupe) (Laval, Quebec)",
-      "2e pressier.pressière (Point-Claire, Quebec)",
-      "2e pressier.pressière  (Laval, Quebec)"
-     ]
-    }
-   ]
-  },
-  "Popeyes": {
-   "bamboohr": [
-    {
-     "slug": "popeyes",
+     "slug": "accord",
      "montrealJobs": 1,
-     "company": "Popeyes",
+     "company": "Accord",
      "sample": [
-      "Marketing Manager (Vancouver, British Columbia)"
+      "Senior Enterprise Customer Success Manager (Toronto)"
      ]
     }
    ]
   },
-  "QSL": {
+  "AllRock Consulting Limited": {
+   "bamboohr": [
+    {
+     "slug": "allrock",
+     "montrealJobs": 24,
+     "company": "Allrock",
+     "sample": [
+      "Civil/Field Engineering Technician (Corner Brook, Newfoundland and Labrador)",
+      "Civil/Field Engineering Technician (Gander, Newfoundland and Labrador)",
+      "Civil/Field Engineering Technician (Mount Pearl, Newfoundland and Labrador)"
+     ]
+    }
+   ]
+  },
+  "AMAZING HANDS LTD.": {
+   "bamboohr": [
+    {
+     "slug": "amazing",
+     "montrealJobs": 1,
+     "company": "Amazing",
+     "sample": [
+      "Video Editor / Camera Operator (150 Mile House, British Columbia)"
+     ]
+    }
+   ]
+  },
+  "Archmill House": {
+   "bamboohr": [
+    {
+     "slug": "archmillhouse",
+     "montrealJobs": 5,
+     "company": "Archmillhouse",
+     "sample": [
+      "Future Opportunities (Ancaster, Ontario)",
+      "Logistics Supervisor (Ancaster, Ontario)",
+      "Business Development Manager (Ancaster, Ontario)"
+     ]
+    }
+   ]
+  },
+  "Association for New Canadians": {
    "smartrecruiters": [
     {
-     "slug": "qsl",
-     "montrealJobs": 33,
-     "company": "QSL",
-     "sample": [
-      "Mechanic (Sheet Harbour, NS, ca)",
-      "Mécanicien industriel de chantier (CCQ) (Québec, QC, ca)",
-      " Chauffeur Classe 1 (Hors normes) (Saint-Mathieu-de-Beloeil, QC, ca)"
-     ]
-    }
-   ]
-  },
-  "Wal-Mart Stores East, LP": {
-   "bamboohr": [
-    {
-     "slug": "walmart",
+     "slug": "associationfornewcanadians",
      "montrealJobs": 1,
-     "company": "Walmart",
+     "company": "Association for New Canadians",
      "sample": [
-      "Marketing Manager (Vancouver, British Columbia)"
-     ]
-    }
-   ]
-  },
-  "Beem": {
-   "bamboohr": [
-    {
-     "slug": "beem",
-     "montrealJobs": 1,
-     "company": "Beem",
-     "sample": [
-      "Développeur(euse) BI (Montreal, Quebec)"
-     ]
-    }
-   ]
-  },
-  "Bloom Mississauga, A Tapestry Collection by Hilton": {
-   "lever": [
-    {
-     "slug": "bloom",
-     "montrealJobs": 1,
-     "company": "Bloom",
-     "sample": [
-      "Event Manager | The Forum (Vancouver / Vancouver)"
+      "Product Specialist (St. John's, NL, ca)"
      ]
     }
    ],
-   "breezy": [
-    {
-     "slug": "bloom",
-     "montrealJobs": 1,
-     "company": "Bloom",
-     "sample": [
-      "Head of Marketing (Toronto, ON)"
-     ]
-    }
-   ]
-  },
-  "Calgary Co-Op": {
    "bamboohr": [
     {
-     "slug": "calgary",
-     "montrealJobs": 1,
-     "company": "Calgary",
+     "slug": "associationfornewcanadians",
+     "montrealJobs": 9,
+     "company": "Associationfornewcanadians",
      "sample": [
-      "Homeless Management Information Support Specialist  (Calgary, Alberta)"
+      "Financial Controller (St. John's, Newfoundland and Labrador)",
+      "Director of Programs (St. John's, Newfoundland and Labrador)",
+      "Revenue Development, Innovation & Strategic Partnerships Advisor (St. John's, Newfoundland and Labrador)"
      ]
     }
    ]
   },
-  "Ferguson Moving": {
-   "bamboohr": [
+  "Babylist": {
+   "greenhouse": [
     {
-     "slug": "fergusonmoving",
-     "montrealJobs": 3,
-     "company": "Fergusonmoving",
+     "slug": "babylist",
+     "montrealJobs": 9,
+     "company": "Babylist",
      "sample": [
-      "Mover/Driver (Maple Ridge, British Columbia)",
-      "Mover/Driver (Calgary, Alberta)",
-      "Mover/Driver (Toronto, Ontario)"
+      "Corporate Finance Manager (Canada)",
+      "Corporate - General Interest (US and Canada) (United States & Canada  )",
+      "Director, Product Design - E-commerce (Canada)"
      ]
     }
    ]
   },
-  "Evolution Americas": {
-   "smartrecruiters": [
-    {
-     "slug": "evolution",
-     "montrealJobs": 14,
-     "company": "Evolution",
-     "sample": [
-      "Night Shift - Game Presenter (Live Broadcasting Studio) (New Westminster, BC, ca)",
-      "Team Manager (Burnaby, BC, ca)",
-      "HR Coordinator (Burnaby, BC, ca)"
-     ]
-    }
-   ]
-  },
-  "Human Integrity HR": {
+  "Beacon Holdings": {
    "ashby": [
     {
-     "slug": "human",
-     "montrealJobs": 1,
-     "company": "Human",
+     "slug": "beaconholdings",
+     "montrealJobs": 28,
+     "company": "Beaconholdings",
      "sample": [
-      "Bot Detection Researcher (Canada)"
+      "Paralegal, Legal Integration (Toronto, Ontario)",
+      "Investment Director (Toronto, Ontario)",
+      "Investment Lead (Toronto, Ontario)"
      ]
     }
    ]
   },
-  "Impact Recruitment": {
-   "greenhouse": [
-    {
-     "slug": "impact",
-     "montrealJobs": 2,
-     "company": "impact.com",
-     "sample": [
-      "Senior Software Engineer (Victoria, British Columbia, Canada)",
-      "Senior Software Engineer (Victoria, British Columbia, Canada)"
-     ]
-    }
-   ]
-  },
-  "Khan Academy": {
-   "greenhouse": [
-    {
-     "slug": "khanacademy",
-     "montrealJobs": 5,
-     "company": "Khan Academy",
-     "sample": [
-      "Khan Kids: Senior Consumer Marketing Manager (12 month contract, 40 hours/week, $62/hour) (San Mateo, CA / Remote (Continental US + Hawaii + Canada Only))",
-      "Senior Efficacy Research and Psychometrics Analyst, Khan Kids (24 months fixed-term) (San Mateo, CA / Remote (Continental US + Hawaii + Canada Only))",
-      "Senior Product Manager, Khan Kids (12 month contract, 40 hours/week, $69/hour) (San Mateo, CA / Remote (Continental US + Hawaii + Canada Only))"
-     ]
-    }
-   ]
-  },
-  "Merchandising Consultants Associates": {
-   "breezy": [
-    {
-     "slug": "merchandising-consultants-associates",
-     "montrealJobs": 112,
-     "company": "Merchandising Consultants Associates",
-     "sample": [
-      "Gérant de District / District Manager (Montreal, QC)",
-      "Marchandiseur (Merchandiser) (Sorel, QC)",
-      "Marchandiseur (Merchandiser) (Repentigny, QC)"
-     ]
-    }
-   ]
-  },
-  "Pala Interactive": {
+  "BGC Okanagan": {
    "bamboohr": [
     {
-     "slug": "palainteractive",
-     "montrealJobs": 5,
-     "company": "Palainteractive",
+     "slug": "bgcokanagan",
+     "montrealJobs": 44,
+     "company": "Bgcokanagan",
      "sample": [
-      "Senior Web Developer (Toronto, Ontario)",
-      "Director of Internal Control (Toronto, Ontario)",
-      "AML Compliance Manager (Toronto, Ontario)"
-     ]
-    }
-   ]
-  },
-  "PAQ": {
-   "bamboohr": [
-    {
-     "slug": "paq",
-     "montrealJobs": 8,
-     "company": "Paq",
-     "sample": [
-      "Intervenant.e en hébergement (Montréal, Quebec)",
-      "Intervenant.e chef.fe d’équipe (Montréal, Quebec)",
-      "Intervenant.e chef.fe d’équipe (Montréal, Quebec)"
-     ]
-    }
-   ]
-  },
-  "Popeyes Louisiana Kitchen": {
-   "bamboohr": [
-    {
-     "slug": "popeyes",
-     "montrealJobs": 1,
-     "company": "Popeyes",
-     "sample": [
-      "Marketing Manager (Vancouver, British Columbia)"
-     ]
-    }
-   ]
-  },
-  "Pragmatike": {
-   "ashby": [
-    {
-     "slug": "pragmatike",
-     "montrealJobs": 11,
-     "company": "Pragmatike",
-     "sample": [
-      "Founding Sales Development Representative (Remote) (Canada / Utah / New York / San Francisco / Washington / Georgia / Ohio / Virginia / North Carolina / Cambridge  / Florida / Texas / Illinois / Mexico / New Jersey)",
-      "Sales Development Representative (Remote) (Canada / Utah / New York / San Francisco / Washington / Georgia / Ohio / Virginia / North Carolina / Cambridge  / Florida / Texas / Illinois / Mexico / New Jersey)",
-      "Founding Recruiter (tech freelance)  (Canada / Colombia / Peru / Brazil / Chile / Mexico / Argentina)"
-     ]
-    }
-   ]
-  },
-  "Proof": {
-   "greenhouse": [
-    {
-     "slug": "proof",
-     "montrealJobs": 4,
-     "company": "Proof",
-     "sample": [
-      "1099 Process Server (Terrebonne Parish, LA)",
-      "Product Design Lead (Canada) (Remote - Canada)",
-      "Product Manager, Server Experience & Fulfillment (Canada) ( Canada)"
+      "Inclusive Child Care Worker (Temporary) (Central Okanagan, British Columbia)",
+      "Program Leader  (Central Okanagan, British Columbia)",
+      "Program Leader – Recreation (Kelowna, British Columbia)"
      ]
     }
    ]
   }
  },
  "slugsByKind": {
-  "bamboohr": [
-   "amacon",
-   "bakertillywm",
-   "beem",
-   "calgary",
-   "carepros",
-   "fergusonmoving",
-   "labelink",
-   "palainteractive",
-   "paq",
-   "popeyes",
-   "walmart"
-  ],
-  "smartrecruiters": [
-   "evolution",
-   "qsl",
-   "sodexocanadaltd",
-   "yeehongcentreforgeriatriccare"
+  "breezy": [
+   "telus"
   ],
   "ashby": [
-   "bankjoy",
-   "human",
-   "pragmatike"
+   "accord",
+   "beaconholdings"
   ],
-  "lever": [
-   "bloom"
+  "bamboohr": [
+   "allrock",
+   "amazing",
+   "archmillhouse",
+   "associationfornewcanadians",
+   "bgcokanagan"
   ],
-  "breezy": [
-   "bloom",
-   "merchandising-consultants-associates"
+  "smartrecruiters": [
+   "associationfornewcanadians"
   ],
   "greenhouse": [
-   "impact",
-   "khanacademy",
-   "proof"
+   "babylist"
   ]
  }
 }
