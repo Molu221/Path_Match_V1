@@ -1,0 +1,32 @@
+name: Grow - career links from OaSIS
+
+# Downloads OaSIS 2025 employment requirements (Open Government Portal) and builds docs/noc/career_links.json:
+# the "experience as <job>" moves the government describes, used by the Grow page. OaSIS changes about once a year,
+# so run it from the Actions tab when a new release is out. The raw file is kept in noc_library/data/ so the links
+# can be checked and rebuilt offline.
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download and build the links
+        run: set -o pipefail; python3 noc_library/career_links.py --download | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save to the site
+        run: |
+          git config user.name "path-match-bot"
+          git config user.email "path-match-bot@users.noreply.github.com"
+          git add noc_library/data docs/noc/career_links.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Grow: career links from OaSIS employment requirements"
+          git pull --rebase origin main
+          git push
