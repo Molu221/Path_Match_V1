@@ -179,7 +179,7 @@
     /* Every skill written in `text`. Returns { name: {first, count, evidence, line, spans[, section]} } in dictionary order.
        Positions are positions in `text` itself. With `cv`, each skill also remembers the CV heading it sits under. */
     function find(text, cv) {
-      const out = {};
+      const out = Object.create(null);
       let offset = 0;
       let section = "HEADER", offLeft = 0;
       for (const raw of String(text).split("\n")) {
@@ -195,7 +195,7 @@
         let line = fm.s;
         /* I-04: on a CV, hide the parts that name an employer or a school before looking for skills */
         if (cv) for (const [a, b] of orgSpans(raw, line)) line = line.slice(0, a) + " ".repeat(b - a) + line.slice(b);
-        const spans = {};
+        const spans = Object.create(null);
         const here = candidates(line);
         for (const s of here) {
           s.re.lastIndex = 0;
@@ -235,7 +235,7 @@
 
     /* Things to check yourself (degree level, years of experience, citizenship, security...). Never scored. */
     function flags(text) {
-      const found = {};
+      const found = Object.create(null);
       let offset = 0;
       for (const raw of String(text).split("\n")) {
         const fm = foldMap(raw);
@@ -255,7 +255,7 @@
 
     /* where the dictionary skills sit on an already folded line (nested ones left out), in folded positions */
     function keptSpans(line) {
-      const spans = {};
+      const spans = Object.create(null);
       for (const s of candidates(line)) {
         s.re.lastIndex = 0;
         let m;
@@ -299,7 +299,7 @@
 
     /* Every phrase of a text that is not one of the dictionary skills, in order of first appearance. */
     function terms(text) {
-      const out = {};
+      const out = Object.create(null);   /* keyed by words of the text: "constructor" must not find Object.prototype */
       if (!termsOn) return out;
       let offset = 0;
       for (const raw of String(text).split("\n")) {
@@ -440,7 +440,7 @@
     }
 
     function matchTerms(found, ix) {
-      const out = {};
+      const out = Object.create(null);
       for (const k in found) out[k] = matchTerm(found[k].words, ix);
       return out;
     }

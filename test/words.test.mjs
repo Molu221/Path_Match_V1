@@ -17,6 +17,16 @@ const on = (text) => Object.keys(eng.findCv(text));
 const has = (text, skill) => on(text).includes(skill);
 const kw = (title, body) => eng.profile(title, body, 40).kw.map((c) => c.slice(3));
 
+console.log("Words that are also names inside JavaScript (the refresh of Dec 19 and 20, 2026 stopped on one)");
+{
+  let crashed = null, k = [];
+  try { k = kw("Site worker", "We are hiring a constructor. The constructor reads plans; prototype and __proto__ and hasOwnProperty too."); } catch (e) { crashed = e.message; }
+  ok("a posting with the word 'constructor' is read without crashing", crashed === null, crashed);
+  ok("and 'constructor' is kept as a phrase of the posting", k.some((x) => /constructor/.test(x)), k.join(", "));
+  let c2 = null; try { eng.terms("constructor\nconstructor toString valueOf"); eng.findCv("constructor"); } catch (e) { c2 = e.message; }
+  ok("terms() and findCv() too", c2 === null, c2);
+}
+
 console.log("I-18 · one word must not switch on a skill");
 ok("patent portfolio management is not Financial analysis",
    !has("SKILLS\nPatent Portfolio Management, Prior Art Search\n", "Financial analysis"));
