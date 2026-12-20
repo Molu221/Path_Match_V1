@@ -22,7 +22,7 @@ const XP = win.XP;
 assert.ok(XP, "pages.js sets window.XP");
 for (const fn of ["home", "init", "close"]) assert.equal(typeof XP[fn], "function", "XP." + fn);
 const ids = Object.keys(XP.pages);
-assert.equal(ids.slice().sort().join(), ["extras", "ladder", "lab", "market", "paste", "plan", "swipe", "target", "wayfinder"].sort().join(), "the nine extra pages (the Application board was removed)")
+assert.equal(ids.slice().sort().join(), ["extras", "grow", "ladder", "lab", "market", "paste", "plan", "swipe", "target", "wayfinder"].sort().join(), "the nine extra pages (the Application board was removed)")
 assert.ok(!ids.includes("board") && !/id="pg-board"/.test(html), "there is no Application board page");
 for (const id of ids) {
   assert.equal(typeof XP.pages[id].render, "function", id + " has render()");

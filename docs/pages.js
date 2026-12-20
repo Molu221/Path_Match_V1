@@ -22,12 +22,14 @@
     target: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>',
     wayfinder: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>',
     extras: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5 7.5 21 12 18.5 16.5 21 15 13.5M10 9l1.5 1.5L14.5 7.5"/></svg>',
-    paste: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM12 11v6M9 14h6"/></svg>'
+    paste: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM12 11v6M9 14h6"/></svg>',
+    grow: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12c0-4 3-7 8-7 0 5-3 7-8 7zM12 15c0-3-2-5-7-5 0 4 2 5 7 5z"/></svg>'
   };
   const META = {
     market: { name: "Market map", title: "Market map", hue: "var(--violet)", blurb: "See where the postings are: by province, field and stage." },
     lab: { name: "Skill lab", title: "Skill lab", hue: "var(--mint)", blurb: "Try a skill before you learn it and watch your top 10 move." },
     ladder: { name: "Career ladder", title: "Career ladder", hue: "var(--coral)", blurb: "What each rung asks for in your field, and what is new on the next one." },
+    grow: { name: "Grow", title: "Grow", hue: "#2e9d5b", blurb: "Pick a goal job and get the cheapest path of real occupations to it: what to learn, the pay and the outlook." },
     swipe: { name: "Quick sort", title: "Quick sort", hue: "var(--berry)", blurb: "Go through postings one card at a time: save or skip." },
     plan: { name: "Week plan", title: "Week plan", hue: "var(--sun)", blurb: "The few postings worth your applications this week, with a score range for each." },
     target: { name: "Target or spray?", title: "Target or spray?", hue: "#19a7b8", blurb: "How much a high score must help before a few tailored applications beat many quick ones." },
@@ -35,7 +37,7 @@
     extras: { name: "Profile extras", title: "Profile extras", hue: "#4a63d8", blurb: "Add certifications, awards, languages and volunteering your CV does not show, and see which postings they lift." },
     paste: { name: "Paste a posting", title: "Paste a posting", hue: "#96b21f", blurb: "Found a job on LinkedIn, Indeed or anywhere else? Paste it and see how it matches your CV." }
   };
-  const ORDER = ["wayfinder", "market", "lab", "plan", "target", "ladder", "swipe", "extras", "paste"];
+  const ORDER = ["wayfinder", "market", "lab", "plan", "target", "ladder", "grow", "swipe", "extras", "paste"];
   const LANGSKILL = new Set(["english", "french", "anglais", "francais", "bilingual", "bilingue", "bilingual (en/fr)"]);
   /* general strengths: postings name them, but they are not something to "learn first". They are shown apart from role skills. */
   const SOFT = new Set(("leadership|attention to detail|initiative|autonomy|organizational skills|explaining complex ideas|patience|perseverance|curiosity|takes on challenges|problem solving|analytical skills|communication|teamwork|collaboration|interpersonal skills|time management|prioritization|multitasking|works under pressure|meets deadlines|adaptability|critical thinking|creativity|innovation|proactivity|resourcefulness|rigor|accountability|dependability|punctuality|professionalism|integrity|discretion and confidentiality|active listening|empathy|emotional intelligence|diplomacy and tact|conflict resolution|negotiation|persuasion and influence|decision making|presentation skills|written communication|verbal communication|strategic thinking|synthesis|learning agility|resilience|motivation|enthusiasm|entrepreneurial spirit|cultural awareness|results orientation|mentoring and coaching|stakeholder management|cross-functional work|team management|facilitation|diversity and inclusion").split("|"));
@@ -1398,6 +1400,167 @@ Requirements
   }
 
   /* =====================================================================
+     GROW: where you are, where you want to go, and the cheapest path of real occupations between them.
+     The maths is in grow.js; the occupations, wages and outlooks come from the NOC library (docs/noc).
+     ===================================================================== */
+  const GR = Object.assign({ from: "", to: "", prov: "" }, store.get("pm_grow", {}));
+  let GR_MSG = "", GRG = null, GRM = null, GRL = null, GR_LOADING = null, GR_ERR = "";
+  const grSave = () => store.set("pm_grow", { from: GR.from, to: GR.to, prov: GR.prov });
+  const grProfile = (lib, code) => (!code ? "" : lib.profiles[code] ? code : lib.nocs[String(code).slice(0, 5)] ? lib.nocs[String(code).slice(0, 5)].profiles[0] : "");
+  const grName = (lib, code) => (lib.profiles[code] ? lib.profiles[code].name.en : code);
+  const grUrl = (code) => "https://noc.esdc.gc.ca/OASIS/OASISOccProfile?code=" + encodeURIComponent(code) + "&version=2025.0";
+  const GR_KIND = { supervises: "supervises", experience: "experience", ladder: "next level", similar: "similar" };
+  const GR_PROVS = ["CA", "QC", "ON", "BC", "AB", "MB", "SK", "NS", "NB", "NL", "PE", "YT", "NT", "NU"];
+  const GR_OUT = { "Very good": "g", Good: "g", Moderate: "n", Limited: "w", "Very limited": "b" };
+  function grMap() {
+    if (GRG) return GRG;
+    if (GR_ERR) return null;
+    if (!NOCLIB) {
+      loadNoc().then(() => { if (PG === "grow") renderGrow(); }).catch((e) => { GR_ERR = e.message; if (PG === "grow") renderGrow(); });
+      return null;
+    }
+    if (!GR_LOADING) {
+      const get = (u) => fetch(u + "?v=" + encodeURIComponent(typeof DATA_V === "string" ? DATA_V : "")).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+      GR_LOADING = Promise.all([get("noc/market.json"), get("noc/career_links.json")]).then(([m, l]) => {
+        GRM = m || { nocs: {} }; GRL = l;
+        if (PG === "grow") renderGrow();
+      });
+    }
+    if (!GRM) return null;
+    const lib = NOCLIB.lib, m = NOCLIB.m;
+    const titleToNoc = (t, profile) => { const h = m.nocForTitle(lib, t); return h.code ? (profile ? h.code : h.noc) : null; };
+    GRG = Grow.build(lib, { titleToNoc, careerLinks: GRL });
+    return GRG;
+  }
+  function grProv() { return GR.prov || (P.loc === "MTL" ? "QC" : /^[A-Z]{2}$/.test(P.loc || "") ? P.loc : "CA"); }
+  function grPay(code) {
+    const mk = NOCLIB.m.marketOf(GRM, code.slice(0, 5), grProv());
+    if (!mk || !mk.wage || mk.wage.median == null) return { txt: "pay not published", yr: null, out: mk && mk.outlook, where: mk && mk.where };
+    const w = mk.wage, txt = w.per === "hour" ? "$" + w.median.toFixed(2) + "/h" : "$" + nf(Math.round(w.median)) + "/yr";
+    return { txt, yr: Grow.yearly(w), out: mk.outlook, where: mk.where };
+  }
+  const grWhere = (w) => (w === "CA" ? "Canada" : PROV_NAME[w] || w);
+  function grPills(code) {
+    const p = grPay(code);
+    return `<span class="pill" title="Median wage, ${esc(grWhere(p.where || grProv()))} (Job Bank open data)">${esc(p.txt)}</span>${p.out ? `<span class="pill ${GR_OUT[p.out] || ""}" title="Job Bank 3-year employment outlook, ${esc(grWhere(grProv()))}">Outlook: ${esc(p.out)}</span>` : grProv() === "CA" ? '<span class="pill" title="Job Bank publishes outlooks by province">Outlook: pick a province</span>' : ""}`;
+  }
+  function grWrap(s, n) {
+    const out = [""];
+    for (const w of s.split(" ")) { if ((out[out.length - 1] + " " + w).trim().length > n && out[out.length - 1]) out.push(w); else out[out.length - 1] = (out[out.length - 1] + " " + w).trim(); }
+    if (out.length > 3) { out.length = 3; out[2] = out[2].replace(/\s*\S*$/, "") + "…"; }
+    return out;
+  }
+  /* the path as a drawing: one point per occupation, the link it uses written on each arrow */
+  function grSvg(lib, path) {
+    const n = path.codes.length, W = 190, H = 122, x = (i) => 95 + i * W;
+    const lines = path.steps.map((s, i) => `<line x1="${x(i) + 14}" y1="40" x2="${x(i + 1) - 18}" y2="40" class="ln"/><path d="M${x(i + 1) - 18} 34 L${x(i + 1) - 10} 40 L${x(i + 1) - 18} 46z" class="ah"/>
+      <text x="${(x(i) + x(i + 1)) / 2}" y="28" class="lk">${esc(GR_KIND[s.kind])}</text><text x="${(x(i) + x(i + 1)) / 2}" y="60" class="pt">+${s.gap.points} skill pt${s.gap.points === 1 ? "" : "s"}</text>`).join("");
+    const nodes = path.codes.map((c, i) => `<circle cx="${x(i)}" cy="40" r="11" class="${i === 0 ? "nd grs" : i === n - 1 ? "nd grg" : "nd"}"/>` +
+      grWrap(grName(lib, c), 24).map((l, k) => `<text x="${x(i)}" y="${74 + k * 15}" class="nm">${esc(l)}</text>`).join("")).join("");
+    const label = "Path: " + path.codes.map((c) => grName(lib, c)).join(", then ");
+    return `<div class="grmap"><svg viewBox="0 0 ${n * W} ${H}" style="max-width:${n * W}px;min-width:${Math.min(n * 150, 760)}px" role="img" aria-label="${esc(label)}">${lines}${nodes}</svg></div>`;
+  }
+  function grStep(lib, code, step, i, last) {
+    const g = step && step.gap;
+    const why = !step ? "Where you start" : step.kind === "supervises" ? "Supervises the job before it (OaSIS description)" : step.kind === "experience" ? "Asks for experience in the job before it (OaSIS requirements)" : step.kind === "ladder" ? "Same field, next level of training (NOC code)" : "Similar occupation at about the same level (OaSIS)";
+    const skills = g && g.skills.length ? `<div class="kw sk grsk">${g.skills.slice(0, 8).map((s) => `<span class="N" title="${esc(s.fr)}">${esc(s.en)} ${s.from}→${s.to}</span>`).join("")}${g.skills.length > 8 ? `<span class="N">+${g.skills.length - 8} more</span>` : ""}</div>` : step ? '<p class="note">No OaSIS skill to raise on this step.</p>' : "";
+    const edu = g && g.edu > 0 && g.eduTo ? `<p class="note">Education: ${esc(g.eduTo.en)} (${g.edu} level${g.edu > 1 ? "s" : ""} more than the step before).</p>` : "";
+    return `<li class="${!step ? "grst" : last ? "grgl" : ""}"><div class="grh"><b><a href="${grUrl(code)}" target="_blank" rel="noopener">${esc(grName(lib, code))}</a></b> <small>NOC ${esc(code)}</small></div>
+      <p class="note">${why}${step ? ` · cost ${Math.round(step.cost)}` : ""}</p><div class="tags">${grPills(code)}</div>${skills}${edu}</li>`;
+  }
+  function grLearn(lib, to) {
+    const noc = to.slice(0, 5), PART = { skills: "Skills", duties: "Main duties", education: "Education", certifications: "Certifications and licences" };
+    if (!CV) {
+      const top = (lib.profiles[to].skills || []).filter((s) => s.rating >= 4).slice(0, 10);
+      return `<p class="note">Add your CV to see which of these it already shows. The skills OaSIS rates 4 or 5 for this occupation:</p><div class="kw sk">${top.map((s) => `<span class="N">${esc(s.en)} ${s.rating}/5</span>`).join("") || '<span class="note">None listed.</span>'}</div>`;
+    }
+    const r = NOCLIB.m.compare(lib, CV.raw, noc, { fits: cvFits() });
+    const parts = Object.keys(PART).map((pt) => {
+      const it = r.items.filter((x) => x.part === pt), miss = it.filter((x) => x.label === "Missing"), guess = it.filter((x) => x.label === "Guess"), ok = it.filter((x) => x.label === "Matched").length;
+      if (!it.length) return "";
+      return `<h3>${PART[pt]} <small class="note">${ok} of ${it.length} on your CV</small></h3><div class="kw sk">${miss.slice(0, 8).map((x) => `<span class="G">${esc(x.en)}</span>`).join("")}${guess.slice(0, 5).map((x) => `<span class="R" title="Your CV suggests it without saying it: confirm it">${esc(x.en)}</span>`).join("")}${!miss.length && !guess.length ? '<span class="M">All on your CV</span>' : ""}</div>`;
+    }).join("");
+    return `<p class="note">Your CV against the official description of the goal: ✗ to learn or to show, ~ your CV suggests it (confirm it).</p>${parts}`;
+  }
+  function grDoors(G, lib, from, to) {
+    const d = Grow.doors(G, from, 10).filter((x) => x.code !== to);
+    if (!d.length) return '<p class="note">OaSIS lists no move from this occupation.</p>';
+    return `<ul class="grdoors">${d.map((x) => `<li><button class="xbtn" data-act="grto" data-code="${esc(x.code)}" data-f="grd-${esc(x.code)}">${esc(grName(lib, x.code))}</button> <small class="note">${esc(GR_KIND[x.kind])} · +${x.points} skill pts${x.edu ? " · +" + x.edu + " education level" : ""}</small></li>`).join("")}</ul>`;
+  }
+  function renderGrow() {
+    const root = g("x-grow");
+    const intro = head("Grow", "Where you are, where you want to go, and a path of real occupations between them. Every link comes from the government's own occupation descriptions (OaSIS 2025): who supervises whom, which experience a job asks for, the next level in the same field, and similar occupations. Each step says what is new to learn, what it pays and how many openings are expected.");
+    if (typeof Grow === "undefined") { paint(root, intro + '<div class="xempty"><b>Grow did not load</b>Reload the page.</div>'); return; }
+    const G = grMap();
+    if (!G) { paint(root, intro + `<div class="xempty"><b>${GR_ERR ? "The occupation library did not load" : "Loading the occupation library…"}</b>${GR_ERR ? esc(GR_ERR) + ". Reload the page to try again." : "About 2 MB, once per visit."}</div>`); return; }
+    const lib = NOCLIB.lib, fits = CV ? (cvFits() || []).filter((f) => f.fit) : [];
+    if (!GR.from && fits.length) GR.from = grProfile(lib, fits[0].code);
+    if (GR.from && !lib.profiles[GR.from]) GR.from = "";
+    if (GR.to && !lib.profiles[GR.to]) GR.to = "";
+    const from = GR.from, to = GR.to, msg = GR_MSG; GR_MSG = "";
+    const fitBtns = fits.slice(0, 4).map((f) => { const c = grProfile(lib, f.code); return `<button type="button" class="xbtn${c === from ? " solid" : ""}" data-act="grfrom" data-code="${esc(c)}" aria-pressed="${c === from}" data-f="grf-${esc(c)}">${esc(grName(lib, c))}</button>`; }).join("");
+    const provSel = `<label for="grProv"><b>Pay and outlook for</b></label> <select id="grProv" data-f="grProv" style="width:auto">${GR_PROVS.map((p) => `<option value="${p}" ${p === grProv() ? "selected" : ""}>${esc(p === "CA" ? "Canada" : PROV_NAME[p] || p)}</option>`).join("")}</select>`;
+    const setup = `<section class="xp" aria-labelledby="grSet"><h2 id="grSet">Where you are, and where you want to go</h2>
+      ${msg ? `<p class="wkmsg" role="status">${esc(msg)}</p>` : ""}
+      <div class="grset">
+        <form id="grFromF" class="grq"><label for="grFrom"><b>You are now</b></label>
+          ${fitBtns ? `<div class="row grfits">${fitBtns}</div><p class="note">Read from your CV. Or type a job:</p>` : `<p class="note">${CV ? "Your CV names no occupation clearly. " : ""}Type your current or last job.</p>`}
+          <div class="row"><input id="grFrom" data-f="grFrom" type="text" maxlength="80" placeholder="e.g. production clerk, cashier, nurse aide" value=""><button class="xbtn">Find</button></div>
+          ${from ? `<p class="grnow">→ <b>${esc(grName(lib, from))}</b> <small class="note">NOC ${esc(from)}</small></p>` : ""}</form>
+        <form id="grToF" class="grq"><label for="grTo"><b>You want to become</b></label>
+          <div class="row"><input id="grTo" data-f="grTo" type="text" maxlength="80" placeholder="e.g. supply chain manager, registered nurse" value=""><button class="xbtn">Find</button></div>
+          ${to ? `<p class="grnow">→ <b>${esc(grName(lib, to))}</b> <small class="note">NOC ${esc(to)}</small> <button type="button" class="xbtn" data-act="grclear" data-f="grclear">Clear</button></p>` : `<p class="note">Or pick one of the doors below.</p>`}</form>
+        <div class="grq">${provSel}<p class="note">Median wage and 3-year outlook from Job Bank open data; Canada when the province has none.</p></div>
+      </div></section>`;
+    if (!from) { paint(root, intro + setup + `<div class="xempty" style="margin-top:16px"><b>Start with where you are</b>Add your CV, or type your current job above.<div class="row"><a class="xbtn solid" href="#p=details" data-p="details">Add my CV</a></div></div>`); return; }
+    const doorsBox = `<section class="xp" aria-labelledby="grDoor"><h2 id="grDoor">Doors from ${esc(grName(lib, from))}</h2><p class="note">The role map around where you are: the moves up first (supervises, experience, next level), then similar occupations. Pick one to make it your goal.</p>${grDoors(G, lib, from, to)}</section>`;
+    if (!to || to === from) { paint(root, intro + setup + `<div class="xgrid two">${doorsBox}<section class="xp"><h2>Where you are now</h2><ol class="grsteps">${grStep(lib, from, null, 0, false)}</ol></section></div>`); return; }
+    const path = Grow.cheapestPath(G, from, to);
+    let body;
+    if (!path) {
+      const gp = Grow.gap(G, from, to);
+      body = `<div class="xempty" style="margin-top:16px"><b>No path of official links between these two</b>A direct change asks for ${gp.points} skill points${gp.edu ? " and " + gp.edu + " more level" + (gp.edu > 1 ? "s" : "") + " of education" : ""}. Try a goal from the doors below, or a nearby occupation.</div><div class="xgrid two">${doorsBox}<section class="xp"><h2>Skills to learn for ${esc(grName(lib, to))}</h2>${grLearn(lib, to)}</section></div>`;
+    } else {
+      const now = grPay(from), goal = grPay(to), dPay = now.yr && goal.yr ? Math.round(((goal.yr - now.yr) / now.yr) * 100) : null;
+      const kpis = `<div class="kpis" style="margin-top:16px"><div class="kpi"><b>${path.steps.length}</b><span>move${path.steps.length === 1 ? "" : "s"} on the cheapest path</span></div>
+        <div class="kpi"><b>${path.points}</b><span>skill points to gain on the way (OaSIS ratings, 1 to 5)</span></div>
+        <div class="kpi"><b>${esc(goal.txt)}</b><span>median pay at the goal, ${esc(grWhere(goal.where || grProv()))}${dPay != null ? ` <span class="d">${dPay >= 0 ? "+" : ""}${dPay}%</span> on today` : ""}</span></div></div>`;
+      body = kpis + `<section class="xp" aria-labelledby="grPath"><h2 id="grPath">The cheapest path</h2><p class="note">Each arrow is a link the government describes; the number under it is what is new to learn on that step.</p>${grSvg(lib, path)}</section>
+        <div class="xgrid two"><section class="xp" aria-labelledby="grStp"><h2 id="grStp">Step by step</h2><ol class="grsteps">${path.codes.map((c, i) => grStep(lib, c, i ? path.steps[i - 1] : null, i, i === path.codes.length - 1)).join("")}</ol></section>
+        <div><section class="xp" aria-labelledby="grLrn"><h2 id="grLrn">Skills to learn for ${esc(grName(lib, to))}</h2>${grLearn(lib, to)}</section><div style="margin-top:16px">${doorsBox}</div></div></div>`;
+    }
+    const how = `<details class="xp wkhow" style="margin-top:16px"><summary>How the path is worked out</summary>
+      <ol><li><b>The map.</b> Each of the 900 OaSIS 2025 occupation profiles is a point. A move exists only when the government's descriptions link two of them: a supervisor names the workers it supervises (${nf(G.counts.supervises)} links); an occupation asks for experience in another (${nf(G.counts.experience)}); the next level of training in the same field, with a word of the name in common (${nf(G.counts.ladder)}); OaSIS similar occupations at most one level apart (${nf(G.counts.similar)}).</li>
+      <li><b>The cost of a move</b> = ${Grow.COST.move} (a move takes time, so fewer steps are better) + the kind of link (0 supervises or experience, ${Grow.COST.ladder} next level, ${Grow.COST.similar} similar: a side step) + the skill points to gain (for each OaSIS skill of the new occupation, how far its rating is above the old one; a skill OaSIS does not list counts as 2) + ${Grow.COST.edu} per level of education more.</li>
+      <li><b>The cheapest path</b> is the one with the lowest total cost, found with Dijkstra's algorithm (exact on this map).</li>
+      <li><b>Pay and outlook</b> come from Job Bank open data (median wage and 3-year employment outlook), for the province chosen, else for Canada.</li></ol>
+      <p class="note">A guide, not a forecast: a link says a move is common, not that it is guaranteed, and OaSIS skills are general (they say "Monitoring", not "SAP"). Contains information licensed under the Open Government Licence – Canada.</p></details>`;
+    paint(root, intro + setup + body + how);
+  }
+  function grFind(text, which) {
+    const lib = NOCLIB.lib, t = text.trim();
+    if (!t) return;
+    const h = NOCLIB.m.nocForTitle(lib, t);
+    if (!h.code) { GR_MSG = `No occupation found for "${t}". Try another wording, such as the title on a job posting.`; return; }
+    GR[which] = h.code;
+    GR_MSG = `"${t}" is ${h.name.en} (NOC ${h.code}).`;
+    grSave();
+  }
+  function onGrowSubmit(e) {
+    if (!NOCLIB) return;
+    e.preventDefault();
+    if (e.target.id === "grFromF") grFind(g("grFrom").value, "from");
+    if (e.target.id === "grToF") grFind(g("grTo").value, "to");
+    renderGrow();
+  }
+  function onGrowClick(e) {
+    const b = e.target.closest("button[data-act]"); if (!b) return;
+    if (b.dataset.act === "grfrom") { GR.from = b.dataset.code; grSave(); renderGrow(); }
+    else if (b.dataset.act === "grto") { GR.to = b.dataset.code; grSave(); renderGrow(); const h = g("grPath") || g("grDoor"); if (h) h.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); }
+    else if (b.dataset.act === "grclear") { GR.to = ""; grSave(); renderGrow(); }
+  }
+
+  /* =====================================================================
      PROFILE EXTRAS: certifications, awards, languages... added by hand, kept in this browser, read with the CV
      ===================================================================== */
   const XT = { kind: "cert", confirm: false, msg: "" };
@@ -1526,6 +1689,7 @@ Requirements
       market: { title: META.market.title, render: renderMarket },
       lab: { title: META.lab.title, render: renderLab },
       ladder: { title: META.ladder.title, render: renderLadder },
+      grow: { title: META.grow.title, render: renderGrow },
       swipe: { title: META.swipe.title, render: renderSwipe },
       extras: { title: META.extras.title, render: renderExtras },
       plan: { title: META.plan.title, render: renderPlan },
@@ -1551,6 +1715,8 @@ Requirements
       g("x-ladder").addEventListener("click", onLadderClick);
       g("x-ladder").addEventListener("change", (e) => { if (e.target.id === "ladField") { LAD.fd = e.target.value; renderLadder(); } });
       g("x-swipe").addEventListener("click", onSwipeClick);
+      const gw = g("x-grow"); gw.addEventListener("submit", onGrowSubmit); gw.addEventListener("click", onGrowClick);
+      gw.addEventListener("change", (e) => { if (e.target.id === "grProv") { GR.prov = e.target.value; grSave(); renderGrow(); } });
       const xe = g("x-extras"); xe.addEventListener("submit", onExtrasSubmit); xe.addEventListener("click", onExtrasClick); xe.addEventListener("change", onExtrasChange);
       g("x-plan").addEventListener("click", onPlanClick);
       g("x-plan").addEventListener("change", onPlanChange);
