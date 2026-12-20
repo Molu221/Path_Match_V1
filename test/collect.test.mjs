@@ -360,6 +360,22 @@ for (const j of withText) {
 assert.equal(c.shardOf("ffffffffff"), "63"); assert.equal(c.shardOf("0000000000"), "00");
 fsx.rmSync(dir, { recursive: true });
 
+/* a site that says "too many requests" (429) is asked again after the wait it gives, at most twice; other errors are not retried */
+{
+  const waited = [];
+  const fakeSleep = async (ms) => { waited.push(ms); };
+  let n = 0;
+  const flaky = async () => { n++; if (n < 3) { const e = new Error("HTTP 429"); e.status = 429; if (n === 2) e.retryAfter = 7; throw e; } return "ok"; };
+  assert.equal(await c.politely(flaky, [15000, 30000], fakeSleep), "ok");
+  assert.deepEqual(waited, [15000, 7000], "15 s the first time, then the 7 s the site asked for");
+  let m = 0;
+  await assert.rejects(c.politely(async () => { m++; const e = new Error("HTTP 404"); e.status = 404; throw e; }, [1, 1], fakeSleep), /404/);
+  assert.equal(m, 1, "a missing board is not asked again");
+  let k = 0;
+  await assert.rejects(c.politely(async () => { k++; const e = new Error("HTTP 429"); e.status = 429; throw e; }, [1, 1], fakeSleep), /429/);
+  assert.equal(k, 3, "two retries, then it gives up");
+  assert.ok(c.WD_POOL <= 2 && c.WD_GAP >= 250, "Workday is read slowly enough");
+}
 console.log("all tests passed:", out.jobs.length, "merged postings;", JSON.stringify(out.sources.Greenhouse));
 
 /* A title keeps its job word even when a broad skill holds it: "Registered Nurse" is "Healthcare and clinical" and also "Registered Nurse" */

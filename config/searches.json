@@ -283,6 +283,8 @@
     "budgetMs": 1500000
   },
   "muse": {
+    "enabled": false,
+    "_note": "Switched off Dec 20, 2026: The Muse's public jobs API (themuse.com/api/public/jobs) answers HTTP 404 to every request since at least Nov 18, 2026 (24 failed requests a day, 0 postings). Set enabled to true to try it again.",
     "levels": [
       "Internship",
       "Entry Level",

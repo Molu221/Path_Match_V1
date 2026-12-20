@@ -108,7 +108,12 @@ const UA = "Mozilla/5.0 (compatible; path-match/1.0; +https://github.com/Molu221
 export async function fetchText(url, opts = {}) {
   const { headers, ...rest } = opts;
   const r = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { "User-Agent": UA, Accept: "application/json", ...(headers || {}) }, ...rest });
-  if (!r.ok) { const e = new Error("HTTP " + r.status); e.status = r.status; throw e; }
+  if (!r.ok) {
+    const e = new Error("HTTP " + r.status); e.status = r.status;
+    const ra = Number(r.headers && r.headers.get && r.headers.get("retry-after"));
+    if (ra > 0) e.retryAfter = ra;
+    throw e;
+  }
   return r.text();
 }
 /* one more try after a short wait, for the failures that are usually the network or a busy server and not a missing board:
@@ -117,6 +122,17 @@ export const transient = (e) => !!e && (e.name === "TimeoutError" || e.name === 
 export async function retryOnce(fn, waitMs = 4000) {
   try { return await fn(); }
   catch (e) { if (!transient(e)) throw e; await sleep(waitMs); return fn(); }
+}
+/* for a site that says "too many requests" (HTTP 429): wait as long as it asks (Retry-After), else 15 s then 30 s, and try again,
+   at most twice. Workday answered 429 to 113 requests on Dec 18 and to most of its sites on Dec 20, 2026. */
+export async function politely(fn, waits = [15000, 30000], sleepFn = sleep) {
+  for (let i = 0; ; i++) {
+    try { return await fn(); }
+    catch (e) {
+      if (i >= waits.length || !(e && (e.status === 429 || transient(e)))) throw e;
+      await sleepFn(Math.min(60000, e.retryAfter ? e.retryAfter * 1000 : waits[i]));
+    }
+  }
 }
 export async function fetchJson(url, opts = {}) {
   const t = await fetchText(url, opts);
@@ -485,10 +501,14 @@ export function canadaFacet(facets) {
 }
 const WD_CITIES = ["Canada", "Montreal", "Toronto", "Vancouver", "Calgary", "Ottawa", "Edmonton", "Winnipeg", "Halifax", "Quebec", "Mississauga", "stage", "intern"];
 /* Every Canadian posting of a career site: the title, place and age of all of them (20 per request), and the full text of the newest `maxDetails`. */
+/* Workday is one service for all its employers, and it limits how fast one visitor may ask: two employers at a time, 0.25 s
+   between requests and 1 s between employers. The full text is read for the 60 newest postings of each employer (100 before
+   Dec 20, 2026); the others keep their title, place and age. */
+export const WD_GAP = 250, WD_DETAILS = 60, WD_POOL = 2, WD_PAUSE = 1000;
 export async function workday(b, nowMs, log) {
   const base = `https://${b.host}/wday/cxs/${b.tenant}/${b.site}`;
-  const maxList = b.maxList || 3000, maxDetails = b.maxDetails ?? 100;
-  const page = (applied, off, q) => postJson(`${base}/jobs`, { appliedFacets: applied, limit: 20, offset: off, searchText: q || "" });
+  const maxList = b.maxList || 3000, maxDetails = b.maxDetails ?? WD_DETAILS;
+  const page = (applied, off, q) => politely(() => postJson(`${base}/jobs`, { appliedFacets: applied, limit: 20, offset: off, searchText: q || "" }));
   const first = await page({}, 0, "");
   const fac = canadaFacet(first.facets);
   const inCa = !!fac || !!b.allCanada;                                                          // allCanada: every posting of this site is in Canada (the config says so)
@@ -501,7 +521,7 @@ export async function workday(b, nowMs, log) {
       if (off === 0) total = d.total;
       for (const p of rows) found.set(p.externalPath, p);
       if (rows.length < 20 || (total && off + 20 >= total)) break;
-      await sleep(80);
+      await sleep(WD_GAP);
     }
   };
   if (fac) await read({ [fac.param]: fac.ids }, "", maxList);                                  // the site says which postings are in Canada
@@ -513,7 +533,7 @@ export async function workday(b, nowMs, log) {
   const out = [];
   for (const p of rows.slice(0, maxDetails)) {
     try {
-      const det = await fetchJson(`${base}${p.externalPath}`, { headers: { Accept: "application/json", "Accept-Language": "en-US" } });
+      const det = await politely(() => fetchJson(`${base}${p.externalPath}`, { headers: { Accept: "application/json", "Accept-Language": "en-US" } }));
       const i = det.jobPostingInfo || {};
       const loc = [i.location, ...(i.additionalLocations || [])].filter(Boolean).join(" / ") || p.locationsText || "";
       const posted = i.startDate ? Date.parse(i.startDate + "T00:00:00Z") : null;
@@ -524,7 +544,7 @@ export async function workday(b, nowMs, log) {
         sources: [{ src: "Workday", url: i.externalUrl || `https://${b.host}/${b.site}${p.externalPath}` }], desc: cut(stripHtml(i.jobDescription)),
       });
     } catch (e) { if (e.status !== 404) log(`Workday ${b.tenant} ${p.externalPath}: ${e.message}`); }
-    await sleep(80);
+    await sleep(WD_GAP);
   }
   /* the rest of the list is kept with its title, place and age only; the age is turned into a date so the record does not change from one day to the next */
   for (const p of rows.slice(maxDetails)) {
@@ -987,10 +1007,11 @@ export async function main({ nowMs = Date.now(), log = console.log, write = true
   /* 2. Workday career sites: a few requests per employer */
   if ((companies.workday || []).length) {
     const s = sources.Workday = { boards: 0, answered: 0, jobs: 0 };
-    await pool(companies.workday.map((b) => (typeof b === "string" ? workdayFromUrl(b) : b)), 3, async (b) => {
+    await pool(companies.workday.map((b) => (typeof b === "string" ? workdayFromUrl(b) : b)), WD_POOL, async (b) => {
       s.boards++;
       try { const jobs = await retryOnce(() => workday(b, nowMs, log)); s.answered++; s.jobs += jobs.length; all.push(...jobs); }
       catch (e) { if (e.status === 404 || e.status === 422) notFound.push(`Workday:${b.tenant}/${b.site}`); else { note(s, e); log(`Workday ${b.tenant}: ${e.message}`); } }
+      await sleep(WD_PAUSE);
     });
   }
 
