@@ -1,0 +1,857 @@
+{
+ "_note": "Every distinct Job Bank daily title (Dec 18, 2026 refresh) that the NOC library labelled by 'closest title' or 'cleaned title': 83 titles, all checked by hand against NOC 2021 (not a sample). 'accept' is every right NOC code; 'unsure' means the title alone cannot settle it. Prepared by Claude for Loïg Glo, Dec 20, 2026. Re-run: node tools/noc_accuracy.mjs --file test/fixtures/noc_closest_83.json --show",
+ "titles": [
+  {
+   "title": "aesthetic nurse",
+   "source": "cleaned title",
+   "got": "31301",
+   "got_name": "General duty registered nurses",
+   "accept": [
+    "31301"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "aircraft maintenance engineer (AME) (except avionics)",
+   "source": "cleaned title",
+   "got": "72404",
+   "got_name": "Aircraft mechanics",
+   "accept": [
+    "72404"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "business development coach",
+   "source": "cleaned title",
+   "got": "53201",
+   "got_name": "Coaches",
+   "accept": [
+    "11201"
+   ],
+   "verdict": "wrong",
+   "why": "a business coach is a consultant, not a sports coach"
+  },
+  {
+   "title": "hand screen printer - textile manufacturing",
+   "source": "cleaned title",
+   "got": "73401",
+   "got_name": "Printing press operators",
+   "accept": [
+    "73401",
+    "94120",
+    "94121"
+   ],
+   "verdict": "unsure",
+   "why": "textile screen printing could be a printing press or a textile machine occupation"
+  },
+  {
+   "title": "information technology (IT) support analyst",
+   "source": "cleaned title",
+   "got": "22221",
+   "got_name": "User support technicians",
+   "accept": [
+    "22221"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "logistics planner",
+   "source": "cleaned title",
+   "got": "21202",
+   "got_name": "Urban and land use planners",
+   "accept": [
+    "13201"
+   ],
+   "verdict": "wrong",
+   "why": "logistics planner is a production/transportation logistics coordinator"
+  },
+  {
+   "title": "millwork drafter",
+   "source": "cleaned title",
+   "got": "22212",
+   "got_name": "Drafting technologists",
+   "accept": [
+    "22212"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "OR (operating room) nurse",
+   "source": "cleaned title",
+   "got": "31301",
+   "got_name": "General duty registered nurses",
+   "accept": [
+    "31301"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "OT (occupational therapist)",
+   "source": "cleaned title",
+   "got": "31203",
+   "got_name": "Occupational therapists",
+   "accept": [
+    "31203"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "quality control technician (except chemical)",
+   "source": "cleaned title",
+   "got": "22302",
+   "got_name": "Industrial engineering and manufacturing technicians",
+   "accept": [
+    "22302"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "Refrigeration engineer | Residential and commercial service",
+   "source": "cleaned title",
+   "got": "21301",
+   "got_name": "Mechanical engineers",
+   "accept": [
+    "21301",
+    "72402"
+   ],
+   "verdict": "unsure",
+   "why": "'Refrigeration engineer' with 'residential and commercial service' could be an engineer or a refrigeration mechanic"
+  },
+  {
+   "title": "RN (registered nurse)",
+   "source": "cleaned title",
+   "got": "31301",
+   "got_name": "General duty registered nurses",
+   "accept": [
+    "31301"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "Aboriginal affairs development officer",
+   "source": "closest title",
+   "got": "41403",
+   "got_name": "Social policy researchers",
+   "accept": [
+    "41403"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "aide, operating room",
+   "source": "closest title",
+   "got": "33102",
+   "got_name": "Nurse aides, orderlies and patient service associates",
+   "accept": [
+    "33102"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "AME (aircraft maintenance engineer), mechanical systems",
+   "source": "closest title",
+   "got": "72404",
+   "got_name": "Aircraft mechanics",
+   "accept": [
+    "72404"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "artificial intelligence (AI) analyst",
+   "source": "closest title",
+   "got": "21211",
+   "got_name": "Data scientists",
+   "accept": [
+    "21211"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "asphalt worker",
+   "source": "closest title",
+   "got": "75110",
+   "got_name": "Construction trades helpers and labourers",
+   "accept": [
+    "75110"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "assistant spa manager",
+   "source": "closest title",
+   "got": "60040",
+   "got_name": "Managers in customer and personal services",
+   "accept": [
+    "60040"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "auditor - finance",
+   "source": "closest title",
+   "got": "11100",
+   "got_name": "Financial auditors",
+   "accept": [
+    "11100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "autism support worker",
+   "source": "closest title",
+   "got": "42201",
+   "got_name": "Social and community service workers",
+   "accept": [
+    "42201"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "autobody technician - refinishing",
+   "source": "closest title",
+   "got": "72411",
+   "got_name": "Auto body collision, refinishing and glass technicians and damage repair estimators",
+   "accept": [
+    "72411"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "body department technician - motor vehicle manufacturing",
+   "source": "closest title",
+   "got": "72411",
+   "got_name": "Auto body collision, refinishing and glass technicians and damage repair estimators",
+   "accept": [
+    "72411",
+    "94200"
+   ],
+   "verdict": "unsure",
+   "why": "body department in vehicle manufacturing could be repair or assembly"
+  },
+  {
+   "title": "Certified Dental Assistant Chairside Dental Assistant",
+   "source": "closest title",
+   "got": "33100",
+   "got_name": "Dental assistants",
+   "accept": [
+    "33100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "child care provider - private home",
+   "source": "closest title",
+   "got": "44100",
+   "got_name": "Home child care providers",
+   "accept": [
+    "44100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "cleaner, rest rooms",
+   "source": "closest title",
+   "got": "65310",
+   "got_name": "Light duty cleaners",
+   "accept": [
+    "65310"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "clerk, night - hotel",
+   "source": "closest title",
+   "got": "64314",
+   "got_name": "Hotel front desk clerks",
+   "accept": [
+    "64314"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "cutter, plastics",
+   "source": "closest title",
+   "got": "94212",
+   "got_name": "Plastic products assemblers and finishers",
+   "accept": [
+    "94212"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "deliverer, parcels - courier service",
+   "source": "closest title",
+   "got": "74102",
+   "got_name": "Couriers and messengers",
+   "accept": [
+    "74102"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "dispatcher, motor vehicles",
+   "source": "closest title",
+   "got": "14404",
+   "got_name": "Dispatchers",
+   "accept": [
+    "14404"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "driver, gravel truck",
+   "source": "closest title",
+   "got": "73300",
+   "got_name": "Long-haul transport truck drivers",
+   "accept": [
+    "73300"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "driver, livestock",
+   "source": "closest title",
+   "got": "84120",
+   "got_name": "Specialized livestock workers",
+   "accept": [
+    "73300"
+   ],
+   "verdict": "wrong",
+   "why": "a livestock driver drives a transport truck"
+  },
+  {
+   "title": "driver, long haul",
+   "source": "closest title",
+   "got": "73300",
+   "got_name": "Long-haul transport truck drivers",
+   "accept": [
+    "73300"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "driver, mobile concrete mixer",
+   "source": "closest title",
+   "got": "73300",
+   "got_name": "Long-haul transport truck drivers",
+   "accept": [
+    "73300"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "early childhood educator (ece) - level 1",
+   "source": "closest title",
+   "got": "42202",
+   "got_name": "Early childhood educators",
+   "accept": [
+    "42202"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "early childhood educator (ece) - level 2",
+   "source": "closest title",
+   "got": "42202",
+   "got_name": "Early childhood educators",
+   "accept": [
+    "42202"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "early childhood educator (ece) - level 3",
+   "source": "closest title",
+   "got": "42202",
+   "got_name": "Early childhood educators",
+   "accept": [
+    "42202"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "environmental service worker (ESW) - hospital",
+   "source": "closest title",
+   "got": "65310",
+   "got_name": "Light duty cleaners",
+   "accept": [
+    "65310"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "farm labourer, grain",
+   "source": "closest title",
+   "got": "85101",
+   "got_name": "Harvesting labourers",
+   "accept": [
+    "85101"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "farm worker",
+   "source": "closest title",
+   "got": "85100",
+   "got_name": "Livestock labourers",
+   "accept": [
+    "85100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "farm worker, fruit",
+   "source": "closest title",
+   "got": "85101",
+   "got_name": "Harvesting labourers",
+   "accept": [
+    "85101"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "farm worker, grain",
+   "source": "closest title",
+   "got": "85101",
+   "got_name": "Harvesting labourers",
+   "accept": [
+    "85101"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "farm worker, tobacco",
+   "source": "closest title",
+   "got": "85101",
+   "got_name": "Harvesting labourers",
+   "accept": [
+    "85101"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "foreman/woman, concrete form builders - carpentry",
+   "source": "closest title",
+   "got": "22212",
+   "got_name": "Drafting technologists",
+   "accept": [
+    "72013"
+   ],
+   "verdict": "wrong",
+   "why": "a foreman of concrete form builders supervises carpenters"
+  },
+  {
+   "title": "foreman/woman, electrical mechanics",
+   "source": "closest title",
+   "got": "72020",
+   "got_name": "Contractors and supervisors, mechanic trades",
+   "accept": [
+    "72020"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "foreman/woman, heavy construction crew",
+   "source": "closest title",
+   "got": "72021",
+   "got_name": "Contractors and supervisors, heavy equipment operator crews",
+   "accept": [
+    "72021"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "foreman/woman, maintenance carpenters",
+   "source": "closest title",
+   "got": "72013",
+   "got_name": "Contractors and supervisors, carpentry trades",
+   "accept": [
+    "72013"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "head line cook",
+   "source": "closest title",
+   "got": "63200",
+   "got_name": "Cooks",
+   "accept": [
+    "63200"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "heating, ventilation and air conditioning (HVAC) technician",
+   "source": "closest title",
+   "got": "22301",
+   "got_name": "Mechanical engineering technologists",
+   "accept": [
+    "22301",
+    "72402"
+   ],
+   "verdict": "unsure",
+   "why": "an HVAC technician can be a technologist (design) or a mechanic (service)"
+  },
+  {
+   "title": "helper, form setter",
+   "source": "closest title",
+   "got": "75110",
+   "got_name": "Construction trades helpers and labourers",
+   "accept": [
+    "75110"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "helper, teacher's",
+   "source": "closest title",
+   "got": "43100",
+   "got_name": "Elementary and secondary school teacher assistants",
+   "accept": [
+    "43100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "hog farm workers supervisor",
+   "source": "closest title",
+   "got": "82030",
+   "got_name": "Agricultural service contractors",
+   "accept": [
+    "82030"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "information technology (IT) director",
+   "source": "closest title",
+   "got": "20012",
+   "got_name": "Computer and information systems managers",
+   "accept": [
+    "20012"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "injection moulder - plastic manufacturing",
+   "source": "closest title",
+   "got": "94111",
+   "got_name": "Moulding process operators - plastic processing",
+   "accept": [
+    "94111"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "inspector, police",
+   "source": "closest title",
+   "got": "40040",
+   "got_name": "Commissioned police officers and related occupations in public protection services",
+   "accept": [
+    "40040"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "installation and repair technician - telecommunications",
+   "source": "closest title",
+   "got": "22311",
+   "got_name": "Electronic service technicians (household and business equipment)",
+   "accept": [
+    "72205",
+    "72204"
+   ],
+   "verdict": "wrong",
+   "why": "telecommunications installation and repair is a telecom technician"
+  },
+  {
+   "title": "labourer, fruit farming",
+   "source": "closest title",
+   "got": "85101",
+   "got_name": "Harvesting labourers",
+   "accept": [
+    "85101"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "labourer, fur ranch",
+   "source": "closest title",
+   "got": "85100",
+   "got_name": "Livestock labourers",
+   "accept": [
+    "85100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "labourer, paving operations",
+   "source": "closest title",
+   "got": "75110",
+   "got_name": "Construction trades helpers and labourers",
+   "accept": [
+    "75110"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "lifeguard, pool",
+   "source": "closest title",
+   "got": "54100",
+   "got_name": "Program leaders and instructors in recreation and sport",
+   "accept": [
+    "54100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "manager, camp",
+   "source": "closest title",
+   "got": "60031",
+   "got_name": "Accommodation service managers",
+   "accept": [
+    "60031"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "mechanic, motor boats",
+   "source": "closest title",
+   "got": "72410",
+   "got_name": "Automotive service technicians",
+   "accept": [
+    "72423"
+   ],
+   "verdict": "wrong",
+   "why": "motor boat mechanics are in 'Motorcycle, all-terrain vehicle and other related mechanics'"
+  },
+  {
+   "title": "nurse practitioner - adult care",
+   "source": "closest title",
+   "got": "31302",
+   "got_name": "Nurse practitioners",
+   "accept": [
+    "31302"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "officer, contract management",
+   "source": "closest title",
+   "got": "12102",
+   "got_name": "Procurement and purchasing agents and officers",
+   "accept": [
+    "12102"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "online marketing manager",
+   "source": "closest title",
+   "got": "10022",
+   "got_name": "Advertising managers",
+   "accept": [
+    "10022"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "operator, forklift",
+   "source": "closest title",
+   "got": "75101",
+   "got_name": "Material handlers (equipment operators)",
+   "accept": [
+    "75101"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "operator, stone products machine",
+   "source": "closest title",
+   "got": "94103",
+   "got_name": "Stone forming and finishing workers",
+   "accept": [
+    "94103"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "packager, bakery products",
+   "source": "closest title",
+   "got": "95106",
+   "got_name": "Labourers in food and beverage processing",
+   "accept": [
+    "95106"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "patrolman/woman - security",
+   "source": "closest title",
+   "got": "42100",
+   "got_name": "Police officers (except commissioned)",
+   "accept": [
+    "64410"
+   ],
+   "verdict": "wrong",
+   "why": "a security patrol worker is a security guard, not a police officer"
+  },
+  {
+   "title": "plumber, maintenance and repair",
+   "source": "closest title",
+   "got": "72300",
+   "got_name": "Plumbers",
+   "accept": [
+    "72300"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "press operator - plastic manufacturing",
+   "source": "closest title",
+   "got": "73401",
+   "got_name": "Printing press operators",
+   "accept": [
+    "94111"
+   ],
+   "verdict": "wrong",
+   "why": "a press operator in plastic manufacturing runs plastics processing machines, not printing presses"
+  },
+  {
+   "title": "production day labourer - manufacturing",
+   "source": "closest title",
+   "got": "95104",
+   "got_name": "Labourers in rubber and plastic products manufacturing",
+   "accept": [
+    "95109"
+   ],
+   "verdict": "wrong",
+   "why": "a general production labourer, not specifically rubber and plastics"
+  },
+  {
+   "title": "professor, university",
+   "source": "closest title",
+   "got": "41200",
+   "got_name": "University professors and lecturers",
+   "accept": [
+    "41200"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "reel oven operator - food and beverage processing",
+   "source": "closest title",
+   "got": "94140",
+   "got_name": "Process control operators, food and beverage processing",
+   "accept": [
+    "94140"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "sales director - retail",
+   "source": "closest title",
+   "got": "62010",
+   "got_name": "Retail sales supervisors",
+   "accept": [
+    "60020"
+   ],
+   "verdict": "wrong",
+   "why": "a retail sales director manages, not supervises"
+  },
+  {
+   "title": "secondary school teacher's assistant",
+   "source": "closest title",
+   "got": "43100",
+   "got_name": "Elementary and secondary school teacher assistants",
+   "accept": [
+    "43100"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "senior software engineer",
+   "source": "closest title",
+   "got": "21231",
+   "got_name": "Software engineers and designers",
+   "accept": [
+    "21231"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "supervisor, bakery plant",
+   "source": "closest title",
+   "got": "92012",
+   "got_name": "Supervisors, food and beverage processing",
+   "accept": [
+    "92012"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "supervisor, cost accounting",
+   "source": "closest title",
+   "got": "12011",
+   "got_name": "Supervisors, finance and insurance office workers",
+   "accept": [
+    "12011"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "supervisor, delivery drivers",
+   "source": "closest title",
+   "got": "72024",
+   "got_name": "Supervisors, motor transport and other ground transit operators",
+   "accept": [
+    "72024"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "supervisor, line and cable installation and maintenance",
+   "source": "closest title",
+   "got": "72011",
+   "got_name": "Contractors and supervisors, electrical trades and telecommunications occupations",
+   "accept": [
+    "72011"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "Technicien comptable - immobilier",
+   "source": "closest title",
+   "got": "12200",
+   "got_name": "Accounting technicians and bookkeepers",
+   "accept": [
+    "12200"
+   ],
+   "verdict": "right"
+  },
+  {
+   "title": "testing, adjusting and balancing (tab) technician for heating, ventilating and air conditioning (hvac)",
+   "source": "closest title",
+   "got": "11201",
+   "got_name": "Professional occupations in business management consulting",
+   "accept": [
+    "22301",
+    "72402"
+   ],
+   "verdict": "wrong",
+   "why": "a TAB technician balances HVAC systems: a technologist or a refrigeration and air conditioning mechanic"
+  },
+  {
+   "title": "tractor-trailer truck driver",
+   "source": "closest title",
+   "got": "73300",
+   "got_name": "Long-haul transport truck drivers",
+   "accept": [
+    "73300"
+   ],
+   "verdict": "right"
+  }
+ ]
+}

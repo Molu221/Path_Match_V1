@@ -26,6 +26,12 @@ ok(`no more than 6 get a wrong one (${by.all.wrong})`, by.all.wrong <= 6, by.all
 ok(`Job Bank titles: at least 46 of 50 (${by["Job Bank"].right})`, by["Job Bank"].right >= 46);
 ok(`titles of the other sites: at least 33 of 50, up from 19 (${by["other sites"].right})`, by["other sites"].right >= 33);
 
+/* ---------- the 83 "closest title" and "cleaned title" matches of Dec 18, 2026, all checked by hand ---------- */
+const closest = JSON.parse(fs.readFileSync(path.join(ROOT, "test", "fixtures", "noc_closest_83.json"), "utf8")).titles;
+const cm = measure(lib, closest).by;
+ok(`closest and cleaned titles: at least 68 of 83 right, as checked on Dec 20 (${cm.all.right})`, cm.all.right >= 68, cm.all);
+ok(`closest and cleaned titles: no more than 11 wrong (${cm.all.wrong})`, cm.all.wrong <= 11, cm.all);
+
 /* ---------- cleaning ---------- */
 ok("a title found before keeps its occupation: driver, school bus", noc("driver, school bus") === "73301" || noc("driver, school bus") === nl.nocForTitle(lib, "school bus driver").noc);
 ok("level and contract words go: Retail part time Cashier -> cashier", noc("Retail part time Cashier") === "65100");

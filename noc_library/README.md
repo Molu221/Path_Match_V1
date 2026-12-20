@@ -61,6 +61,19 @@ On the 962 Job Bank titles of Nov 17, no title found before changes occupation; 
 settle vague titles was tried and made it worse (113 right → 102, wrong 8 → 25 on 140 titles): `findOccupations` was built for
 CVs and is misled by the company text of a posting, so it is not used for titles.
 
+**Measured again on Dec 20, 2026** on the real Job Bank feed of Dec 18: all 83 different titles that were found as
+**closest title** (71) or **cleaned title** (12), checked by hand (`test/fixtures/noc_closest_83.json`,
+`node tools/noc_accuracy.mjs --file test/fixtures/noc_closest_83.json --show`; details in `reports/noc_closest_check.md`):
+
+| | Right | Wrong | Unsure | Right, 95% interval |
+| --- | --- | --- | --- | --- |
+| Closest title (71) | 60 | 9 | 2 | 84.5% (74–91%) |
+| Cleaned title (12) | 8 | 2 | 2 | 66.7% (39–86%) |
+| All 83 | 68 | 11 | 4 | 81.9% (72–89%) |
+
+Weighted by postings, 16 of the 1,714 postings with these titles (0.9%) get a wrong occupation. The three causes and their
+fixes are in the report.
+
 ## Monthly update: titles, languages, wages and outlooks
 
 `.github/workflows/noc-monthly.yml` runs on the 6th of each month (or from the Actions tab) and, if the tests pass, saves the update to the site:
