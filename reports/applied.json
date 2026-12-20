@@ -1,37 +1,44 @@
 {
- "at": "2026-12-14T01:24:43.777Z",
+ "at": "2026-12-20T15:35:02.878Z",
  "boards": {
-  "ashby": [
-   "accord",
-   "beaconholdings"
-  ],
-  "bamboohr": [
-   "allrock",
-   "archmillhouse",
-   "associationfornewcanadians",
-   "bgcokanagan"
-  ],
-  "smartrecruiters": [
-   "associationfornewcanadians"
+  "workable": [
+   "kognitive-sales-solutions"
   ],
   "greenhouse": [
-   "babylist"
+   "bgbx",
+   "bradken",
+   "purposemed",
+   "axon",
+   "grafanalabs"
+  ],
+  "bamboohr": [
+   "volatus",
+   "ajmenvironmental",
+   "terrestrialenergy",
+   "broadway",
+   "eaglebuilderslp",
+   "facetofacegames",
+   "estruxture",
+   "inuvialuit",
+   "linmac",
+   "makespace",
+   "minga",
+   "vendasta"
+  ],
+  "lever": [
+   "okanagan"
+  ],
+  "breezy": [
+   "spark-power",
+   "google"
+  ],
+  "smartrecruiters": [
+   "sapitbusinesssysteme",
+   "pilotcompany",
+   "scalian"
   ]
  },
- "workday": [
-  {
-   "tenant": "southlake",
-   "site": "southlake",
-   "canada": 69,
-   "total": 69
-  },
-  {
-   "tenant": "synechron",
-   "site": "synechroncareers",
-   "canada": 7,
-   "total": 124
-  }
- ],
+ "workday": [],
  "review": [],
  "workdaySkipped": []
 }

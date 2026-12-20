@@ -1,44 +1,7 @@
 {
- "at": "2026-12-14T01:24:43.654Z",
+ "at": "2026-12-20T15:35:02.793Z",
  "known": [],
  "checked": 66,
- "found": 2,
- "hits": {
-  "southlake": [
-   {
-    "host": "southlake.wd10.myworkdayjobs.com",
-    "tenant": "southlake",
-    "site": "southlake",
-    "total": 69,
-    "canada": 69,
-    "facet": "locations"
-   },
-   {
-    "host": "southlake.wd10.myworkdayjobs.com",
-    "tenant": "southlake",
-    "site": "Southlake",
-    "total": 69,
-    "canada": 69,
-    "facet": "locations"
-   }
-  ],
-  "synechron": [
-   {
-    "host": "synechron.wd1.myworkdayjobs.com",
-    "tenant": "synechron",
-    "site": "synechroncareers",
-    "total": 124,
-    "canada": 7,
-    "facet": "locationCountry"
-   },
-   {
-    "host": "synechron.wd1.myworkdayjobs.com",
-    "tenant": "synechron",
-    "site": "SynechronCareers",
-    "total": 124,
-    "canada": 7,
-    "facet": "locationCountry"
-   }
-  ]
- }
+ "found": 0,
+ "hits": {}
 }

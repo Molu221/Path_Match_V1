@@ -1,159 +1,390 @@
 {
- "at": "2026-12-14T01:21:14.141Z",
+ "at": "2026-12-20T15:30:18.503Z",
  "checked": 300,
- "found": 9,
+ "found": 25,
  "hits": {
-  "TELUS Health": {
-   "breezy": [
+  "Kognitive Sales Solutions": {
+   "workable": [
     {
-     "slug": "telus",
-     "montrealJobs": 1,
-     "company": "TELUS",
+     "slug": "kognitive-sales-solutions",
+     "montrealJobs": 124,
+     "company": "Kognitive Sales Solutions",
      "sample": [
-      "Manager, Data & AI Transformations (Toronto, ON)"
+      "Bilingual Field Sales Representative (FR/EN) (Gatineau, Quebec, Canada)",
+      "Credit Card Representative- Travel Team (Windsor, Ontario, Canada)",
+      "Credit Card Representative- Travel Team (Essex, Ontario, Canada)"
      ]
     }
    ]
   },
-  "Accord Technologies Inc.": {
-   "ashby": [
-    {
-     "slug": "accord",
-     "montrealJobs": 1,
-     "company": "Accord",
-     "sample": [
-      "Senior Enterprise Customer Success Manager (Toronto)"
-     ]
-    }
-   ]
-  },
-  "AllRock Consulting Limited": {
-   "bamboohr": [
-    {
-     "slug": "allrock",
-     "montrealJobs": 24,
-     "company": "Allrock",
-     "sample": [
-      "Civil/Field Engineering Technician (Corner Brook, Newfoundland and Labrador)",
-      "Civil/Field Engineering Technician (Gander, Newfoundland and Labrador)",
-      "Civil/Field Engineering Technician (Mount Pearl, Newfoundland and Labrador)"
-     ]
-    }
-   ]
-  },
-  "AMAZING HANDS LTD.": {
-   "bamboohr": [
-    {
-     "slug": "amazing",
-     "montrealJobs": 1,
-     "company": "Amazing",
-     "sample": [
-      "Video Editor / Camera Operator (150 Mile House, British Columbia)"
-     ]
-    }
-   ]
-  },
-  "Archmill House": {
-   "bamboohr": [
-    {
-     "slug": "archmillhouse",
-     "montrealJobs": 5,
-     "company": "Archmillhouse",
-     "sample": [
-      "Future Opportunities (Ancaster, Ontario)",
-      "Logistics Supervisor (Ancaster, Ontario)",
-      "Business Development Manager (Ancaster, Ontario)"
-     ]
-    }
-   ]
-  },
-  "Association for New Canadians": {
-   "smartrecruiters": [
-    {
-     "slug": "associationfornewcanadians",
-     "montrealJobs": 1,
-     "company": "Association for New Canadians",
-     "sample": [
-      "Product Specialist (St. John's, NL, ca)"
-     ]
-    }
-   ],
-   "bamboohr": [
-    {
-     "slug": "associationfornewcanadians",
-     "montrealJobs": 9,
-     "company": "Associationfornewcanadians",
-     "sample": [
-      "Financial Controller (St. John's, Newfoundland and Labrador)",
-      "Director of Programs (St. John's, Newfoundland and Labrador)",
-      "Revenue Development, Innovation & Strategic Partnerships Advisor (St. John's, Newfoundland and Labrador)"
-     ]
-    }
-   ]
-  },
-  "Babylist": {
+  "BGBx": {
    "greenhouse": [
     {
-     "slug": "babylist",
-     "montrealJobs": 9,
-     "company": "Babylist",
+     "slug": "bgbx",
+     "montrealJobs": 20,
+     "company": "BGBx",
      "sample": [
-      "Corporate Finance Manager (Canada)",
-      "Corporate - General Interest (US and Canada) (United States & Canada  )",
-      "Director, Product Design - E-commerce (Canada)"
+      "Account Executive (Ontario, Canada )",
+      "Account Supervisor (Ontario, Canada)",
+      "Art Supervisor (Ontario, Canada)"
      ]
     }
    ]
   },
-  "Beacon Holdings": {
-   "ashby": [
-    {
-     "slug": "beaconholdings",
-     "montrealJobs": 28,
-     "company": "Beaconholdings",
-     "sample": [
-      "Paralegal, Legal Integration (Toronto, Ontario)",
-      "Investment Director (Toronto, Ontario)",
-      "Investment Lead (Toronto, Ontario)"
-     ]
-    }
-   ]
-  },
-  "BGC Okanagan": {
+  "Volatus Aerospace": {
    "bamboohr": [
     {
-     "slug": "bgcokanagan",
-     "montrealJobs": 44,
-     "company": "Bgcokanagan",
+     "slug": "volatus",
+     "montrealJobs": 11,
+     "company": "Volatus",
      "sample": [
-      "Inclusive Child Care Worker (Temporary) (Central Okanagan, British Columbia)",
-      "Program Leader  (Central Okanagan, British Columbia)",
-      "Program Leader – Recreation (Kelowna, British Columbia)"
+      "Aircraft Maintenance Engineer (M1 Licenced) (Edmonton, Alberta)",
+      "Revenue Accountant (Edmonton, Alberta)",
+      "Apprentice Aircraft Maintenance Engineer (AME) (Edmonton, Alberta)"
+     ]
+    }
+   ]
+  },
+  "AJM Environmental": {
+   "bamboohr": [
+    {
+     "slug": "ajmenvironmental",
+     "montrealJobs": 5,
+     "company": "Ajmenvironmental",
+     "sample": [
+      "Wildlife Technical Lead (Calgary, Alberta)",
+      "Intermediate Aquatics Biologist (Calgary, Alberta)",
+      "Junior Environmental Scientist / Technician (Calgary, Alberta)"
+     ]
+    }
+   ]
+  },
+  "Bradken": {
+   "greenhouse": [
+    {
+     "slug": "bradken",
+     "montrealJobs": 5,
+     "company": "Bradken",
+     "sample": [
+      "Apprentice Patternmaker (Apprenti-Modeleur) (Mont-Joli, Quebec, Canada)",
+      "Contremaître Post-Fonderie (Mont-Joli, Canada)",
+      "Induction Bending Operator (Edmonton, Alberta, Canada)"
+     ]
+    }
+   ]
+  },
+  "Okanagan College": {
+   "lever": [
+    {
+     "slug": "okanagan",
+     "montrealJobs": 61,
+     "company": "Okanagan",
+     "sample": [
+      "Associate Director, Entrepreneurship (Kelowna, BC / Kelowna, BC)",
+      "Buyer, Procurement Services (Kelowna, BC / Kelowna, BC)",
+      "Central Stores Attendant - On Call (Kelowna, BC / Kelowna, BC)"
+     ]
+    }
+   ]
+  },
+  "PurposeMed": {
+   "greenhouse": [
+    {
+     "slug": "purposemed",
+     "montrealJobs": 4,
+     "company": "PurposeMed",
+     "sample": [
+      "Accountant (Remote - Canada)",
+      "Apply for Future Opportunities (Canada) (Remote - Canada)",
+      "IT Support Specialist (Remote - Canada)"
+     ]
+    }
+   ]
+  },
+  "Spark Power": {
+   "breezy": [
+    {
+     "slug": "spark-power",
+     "montrealJobs": 38,
+     "company": "Spark Power",
+     "sample": [
+      "Application Support Analyst (Mississauga, ON)",
+      "Apprentice Electrician 309 Level 3, 4 & 5 (Brockville, ON)",
+      "Apprentice Electrician 309 Level 3,4, and 5 (Cambridge, ON)"
+     ]
+    }
+   ]
+  },
+  "Terrestrial Energy": {
+   "bamboohr": [
+    {
+     "slug": "terrestrialenergy",
+     "montrealJobs": 4,
+     "company": "Terrestrialenergy",
+     "sample": [
+      "Reactor Physics Intern (Nuclear Engineering) (Oakville, Ontario)",
+      "Civil Engineering Intern  (Oakville, Ontario)",
+      "Instrumentation and Control Engineering Intern (Oakville, Ontario)"
+     ]
+    }
+   ]
+  },
+  "SAP IT Business Systeme": {
+   "smartrecruiters": [
+    {
+     "slug": "sapitbusinesssysteme",
+     "montrealJobs": 48,
+     "company": "SAP IT Business Systeme",
+     "sample": [
+      "Domain Advisor Expert – AI Advisory - Consumer (Toronto, ON, ca)",
+      "Expert en Chef en Ingénierie de Plateforme – Joule Studio (Montréal, QC, ca)",
+      "Chief Platform Engineering Expert - Joule Studio (Montréal, QC, ca)"
+     ]
+    }
+   ]
+  },
+  "Axon": {
+   "greenhouse": [
+    {
+     "slug": "axon",
+     "montrealJobs": 8,
+     "company": "Axon",
+     "sample": [
+      "Field Deployment Engineer - Counter UAS (Canada)",
+      "Implementation Analyst II - Records Management (Canada)",
+      "Mission Engineer - Vancouver, British Columbia (Canada-British Columbia-Remote)"
+     ]
+    }
+   ]
+  },
+  "BROADWAY TRUCKING": {
+   "bamboohr": [
+    {
+     "slug": "broadway",
+     "montrealJobs": 16,
+     "company": "Broadway",
+     "sample": [
+      "VRF/VRV Service Technician HVAC/r (Burnaby, British Columbia)",
+      "Mechanical & HVACR Estimator (Intermediate)  (Burnaby, British Columbia)",
+      "HVACr Journeyman, Installation and Retrofit (Burnaby, British Columbia)"
+     ]
+    }
+   ]
+  },
+  "College of Physicians & Surgeons of Ont.": {
+   "bamboohr": [
+    {
+     "slug": "college",
+     "montrealJobs": 1,
+     "company": "College",
+     "sample": [
+      "Marketing Manager (Vancouver, British Columbia)"
+     ]
+    }
+   ]
+  },
+  "Eagle Builders LP": {
+   "bamboohr": [
+    {
+     "slug": "eaglebuilderslp",
+     "montrealJobs": 11,
+     "company": "Eaglebuilderslp",
+     "sample": [
+      "General Application (Blackfalds, Alberta)",
+      "Site Supervisor (Blackfalds, Alberta)",
+      "Structural Grouting & Patching Crew Member (Blackfalds, Alberta)"
+     ]
+    }
+   ]
+  },
+  "Face to Face Games": {
+   "bamboohr": [
+    {
+     "slug": "facetofacegames",
+     "montrealJobs": 10,
+     "company": "Facetofacegames",
+     "sample": [
+      "Commis au traitement  // Processing Associate (Montreal, Quebec)",
+      "Associé d’entrepôts // Warehouse Associate (Montreal, Quebec)",
+      "Évaluateur / Appraiser (Montreal, Quebec)"
+     ]
+    }
+   ]
+  },
+  "Estruxture Data Centers": {
+   "bamboohr": [
+    {
+     "slug": "estruxture",
+     "montrealJobs": 26,
+     "company": "Estruxture",
+     "sample": [
+      "Data Center Infrastructure Design Engineer (Toronto, Ontario)",
+      "Vice-president, approvisionnement | Vice President, Procurement (Montreal, Quebec)",
+      "Vice President, Procurement (Toronto, Ontario)"
+     ]
+    }
+   ]
+  },
+  "Google": {
+   "breezy": [
+    {
+     "slug": "google",
+     "montrealJobs": 1,
+     "company": "Portofino Bakery",
+     "sample": [
+      "Production & Packaging Team Member (Morning) (Saanichton, BC)"
+     ]
+    }
+   ]
+  },
+  "Grafana Labs": {
+   "greenhouse": [
+    {
+     "slug": "grafanalabs",
+     "montrealJobs": 12,
+     "company": "Grafana Labs",
+     "sample": [
+      "Deal Manager, Commercialization & Pricing | Canada | Remote  (Canada (Remote))",
+      "Engineering Manager - Grafana Infrastructure | Canada | Remote (Canada (Remote))",
+      "Netsuite Systems Manager | EST Canada | Remote (Canada (Remote))"
+     ]
+    }
+   ]
+  },
+  "Inuvialuit Regional Corporation": {
+   "bamboohr": [
+    {
+     "slug": "inuvialuit",
+     "montrealJobs": 34,
+     "company": "Inuvialuit",
+     "sample": [
+      "ISR Cook - Ulukhaktok (ISR, Northwest Territories)",
+      "Night Auditor (Inuvik, Northwest Territories)",
+      "Front Desk Agent (Inuvik, Northwest Territories)"
+     ]
+    }
+   ]
+  },
+  "Linmac LLP": {
+   "bamboohr": [
+    {
+     "slug": "linmac",
+     "montrealJobs": 4,
+     "company": "Linmac",
+     "sample": [
+      "Corporate Associate Lawyer (Toronto, Ontario)",
+      "Corporate Law Clerk (Toronto, Ontario)",
+      "Articling Student – Tax & Corporate Law (Calgary, Alberta)"
+     ]
+    }
+   ]
+  },
+  "Make Space": {
+   "bamboohr": [
+    {
+     "slug": "makespace",
+     "montrealJobs": 2,
+     "company": "Makespace",
+     "sample": [
+      "Human Resources Professional (Learning and Development) (New Westminster, British Columbia)",
+      "Manager, Contact Centre (Vaughan, Ontario)"
+     ]
+    }
+   ]
+  },
+  "Minga": {
+   "bamboohr": [
+    {
+     "slug": "minga",
+     "montrealJobs": 2,
+     "company": "Minga",
+     "sample": [
+      "General Interest (Kelowna, British Columbia)",
+      "Sales Development Representative - SDR (BDR) (Kelowna, British Columbia)"
+     ]
+    }
+   ]
+  },
+  "Pilot Company": {
+   "smartrecruiters": [
+    {
+     "slug": "pilotcompany",
+     "montrealJobs": 44,
+     "company": "Pilot Company",
+     "sample": [
+      "Cashier (Hope, BC, ca)",
+      "Cashier (Portage La Prairie, MB, ca)",
+      "Janitorial Maintenance (Portage La Prairie, MB, ca)"
+     ]
+    }
+   ]
+  },
+  "Scalian": {
+   "smartrecruiters": [
+    {
+     "slug": "scalian",
+     "montrealJobs": 19,
+     "company": "Scalian",
+     "sample": [
+      "Responsable Technique Unité de Puissance / Tech Lead Power Unit (Montreal, ca)",
+      "Concepteur de logiciels embarqués / Embedded Software Developer (Montreal, ca)",
+      "Consultant en implémentation – Plateforme de trading / Implementation Consultant – Trading platform (Montreal, ca)"
+     ]
+    }
+   ]
+  },
+  "Vendasta": {
+   "bamboohr": [
+    {
+     "slug": "vendasta",
+     "montrealJobs": 8,
+     "company": "Vendasta",
+     "sample": [
+      "AI Activation Strategist (Client Management / Non-Engineering) (Saskatoon, Saskatchewan)",
+      "Growth Marketer (Saskatoon, Saskatchewan)",
+      "Director of Finance (Saskatoon, Saskatchewan)"
      ]
     }
    ]
   }
  },
  "slugsByKind": {
-  "breezy": [
-   "telus"
-  ],
-  "ashby": [
-   "accord",
-   "beaconholdings"
-  ],
-  "bamboohr": [
-   "allrock",
-   "amazing",
-   "archmillhouse",
-   "associationfornewcanadians",
-   "bgcokanagan"
-  ],
-  "smartrecruiters": [
-   "associationfornewcanadians"
+  "workable": [
+   "kognitive-sales-solutions"
   ],
   "greenhouse": [
-   "babylist"
+   "axon",
+   "bgbx",
+   "bradken",
+   "grafanalabs",
+   "purposemed"
+  ],
+  "bamboohr": [
+   "ajmenvironmental",
+   "broadway",
+   "college",
+   "eaglebuilderslp",
+   "estruxture",
+   "facetofacegames",
+   "inuvialuit",
+   "linmac",
+   "makespace",
+   "minga",
+   "terrestrialenergy",
+   "vendasta",
+   "volatus"
+  ],
+  "lever": [
+   "okanagan"
+  ],
+  "breezy": [
+   "google",
+   "spark-power"
+  ],
+  "smartrecruiters": [
+   "pilotcompany",
+   "sapitbusinesssysteme",
+   "scalian"
   ]
  }
 }
