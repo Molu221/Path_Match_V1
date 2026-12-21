@@ -1,272 +1,151 @@
 [
  {
-  "phrase": "Core Values",
-  "postings": 264,
-  "trades": 67,
+  "phrase": "unit group",
+  "postings": 127,
+  "trades": 31,
   "seen_in": [
-   "Sushi Chef - JOEY Bentall",
-   "Strategic Development Program (SDP) - HVAC",
-   "Server Liaison - JOEY King Street",
-   "Kitchen Recruit / Dishwasher - JOEY Burnaby"
+   "assistant cook",
+   "operating officer - administration",
+   "licensed cook",
+   "cook"
   ]
  },
  {
   "phrase": "Senior Manager",
-  "postings": 235,
-  "trades": 36,
-  "seen_in": [
-   "Senior Manager AML Risk Insights",
-   "Senior Manager, Business Intelligence & Reporting",
-   "Senior Manager, Model Validation",
-   "Compensation Analyst II (Programs & Partnerships)"
-  ]
- },
- {
-  "phrase": "cutting edge",
-  "postings": 213,
-  "trades": 36,
-  "seen_in": [
-   "Sushi Chef - JOEY Bentall",
-   "Server Liaison - JOEY King Street",
-   "Kitchen Recruit / Dishwasher - JOEY Burnaby",
-   "Restaurant Manager - JOEY Kenaston"
-  ]
- },
- {
-  "phrase": "approach life",
-  "postings": 209,
-  "trades": 32,
-  "seen_in": [
-   "Sushi Chef - JOEY Bentall",
-   "Server Liaison - JOEY King Street",
-   "Kitchen Recruit / Dishwasher - JOEY Burnaby",
-   "Restaurant Manager - JOEY Kenaston"
-  ]
- },
- {
-  "phrase": "see things",
-  "postings": 155,
-  "trades": 26,
-  "seen_in": [
-   "Sushi Chef - JOEY Bentall",
-   "Server Liaison - JOEY King Street",
-   "Kitchen Recruit / Dishwasher - JOEY Burnaby",
-   "Chef de Partie / Jr. Sous Chef - JOEY Yorkdale"
-  ]
- },
- {
-  "phrase": "changing environment",
-  "postings": 140,
-  "trades": 48,
-  "seen_in": [
-   "Responsable Growth Marketing | Founding Growth Marketing Lead",
-   "International Admissions Officer",
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District"
-  ]
- },
- {
-  "phrase": "flexible schedules",
-  "postings": 101,
-  "trades": 28,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Sales Rep - Weekly Pay - Flexible Work"
-  ]
- },
- {
-  "phrase": "Right now",
-  "postings": 99,
-  "trades": 27,
-  "seen_in": [
-   "Baker-Full Time",
-   "Sales Team Leader",
-   "Baker",
-   "Sales Assistant - COBS Bread - FT or PT"
-  ]
- },
- {
-  "phrase": "loyal customers",
   "postings": 98,
-  "trades": 27,
+  "trades": 18,
   "seen_in": [
-   "Baker-Full Time",
-   "Sales Team Leader",
-   "Baker",
-   "Sales Assistant - COBS Bread - FT or PT"
+   "Senior Manager, Special Operations (The Pets Table)",
+   "Deal Strategy and Enablement, Senior Manager",
+   "Senior Manager, Integrated Growth Marketing: GTM Lead",
+   "Senior Manager, Software Engineering"
   ]
  },
  {
-  "phrase": "see care",
-  "postings": 89,
-  "trades": 17,
+  "phrase": "Genuine Warmth",
+  "postings": 97,
+  "trades": 20,
   "seen_in": [
-   "General Application Form - JOEY Kenaston",
-   "Server Liaison - JOEY King Street",
+   "Kitchen Recruit / Dishwasher - JOEY Burnaby",
+   "Restaurant Manager - JOEY Kenaston",
    "Chef de Partie - JOEY Eau Claire",
    "Chef de Partie - JOEY Chinook"
   ]
  },
  {
-  "phrase": "unique path",
-  "postings": 89,
-  "trades": 21,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
-  ]
- },
- {
-  "phrase": "right attitude",
-  "postings": 88,
-  "trades": 22,
-  "seen_in": [
-   "Baker-Full Time",
-   "Full-time Baker - The Annex",
-   "Baker",
-   "Sales Assistant - COBS Bread - FT or PT"
-  ]
- },
- {
-  "phrase": "LOCAL Public Eatery",
-  "postings": 88,
-  "trades": 18,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
-  ]
- },
- {
   "phrase": "plan menus",
-  "postings": 87,
-  "trades": 20,
+  "postings": 93,
+  "trades": 23,
   "seen_in": [
+   "assistant cook",
+   "licensed cook",
    "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
+   "pizza cook"
   ]
  },
  {
   "phrase": "estimate food",
-  "postings": 86,
-  "trades": 19,
+  "postings": 91,
+  "trades": 21,
   "seen_in": [
+   "assistant cook",
+   "licensed cook",
    "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
-  ]
- },
- {
-  "phrase": "unexpectedly memorable",
-  "postings": 86,
-  "trades": 18,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
-  ]
- },
- {
-  "phrase": "exterior tells",
-  "postings": 86,
-  "trades": 18,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
-  ]
- },
- {
-  "phrase": "become experts",
-  "postings": 86,
-  "trades": 18,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
-  ]
- },
- {
-  "phrase": "unit group",
-  "postings": 84,
-  "trades": 19,
-  "seen_in": [
-   "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
-  ]
- },
- {
-  "phrase": "respond quickly",
-  "postings": 84,
-  "trades": 25,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
+   "pizza cook"
   ]
  },
  {
   "phrase": "determine size",
-  "postings": 82,
+  "postings": 88,
   "trades": 17,
   "seen_in": [
+   "assistant cook",
+   "licensed cook",
    "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
-  ]
- },
- {
-  "phrase": "expect intensity",
-  "postings": 81,
-  "trades": 15,
-  "seen_in": [
-   "General Application Form - JOEY Kenaston",
-   "Server Liaison - JOEY King Street",
-   "Dishwasher - JOEY Sherwood Park",
-   "General Application Form - JOEY Coquitlam"
+   "pizza cook"
   ]
  },
  {
   "phrase": "individual dishes",
-  "postings": 79,
-  "trades": 14,
+  "postings": 86,
+  "trades": 15,
   "seen_in": [
+   "assistant cook",
+   "licensed cook",
    "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
+   "pizza cook"
+  ]
+ },
+ {
+  "phrase": "special meals",
+  "postings": 85,
+  "trades": 15,
+  "seen_in": [
+   "assistant cook",
+   "licensed cook",
+   "cook",
+   "pizza cook"
+  ]
+ },
+ {
+  "phrase": "oversee buffets",
+  "postings": 85,
+  "trades": 15,
+  "seen_in": [
+   "assistant cook",
+   "licensed cook",
+   "cook",
+   "pizza cook"
   ]
  },
  {
   "phrase": "food portions",
-  "postings": 79,
+  "postings": 85,
+  "trades": 15,
+  "seen_in": [
+   "assistant cook",
+   "licensed cook",
+   "cook",
+   "pizza cook"
+  ]
+ },
+ {
+  "phrase": "1er cycle",
+  "postings": 84,
+  "trades": 23,
+  "seen_in": [
+   "Contrôleur interne en securite de l information senior",
+   "Analyste en sécurité opérationnelle sénior",
+   "Conseiller technologique infonuagique - intermédiaire",
+   "Analyste en télécommunication intermédiaire"
+  ]
+ },
+ {
+  "phrase": "long distances",
+  "postings": 81,
+  "trades": 16,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "vehicle systems",
+  "postings": 81,
   "trades": 14,
   "seen_in": [
-   "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "Automotive Test Driver"
   ]
  },
  {
   "phrase": "tip portion",
-  "postings": 78,
-  "trades": 16,
+  "postings": 80,
+  "trades": 17,
   "seen_in": [
    "Sushi Chef - JOEY Bentall",
    "Server Liaison - JOEY King Street",
@@ -275,1020 +154,1207 @@
   ]
  },
  {
-  "phrase": "special meals",
-  "postings": 78,
-  "trades": 13,
+  "phrase": "log books",
+  "postings": 79,
+  "trades": 15,
   "seen_in": [
-   "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
   ]
  },
  {
-  "phrase": "oversee buffets",
+  "phrase": "cold storage",
   "postings": 78,
-  "trades": 13,
-  "seen_in": [
-   "cook",
-   "first cook",
-   "ethnic food cook",
-   "line cook"
-  ]
- },
- {
-  "phrase": "Senior Analyst",
-  "postings": 75,
   "trades": 14,
   "seen_in": [
-   "Senior Engineer/ Senior Analyst Instrumentation and Control",
-   "Analyste principal(e) en intelligence d’affaires/ Senior Analyst, Business Intelligence (contrat 12 mois)",
-   "Real Estate Development - Senior Analyst/Analyst, Lease Management",
-   "Senior Analyst, Risk Management Solutions and Integrations"
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
   ]
  },
  {
-  "phrase": "people development",
+  "phrase": "transport cargo",
+  "postings": 78,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "straight-body trucks weighing",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "long-combination vehicle",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "Obtain special permits",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "Record cargo information",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "emergency roadside repairs",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "transport hazardous products",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "Plan trip",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "turning signals",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "secured properly",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "distance travelled",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "fuel consumption",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "Administer bills",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "board computers",
+  "postings": 77,
+  "trades": 13,
+  "seen_in": [
+   "long haul truck driver",
+   "tractor-trailer truck driver",
+   "class 1 truck driver",
+   "truck driver"
+  ]
+ },
+ {
+  "phrase": "cutting edge",
+  "postings": 75,
+  "trades": 22,
+  "seen_in": [
+   "Server Liaison - JOEY King Street",
+   "Shift Leader - JOEY Yorkdale",
+   "Shift Leader - JOEY Sherway Gardens",
+   "Chef de Partie / Jr. Sous Chef - JOEY Yorkdale"
+  ]
+ },
+ {
+  "phrase": "Date Competition closes",
+  "postings": 74,
+  "trades": 18,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
+  ]
+ },
+ {
+  "phrase": "keep records",
+  "postings": 74,
+  "trades": 24,
+  "seen_in": [
+   "retail butcher",
+   "child caregiver - private home",
+   "nanny",
+   "sandwich artist"
+  ]
+ },
+ {
+  "phrase": "approach life",
   "postings": 72,
+  "trades": 19,
+  "seen_in": [
+   "Server Liaison - JOEY King Street",
+   "Shift Leader - JOEY Yorkdale",
+   "Shift Leader - JOEY Sherway Gardens",
+   "Chef de Partie / Jr. Sous Chef - JOEY Yorkdale"
+  ]
+ },
+ {
+  "phrase": "Advise customers",
+  "postings": 70,
+  "trades": 24,
+  "seen_in": [
+   "retail sales associate",
+   "automotive service technician",
+   "inside sales representative",
+   "sales clerk"
+  ]
+ },
+ {
+  "phrase": "direct visitors",
+  "postings": 66,
   "trades": 16,
   "seen_in": [
-   "General Application Form - JOEY Kenaston",
-   "Server Liaison - JOEY King Street",
-   "General Application Form - JOEY Coquitlam",
-   "Server Liaison - JOEY Kelowna"
+   "medical office assistant",
+   "administrative assistant - office",
+   "receptionist-secretary",
+   "dental treatment coordinator"
   ]
  },
  {
-  "phrase": "re honest",
-  "postings": 70,
-  "trades": 15,
+  "phrase": "Greet customers",
+  "postings": 62,
+  "trades": 19,
   "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "supermarket cashier"
   ]
  },
  {
-  "phrase": "show kindness",
-  "postings": 70,
+  "phrase": "credit card",
+  "postings": 60,
+  "trades": 18,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "supermarket cashier"
+  ]
+ },
+ {
+  "phrase": "general farm",
+  "postings": 58,
+  "trades": 16,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm supervisor",
+   "farm worker, fruit"
+  ]
+ },
+ {
+  "phrase": "Pick row",
+  "postings": 57,
   "trades": 15,
   "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Dishwasher - LOCAL Public Eatery, River District"
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
+  ]
+ },
+ {
+  "phrase": "orchard crops",
+  "postings": 57,
+  "trades": 15,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
+  ]
+ },
+ {
+  "phrase": "transfer crates",
+  "postings": 57,
+  "trades": 15,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
+  ]
+ },
+ {
+  "phrase": "farm produce",
+  "postings": 57,
+  "trades": 15,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
+  ]
+ },
+ {
+  "phrase": "irrigate soil",
+  "postings": 56,
+  "trades": 15,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
+  ]
+ },
+ {
+  "phrase": "pack fruit",
+  "postings": 56,
+  "trades": 15,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
+  ]
+ },
+ {
+  "phrase": "garden beds",
+  "postings": 56,
+  "trades": 15,
+  "seen_in": [
+   "general labourer - farm",
+   "vineyard worker",
+   "farm worker, fruit",
+   "fruit farm labourer"
   ]
  },
  {
   "phrase": "Product Manager",
-  "postings": 68,
-  "trades": 16,
-  "seen_in": [
-   "Product Manager - Accounting",
-   "Product Manager, Workload Connectivity",
-   "Product Manager (12-18 Month Contract)",
-   "Product Manager, Ecosystem Risk"
-  ]
- },
- {
-  "phrase": "Senior Director",
-  "postings": 64,
-  "trades": 13,
-  "seen_in": [
-   "Senior Director, Manufacturing & Supply Chain",
-   "Senior Director, Program Delivery",
-   "Senior Director, AI Business Enablement",
-   "Senior Director, Enterprise Execution"
-  ]
- },
- {
-  "phrase": "pay rate",
-  "postings": 59,
-  "trades": 20,
-  "seen_in": [
-   "Retail Store Associate Part Time Winners/HomeSense School House",
-   "Sales Associate Marshalls/Homesense South Keys 762/114 - Seasonal",
-   "Retail Store Associate Part Time Winners Upper James Square",
-   "Part Time Sales Associate Eastgate Square"
-  ]
- },
- {
-  "phrase": "Occasional lifting",
-  "postings": 58,
-  "trades": 14,
-  "seen_in": [
-   "Sales Team Leader",
-   "Sales Assistant - COBS Bread - FT or PT",
-   "Sales Assistant - PART TIME",
-   "NEW Part Time - Sales Assistant - COBS Bread Larry Uteck"
-  ]
- },
- {
-  "phrase": "express interest",
-  "postings": 58,
-  "trades": 8,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "technical staff",
-  "postings": 57,
-  "trades": 19,
-  "seen_in": [
-   "Senior Engineering Professional",
-   "Member of Technical Staff, Data Analysis and Evaluation",
-   "Senior Member of Technical Staff, Safety and Security for Agents",
-   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)"
-  ]
- },
- {
-  "phrase": "stable internet connection",
-  "postings": 57,
-  "trades": 8,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "connect individuals",
   "postings": 55,
-  "trades": 6,
+  "trades": 9,
   "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
+   "Product Manager, Workload Connectivity",
+   "Product Manager, Store Operations Technology",
+   "Principal Product Manager, Enterprise Data Model",
+   "Responsable produit / Product Manager"
   ]
  },
  {
-  "phrase": "shape real-world decisions",
-  "postings": 54,
-  "trades": 5,
+  "phrase": "Program Summary",
+  "postings": 52,
+  "trades": 8,
   "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
   ]
  },
  {
-  "phrase": "genuine consumer feedback",
-  "postings": 54,
-  "trades": 5,
+  "phrase": "Wash windows",
+  "postings": 52,
+  "trades": 17,
   "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "re inviting individuals",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "often conducted remotely",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "share thoughtful opinions",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "receive study invitations",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "Research formats vary",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "digital feedback sessions",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "interest online today",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "Please remain cautious",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "message requesting payment",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "academic institutions",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "shape products",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "online interviews",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "feedback sessions",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "Flexible participation",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "video interviews",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "early access",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "unreleased products",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "exploring flexible",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "never charge",
-  "postings": 54,
-  "trades": 5,
-  "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Part-Time/Full-Time Research Panel. Entry Level. Receptionist or Typist Welcome"
-  ]
- },
- {
-  "phrase": "Liquor Service certification",
-  "postings": 53,
-  "trades": 11,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Host / Hostess - LOCAL Public Eatery, Penticton",
-   "Server - JOEY Bentall"
+   "house cleaner",
+   "housekeeping attendant",
+   "janitor",
+   "cleaner"
   ]
  },
  {
   "phrase": "Assistant Manager",
   "postings": 52,
-  "trades": 8,
+  "trades": 12,
   "seen_in": [
    "Assistant Manager",
    "Assistant Manager, Market Development",
-   "Procurement Assistant Manager, Facilities",
-   "Assistant Manager, Dundas St East"
+   "assistant manager - retail",
+   "restaurant assistant manager"
   ]
  },
  {
-  "phrase": "physical demands described",
+  "phrase": "special diets",
   "postings": 50,
-  "trades": 17,
+  "trades": 11,
   "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Account Manager - Surgical",
-   "Softgoods Associate (Part-Time)",
-   "Store Supervisor (Full-Time)"
+   "home support worker",
+   "Cook ",
+   "live-in caregiver - seniors",
+   "home support attendant"
+  ]
+ },
+ {
+  "phrase": "general direction",
+  "postings": 50,
+  "trades": 11,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "washing dishes",
+  "postings": 50,
+  "trades": 11,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "Catering Associate",
+   "home support attendant"
+  ]
+ },
+ {
+  "phrase": "Target Earnings",
+  "postings": 50,
+  "trades": 15,
+  "seen_in": [
+   "Sales Representative - St. Laurent Shopping Centre ",
+   "Sales Representative - Parkland Mall",
+   "Senior Customer Account Executive",
+   "Sales Representative - Waterfront Station/Metrotown"
+  ]
+ },
+ {
+  "phrase": "see things",
+  "postings": 49,
+  "trades": 13,
+  "seen_in": [
+   "Server Liaison - JOEY King Street",
+   "Chef de Partie / Jr. Sous Chef - JOEY Yorkdale",
+   "Host / Hostess / Guest Service Leader - JOEY Yorkdale",
+   "Line Cook / Prep Cook - JOEY Rideau"
+  ]
+ },
+ {
+  "phrase": "family disruption",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "Administer bedside",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "feeding clients",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "routine health",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "changing non",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "collecting specimens",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "agency supervisor",
+  "postings": 48,
+  "trades": 9,
+  "seen_in": [
+   "home support worker",
+   "live-in caregiver - seniors",
+   "home support attendant",
+   "attendant for persons with disabilities - home care"
+  ]
+ },
+ {
+  "phrase": "staff members",
+  "postings": 47,
+  "trades": 9,
+  "seen_in": [
+   "Registered Nurse (RN) - CICU Sponsorship - TFT",
+   "Finance Administrator - Full time",
+   "early childhood educator (ECE)",
+   "early childhood assistant"
+  ]
+ },
+ {
+  "phrase": "social development",
+  "postings": 45,
+  "trades": 9,
+  "seen_in": [
+   "elementary school teacher",
+   "elementary school substitute teacher",
+   "child care worker assistant",
+   "early childhood educator (ECE)"
+  ]
+ },
+ {
+  "phrase": "handle complaints",
+  "postings": 43,
+  "trades": 14,
+  "seen_in": [
+   "house cleaner",
+   "housekeeping attendant",
+   "cleaner",
+   "office cleaner"
+  ]
+ },
+ {
+  "phrase": "delivery dates",
+  "postings": 42,
+  "trades": 11,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "Supply Chain Account Manager"
+  ]
+ },
+ {
+  "phrase": "electronic commerce",
+  "postings": 42,
+  "trades": 11,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "changing rooms",
+  "postings": 42,
+  "trades": 13,
+  "seen_in": [
+   "house cleaner",
+   "housekeeping attendant",
+   "cleaner",
+   "office cleaner"
+  ]
+ },
+ {
+  "phrase": "clean lobbies",
+  "postings": 42,
+  "trades": 13,
+  "seen_in": [
+   "house cleaner",
+   "housekeeping attendant",
+   "cleaner",
+   "office cleaner"
+  ]
+ },
+ {
+  "phrase": "private residences",
+  "postings": 42,
+  "trades": 13,
+  "seen_in": [
+   "house cleaner",
+   "housekeeping attendant",
+   "cleaner",
+   "office cleaner"
+  ]
+ },
+ {
+  "phrase": "quote prices",
+  "postings": 41,
+  "trades": 10,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "credit terms",
+  "postings": 41,
+  "trades": 10,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "Operate computerized",
+  "postings": 41,
+  "trades": 10,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "labour costs",
+  "postings": 41,
+  "trades": 13,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "chef de partie"
+  ]
+ },
+ {
+  "phrase": "measuring tools",
+  "postings": 40,
+  "trades": 10,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "general information",
+  "postings": 40,
+  "trades": 11,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "Rouleau Manor",
+  "postings": 40,
+  "trades": 7,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1487)",
+   "Licensed Practical Nurse (2026-1445)"
+  ]
+ },
+ {
+  "phrase": "advice concerning specialized products",
+  "postings": 40,
+  "trades": 9,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "automatic debit payment",
+  "postings": 40,
+  "trades": 9,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "re-ordering systems",
+  "postings": 40,
+  "trades": 9,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "services sought",
+  "postings": 40,
+  "trades": 9,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "accept cash",
+  "postings": 40,
+  "trades": 9,
+  "seen_in": [
+   "retail sales associate",
+   "inside sales representative",
+   "sales clerk",
+   "retail sales representative"
+  ]
+ },
+ {
+  "phrase": "Provincial alcohol service certification",
+  "postings": 40,
+  "trades": 8,
+  "seen_in": [
+   "Restaurant Manager - JOEY Kenaston",
+   "Private Events Manager - JOEY Sherwood Park",
+   "Server - JOEY Bentall",
+   "Shift Leader - JOEY Burnaby"
+  ]
+ },
+ {
+  "phrase": "toilet habits",
+  "postings": 40,
+  "trades": 6,
+  "seen_in": [
+   "child care worker assistant",
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2"
+  ]
+ },
+ {
+  "phrase": "discuss progress",
+  "postings": 40,
+  "trades": 6,
+  "seen_in": [
+   "child care worker assistant",
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2"
+  ]
+ },
+ {
+  "phrase": "school-age children",
+  "postings": 40,
+  "trades": 6,
+  "seen_in": [
+   "child care worker assistant",
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2"
+  ]
+ },
+ {
+  "phrase": "determine specifications",
+  "postings": 39,
+  "trades": 9,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "industrial plants",
+  "postings": 39,
+  "trades": 9,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "visual standards",
+  "postings": 39,
+  "trades": 12,
+  "seen_in": [
+   "gas station supervisor",
+   "display designers supervisor",
+   "AE - Merchandise Leader (Part-Time)",
+   "sales supervisor - retail"
+  ]
+ },
+ {
+  "phrase": "install floor beams",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "materials made",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "Build foundations",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "lay subflooring",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "erect walls",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "roof systems",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "renovate residences",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "wooden structures",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
+  ]
+ },
+ {
+  "phrase": "construction workers",
+  "postings": 38,
+  "trades": 8,
+  "seen_in": [
+   "carpenter",
+   "framing carpenter",
+   "apprentice carpenter-joiner",
+   "carpenter-joiner"
   ]
  },
  {
   "phrase": "Senior Product Manager",
-  "postings": 50,
+  "postings": 38,
   "trades": 1,
   "seen_in": [
-   "Senior Product Manager - UI Platform",
-   "Senior Product Manager",
-   "Senior Product Manager, Echo MS",
-   "Senior Product Manager Vaccines"
+   "Senior Product Manager - Self service cloud",
+   "CA Senior Product Manager",
+   "Senior Product Manager, New Driver Experience",
+   "Senior Product Manager"
   ]
  },
  {
-  "phrase": "Engineering Manager",
-  "postings": 50,
+  "phrase": "issue receipts",
+  "postings": 38,
   "trades": 12,
   "seen_in": [
-   "Engineering Manager, New User Experience",
-   "Engineering Manager, Merchant Financials",
-   "Engineering Manager - Canada",
-   "Engineering Manager, Terminal Enterprise Features"
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
   ]
  },
  {
-  "phrase": "reading production schedules",
-  "postings": 49,
-  "trades": 17,
+  "phrase": "supply shortages",
+  "postings": 38,
+  "trades": 11,
   "seen_in": [
-   "Baker-Full Time",
-   "Full-time Baker - The Annex",
-   "Baker",
-   "Baker ( FT/PT)"
+   "gas station supervisor",
+   "display designers supervisor",
+   "sales supervisor - retail",
+   "retail store supervisor"
   ]
  },
  {
-  "phrase": "shaping dough",
-  "postings": 49,
-  "trades": 17,
-  "seen_in": [
-   "Baker-Full Time",
-   "Full-time Baker - The Annex",
-   "Baker",
-   "Baker ( FT/PT)"
-  ]
- },
- {
-  "phrase": "early riser",
-  "postings": 49,
-  "trades": 17,
-  "seen_in": [
-   "Baker-Full Time",
-   "Baker",
-   "Bakery Production Team Lead - FT + Benefits - West Bedford / Larry Uteck",
-   "Baker ( FT/PT)"
-  ]
- },
- {
-  "phrase": "subsidized medical coverage",
-  "postings": 49,
-  "trades": 15,
-  "seen_in": [
-   "Senior Software Engineer, Backend (Capacity Modeling)",
-   "Compensation Analyst II (Programs & Partnerships)",
-   "Senior Software Engineer, Fullstack (App Experience)",
-   "Senior Software Engineer"
-  ]
- },
- {
-  "phrase": "Technology Fast 50",
-  "postings": 48,
-  "trades": 15,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Product Marketing Manager, Operations",
-   "Sales Representative - Oshawa",
-   "Product Support Specialist "
-  ]
- },
- {
-  "phrase": "explains things clearly",
-  "postings": 48,
-  "trades": 14,
-  "seen_in": [
-   "Retail Store Associate Part Time Winners/HomeSense School House",
-   "Sales Associate Marshalls/Homesense South Keys 762/114 - Seasonal",
-   "Retail Store Associate Part Time Winners Upper James Square",
-   "Part Time Sales Associate Eastgate Square"
-  ]
- },
- {
-  "phrase": "everyone feel",
-  "postings": 48,
-  "trades": 14,
-  "seen_in": [
-   "Retail Store Associate Part Time Winners/HomeSense School House",
-   "Sales Associate Marshalls/Homesense South Keys 762/114 - Seasonal",
-   "Retail Store Associate Part Time Winners Upper James Square",
-   "Part Time Sales Associate Eastgate Square"
-  ]
- },
- {
-  "phrase": "committed teammate",
-  "postings": 48,
-  "trades": 14,
-  "seen_in": [
-   "Retail Store Associate Part Time Winners/HomeSense School House",
-   "Sales Associate Marshalls/Homesense South Keys 762/114 - Seasonal",
-   "Retail Store Associate Part Time Winners Upper James Square",
-   "Part Time Sales Associate Eastgate Square"
-  ]
- },
- {
-  "phrase": "addresses concerns",
-  "postings": 48,
-  "trades": 14,
-  "seen_in": [
-   "Retail Store Associate Part Time Winners/HomeSense School House",
-   "Sales Associate Marshalls/Homesense South Keys 762/114 - Seasonal",
-   "Retail Store Associate Part Time Winners Upper James Square",
-   "Part Time Sales Associate Eastgate Square"
-  ]
- },
- {
-  "phrase": "freshness commitment",
-  "postings": 47,
-  "trades": 16,
-  "seen_in": [
-   "Baker-Full Time",
-   "Baker",
-   "Baker ( FT/PT)",
-   "Baker - 4am start"
-  ]
- },
- {
-  "phrase": "empty bakery",
-  "postings": 47,
-  "trades": 16,
-  "seen_in": [
-   "Baker-Full Time",
-   "Baker",
-   "Baker ( FT/PT)",
-   "Baker - 4am start"
-  ]
- },
- {
-  "phrase": "artisan bread",
-  "postings": 47,
-  "trades": 16,
-  "seen_in": [
-   "Baker-Full Time",
-   "Baker",
-   "Baker ( FT/PT)",
-   "Baker - 4am start"
-  ]
- },
- {
-  "phrase": "delicious treats",
-  "postings": 47,
-  "trades": 16,
-  "seen_in": [
-   "Baker-Full Time",
-   "Baker",
-   "Baker ( FT/PT)",
-   "Baker - 4am start"
-  ]
- },
- {
-  "phrase": "mixing ingredients",
-  "postings": 47,
-  "trades": 16,
-  "seen_in": [
-   "Baker-Full Time",
-   "Full-time Baker - The Annex",
-   "Baker",
-   "Baker ( FT/PT)"
-  ]
- },
- {
-  "phrase": "processing everything",
-  "postings": 47,
-  "trades": 16,
-  "seen_in": [
-   "Baker-Full Time",
-   "Full-time Baker - The Annex",
-   "Baker",
-   "Baker ( FT/PT)"
-  ]
- },
- {
-  "phrase": "credit cards",
-  "postings": 47,
-  "trades": 9,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Credit Card Representative- Travel Team",
-   "Sales Representative - Toronto Premium Outlets"
-  ]
- },
- {
-  "phrase": "Vice President",
-  "postings": 46,
-  "trades": 16,
-  "seen_in": [
-   "Vice President, Client Integration (Program/Project Manager)",
-   "Vice President of Product",
-   "Vice President, Sales & Marketing",
-   "Vice President, Business Control Assurance"
-  ]
- },
- {
-  "phrase": "leaders started right",
-  "postings": 45,
-  "trades": 13,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Manager, Private Brand Engagement",
-   "Store Supervisor (Full-Time)"
-  ]
- },
- {
-  "phrase": "natural born leader",
-  "postings": 45,
-  "trades": 9,
-  "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Host / Hostess - LOCAL Public Eatery, Penticton",
-   "Shift Leader - LOCAL Public Eatery, Sherwood Park",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide"
-  ]
- },
- {
-  "phrase": "celebrate fresh",
-  "postings": 44,
-  "trades": 8,
-  "seen_in": [
-   "Sales Team Leader",
-   "Sales Assistant - COBS Bread - FT or PT",
-   "Sales Assistant - PART TIME",
-   "NEW Part Time - Sales Assistant - COBS Bread Larry Uteck"
-  ]
- },
- {
-  "phrase": "Replenish merchandise",
-  "postings": 42,
-  "trades": 9,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Cashier (Part-Time)"
-  ]
- },
- {
-  "phrase": "friendly demeanour",
-  "postings": 42,
-  "trades": 8,
-  "seen_in": [
-   "Sales Team Leader",
-   "Sales Assistant - COBS Bread - FT or PT",
-   "Sales Assistant - PART TIME",
-   "NEW Part Time - Sales Assistant - COBS Bread Larry Uteck"
-  ]
- },
- {
-  "phrase": "re going",
-  "postings": 42,
-  "trades": 9,
-  "seen_in": [
-   "Sales Team Leader",
-   "Sales Assistant - COBS Bread - FT or PT",
-   "Sales Assistant - PART TIME",
-   "NEW Part Time - Sales Assistant - COBS Bread Larry Uteck"
-  ]
- },
- {
-  "phrase": "involving firm grasping",
-  "postings": 41,
-  "trades": 9,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Store Supervisor (Full-Time)",
-   "Hardgoods Associate (Full-Time)"
-  ]
- },
- {
-  "phrase": "Giant Tiger store",
-  "postings": 41,
-  "trades": 9,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Store Supervisor (Full-Time)",
-   "Hardgoods Associate (Full-Time)"
-  ]
- },
- {
-  "phrase": "travailleurs sociaux",
-  "postings": 41,
-  "trades": 13,
-  "seen_in": [
-   "Travailleur(euse) social(e) - SAD à Chute-aux-Outardes | Côte-Nord",
-   "Infirmier(ère) - Psychiatrie Interne à Baie-Comeau | Côte-Nord",
-   "Technicienne en travail social (SAPA) en Cote Nord",
-   "Travailleur(se) social - Programme dépendance - Cote Nord"
-  ]
- },
- {
-  "phrase": "earn money",
-  "postings": 40,
-  "trades": 7,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "vehicle systems",
-  "postings": 40,
+  "phrase": "Administer policies",
+  "postings": 38,
   "trades": 12,
   "seen_in": [
-   "long haul truck driver",
-   "Automotive Test Driver",
-   "Vehicle Quality Control Associate",
-   "long haul driver"
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
+  ]
+ },
+ {
+  "phrase": "administrative operations",
+  "postings": 38,
+  "trades": 12,
+  "seen_in": [
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
   ]
  },
  {
   "phrase": "administration option système",
-  "postings": 40,
-  "trades": 8,
-  "seen_in": [
-   "Conseiller technologique infonuagique - intermédiaire",
-   "Analyste en télécommunication intermédiaire",
-   "Conseiller en architecture technologique senior",
-   "Conseiller en architecture de la securite de l information senior"
-  ]
- },
- {
-  "phrase": "cost-shared health",
-  "postings": 40,
-  "trades": 13,
-  "seen_in": [
-   "Manager, Private Brand Engagement",
-   "Store Supervisor (Full-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Softgoods Supervisor (Full-Time)"
-  ]
- },
- {
-  "phrase": "Senior Advisor",
-  "postings": 40,
-  "trades": 6,
-  "seen_in": [
-   "Senior Advisor, Project management",
-   "(Bilingual) Senior Advisor / Lead Advisor, Wealth Management Service (Quebec Clients)",
-   "Senior Advisor, IT assistance",
-   "Senior Advisor, Full-Scope Cross-Sector Intrusion Testing"
-  ]
- },
- {
-  "phrase": "checkout area",
-  "postings": 39,
-  "trades": 9,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Caissier(ère) à temps plein / Full-Time Cashier",
-   "Hardgoods Associate (Full-Time)"
-  ]
- },
- {
-  "phrase": "information organisationnelle",
-  "postings": 39,
-  "trades": 9,
-  "seen_in": [
-   "Conseiller technologique infonuagique - intermédiaire",
-   "Analyste en télécommunication intermédiaire",
-   "Conseiller en architecture technologique senior",
-   "Conseiller en architecture de la securite de l information senior"
-  ]
- },
- {
-  "phrase": "things fluffy",
-  "postings": 39,
+  "postings": 38,
   "trades": 7,
   "seen_in": [
-   "Sales Assistant - COBS Bread - FT or PT",
-   "Sales Assistant - PART TIME",
-   "NEW Part Time - Sales Assistant - COBS Bread Larry Uteck",
-   "Sales Associate"
+   "Conseiller technologique infonuagique - intermédiaire",
+   "Analyste en télécommunication intermédiaire",
+   "Conseiller en architecture technologique senior",
+   "Conseiller en architecture de la securite de l information senior"
   ]
  },
  {
-  "phrase": "Associate Director",
-  "postings": 39,
+  "phrase": "child-care programs",
+  "postings": 38,
+  "trades": 6,
+  "seen_in": [
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2",
+   "registered early childhood educator  (RECE)"
+  ]
+ },
+ {
+  "phrase": "reading stories",
+  "postings": 38,
+  "trades": 6,
+  "seen_in": [
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2",
+   "registered early childhood educator  (RECE)"
+  ]
+ },
+ {
+  "phrase": "local points",
+  "postings": 38,
+  "trades": 6,
+  "seen_in": [
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2",
+   "registered early childhood educator  (RECE)"
+  ]
+ },
+ {
+  "phrase": "dramatic play",
+  "postings": 38,
+  "trades": 6,
+  "seen_in": [
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2",
+   "registered early childhood educator  (RECE)"
+  ]
+ },
+ {
+  "phrase": "Observe children",
+  "postings": 38,
+  "trades": 6,
+  "seen_in": [
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2",
+   "registered early childhood educator  (RECE)"
+  ]
+ },
+ {
+  "phrase": "behavioural problems",
+  "postings": 38,
+  "trades": 6,
+  "seen_in": [
+   "early childhood educator (ECE)",
+   "early childhood assistant",
+   "early childhood educator (ece) - level 2",
+   "registered early childhood educator  (RECE)"
+  ]
+ },
+ {
+  "phrase": "regulated member",
+  "postings": 37,
+  "trades": 5,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
+  ]
+ },
+ {
+  "phrase": "Authorize payments",
+  "postings": 37,
   "trades": 10,
   "seen_in": [
-   "Associate Director, Treasury and Payments",
-   "Supervisor, Fund Accounting, Private Equity",
-   "Lead, Computerized Systems Validation - Canada",
-   "Associate Director, Marketing and Business Development, Ancillary Services"
+   "gas station supervisor",
+   "display designers supervisor",
+   "sales supervisor - retail",
+   "retail store supervisor"
   ]
  },
  {
-  "phrase": "natural leader",
+  "phrase": "order merchandise",
   "postings": 37,
-  "trades": 8,
+  "trades": 10,
   "seen_in": [
-   "Directeur Pharmacométricien (Director Pharmacometrician)",
-   "Host / Hostess / Guest Service Leader - JOEY Yorkdale",
-   "Host / Hostess / Guest Service Leader - JOEY Barlow",
-   "Host / Hostess / Server Liaison - JOEY Lansdowne"
+   "gas station supervisor",
+   "display designers supervisor",
+   "sales supervisor - retail",
+   "retail store supervisor"
   ]
  },
  {
-  "phrase": "self checkouts",
+  "phrase": "escalated complaints",
   "postings": 37,
-  "trades": 7,
+  "trades": 10,
   "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Cashier (Part-Time)"
+   "gas station supervisor",
+   "display designers supervisor",
+   "sales supervisor - retail",
+   "retail store supervisor"
   ]
  },
  {
-  "phrase": "Prince Edward Island",
+  "phrase": "administrative activities associated",
   "postings": 37,
-  "trades": 8,
-  "seen_in": [
-   "Senior Software Engineer, Backend (Capacity Modeling)",
-   "Senior Software Engineer, Fullstack (App Experience)",
-   "Senior Software Engineer",
-   "Software Engineer I, Backend (Continuous Delivery)"
-  ]
- },
- {
-  "phrase": "alternating weekends",
-  "postings": 36,
-  "trades": 7,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Cashier (Part-Time)"
-  ]
- },
- {
-  "phrase": "store locations",
-  "postings": 36,
   "trades": 11,
   "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Representative- Travel Team",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)"
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
   ]
  },
  {
-  "phrase": "home research",
-  "postings": 36,
-  "trades": 4,
+  "phrase": "coordinate office",
+  "postings": 37,
+  "trades": 11,
   "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Work From Home Market Research Panel. Part Time Administrative Assistant Welcome"
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
   ]
  },
  {
-  "phrase": "home online",
-  "postings": 36,
-  "trades": 4,
+  "phrase": "processing requests",
+  "postings": 37,
+  "trades": 11,
   "seen_in": [
-   "Part-Time Work At Home Research Panelist. Ideal For Office Assistant.",
-   "Remote Work From Home Market Research. Ideal For Customer Service Representative",
-   "Work At Home Focus Group Panel. Call Centre Agent Experience Not Required",
-   "Work From Home Market Research Panel. Part Time Administrative Assistant Welcome"
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
   ]
  },
  {
-  "phrase": "dig deep",
-  "postings": 36,
+  "phrase": "privacy legislation",
+  "postings": 37,
+  "trades": 11,
+  "seen_in": [
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
+  ]
+ },
+ {
+  "phrase": "coordinate acquisition",
+  "postings": 37,
+  "trades": 11,
+  "seen_in": [
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
+  ]
+ },
+ {
+  "phrase": "administrative services",
+  "postings": 37,
+  "trades": 11,
+  "seen_in": [
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
+  ]
+ },
+ {
+  "phrase": "office space",
+  "postings": 37,
+  "trades": 11,
+  "seen_in": [
+   "operating officer - administration",
+   "office administrator",
+   "administration officer",
+   "administrative officer"
+  ]
+ },
+ {
+  "phrase": "meal preparation",
+  "postings": 37,
   "trades": 9,
   "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Shift Leader - LOCAL Public Eatery, Sherwood Park",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide",
-   "Shift Leader - LOCAL Public Eatery, Penticton"
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "Support Service Worker"
   ]
  },
  {
-  "phrase": "Development Representative",
-  "postings": 35,
-  "trades": 6,
+  "phrase": "schedule appointments",
+  "postings": 36,
+  "trades": 10,
   "seen_in": [
-   "Sales Development Representative",
-   "Sales Development Representative - North America",
-   "Sales Development Representative - B2B",
-   "Sales Development Representative (Inbound)"
-  ]
- },
- {
-  "phrase": "local community",
-  "postings": 35,
-  "trades": 2,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "rapidly scaling tech",
-  "postings": 35,
-  "trades": 2,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "gained incredible traction",
-  "postings": 35,
-  "trades": 2,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "rewarding financial",
-  "postings": 35,
-  "trades": 2,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "startup isn",
-  "postings": 35,
-  "trades": 2,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "incredibly fulfilling",
-  "postings": 35,
-  "trades": 2,
-  "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
-  ]
- },
- {
-  "phrase": "personal exploration",
-  "postings": 35,
-  "trades": 8,
-  "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Shift Leader - LOCAL Public Eatery, Sherwood Park",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide",
-   "Shift Leader - LOCAL Public Eatery, Penticton"
-  ]
- },
- {
-  "phrase": "relations humaines",
-  "postings": 34,
-  "trades": 6,
-  "seen_in": [
-   "Agent(e) de relations humaines (ARH) - AAOR et SSG à Havre-St-Pierre | Côte-Nord",
-   "Agent de relations humaines - Baie Comeau",
-   "Agent(e) de relations humaines - AAOR et SSG à Sept-Îles | Côte-Nord",
-   "Agent(e) de relations humaines (ARH) ou Travailleur(se) social (TS) - Baie-James"
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
   ]
  },
  {
   "phrase": "ressources informationnelles",
-  "postings": 34,
+  "postings": 36,
   "trades": 6,
   "seen_in": [
    "Analyste d'affaires junior",
@@ -1298,86 +1364,614 @@
   ]
  },
  {
-  "phrase": "hit performance targets",
-  "postings": 34,
-  "trades": 1,
+  "phrase": "information organisationnelle",
+  "postings": 36,
+  "trades": 7,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "Conseiller technologique infonuagique - intermédiaire",
+   "Analyste en télécommunication intermédiaire",
+   "Conseiller en architecture technologique senior",
+   "Conseiller en architecture de la securite de l information senior"
   ]
  },
  {
-  "phrase": "event locations",
-  "postings": 34,
-  "trades": 1,
+  "phrase": "Evenings Shift",
+  "postings": 35,
+  "trades": 11,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
   ]
  },
  {
-  "phrase": "CAD base wage",
-  "postings": 34,
-  "trades": 1,
+  "phrase": "early childhood",
+  "postings": 35,
+  "trades": 4,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "Child Care Educator Supply",
+   "Early Childhood Educator Assistant ",
+   "Early Childhood Educator",
+   "child care worker assistant"
   ]
  },
  {
-  "phrase": "uncapped instant commission",
-  "postings": 34,
-  "trades": 1,
+  "phrase": "replace defective parts",
+  "postings": 35,
+  "trades": 12,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "heavy equipment mechanic",
+   "maintenance mechanic",
+   "millwright",
+   "farm equipment mechanic"
   ]
  },
  {
-  "phrase": "Neo Credit card",
-  "postings": 34,
-  "trades": 1,
+  "phrase": "performance environment",
+  "postings": 35,
+  "trades": 8,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "Development Associate,  Residential Real Estate Development",
+   "Host / Hostess / Guest Service Leader - JOEY Barlow",
+   "Chef / Sous Chef - JOEY Barlow",
+   "Server - JOEY Bentall"
   ]
  },
  {
-  "phrase": "Neo Money account",
+  "phrase": "allergy protocols",
   "postings": 34,
-  "trades": 1,
+  "trades": 9,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "Sushi Chef - JOEY Bentall",
+   "Chef de Partie - JOEY Eau Claire",
+   "Chef de Partie - JOEY Chinook",
+   "Chef de Partie - JOEY Bentall"
+  ]
+ },
+ {
+  "phrase": "comprehensive care",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1487)",
+   "Licensed Practical Nurse (2026-1445)"
+  ]
+ },
+ {
+  "phrase": "mental illness",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1487)",
+   "Licensed Practical Nurse (2026-1445)"
+  ]
+ },
+ {
+  "phrase": "food order summaries",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "special diet trays",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "plan cafeteria menus",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "order ingredients",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "chef according",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "food trolleys",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "hospital patients",
+  "postings": 34,
+  "trades": 6,
+  "seen_in": [
+   "kitchen manager",
+   "restaurant supervisor",
+   "food service supervisor",
+   "shift manager - fast food restaurant"
+  ]
+ },
+ {
+  "phrase": "Senior Director",
+  "postings": 34,
+  "trades": 5,
+  "seen_in": [
+   "Senior Director, Risk Management & Compliance – Dealer Services and iA Auto Finance",
+   "Senior Director, Revenue Operations",
+   "Senior Director, Strategic Contract Management",
+   "Senior Director - Transaction Services"
+  ]
+ },
+ {
+  "phrase": "Engineering Manager",
+  "postings": 34,
+  "trades": 8,
+  "seen_in": [
+   "Engineering Manager - Canada",
+   "Engineering Manager, Voice AI",
+   "Engineering Manager, Terminal Enterprise Features",
+   "Engineering Manager, Execution"
+  ]
+ },
+ {
+  "phrase": "monitor staff performance",
+  "postings": 34,
+  "trades": 9,
+  "seen_in": [
+   "restaurant assistant manager",
+   "manager, food and beverage service",
+   "restaurant manager",
+   "assistant manager, restaurant"
+  ]
+ },
+ {
+  "phrase": "Record bookings",
+  "postings": 33,
+  "trades": 9,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "complex behaviours",
+  "postings": 33,
+  "trades": 5,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1487)",
+   "Licensed Practical Nurse (2026-1445)"
+  ]
+ },
+ {
+  "phrase": "see care",
+  "postings": 33,
+  "trades": 11,
+  "seen_in": [
+   "Server Liaison - JOEY King Street",
+   "Line Cook / Prep Cook - JOEY Rideau",
+   "Line Cook / Prep Cook - JOEY Eaton Centre",
+   "Line Cook / Prep Cook - JOEY Markville"
+  ]
+ },
+ {
+  "phrase": "rest periods",
+  "postings": 33,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care worker assistant",
+   "child care provider - private home"
+  ]
+ },
+ {
+  "phrase": "handle credit card checks",
+  "postings": 32,
+  "trades": 8,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "Greet people coming",
+  "postings": 32,
+  "trades": 8,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "security access lists",
+  "postings": 32,
+  "trades": 8,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "greet people arriving",
+  "postings": 32,
+  "trades": 8,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "forward telephone calls",
+  "postings": 32,
+  "trades": 8,
+  "seen_in": [
+   "medical office assistant",
+   "receptionist-secretary",
+   "dental treatment coordinator",
+   "receptionist"
+  ]
+ },
+ {
+  "phrase": "client status",
+  "postings": 32,
+  "trades": 3,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
+  ]
+ },
+ {
+  "phrase": "Base Pay Grade",
+  "postings": 32,
+  "trades": 11,
+  "seen_in": [
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Software Engineer I, Backend ",
+   "Staff Software Engineer, Frontend (Decisions Orchestration) ",
+   "Software Engineer II, Fullstack (Zero to One Labs)"
+  ]
+ },
+ {
+  "phrase": "serve meals",
+  "postings": 32,
+  "trades": 6,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "healthy environment",
+  "postings": 32,
+  "trades": 6,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
   ]
  },
  {
   "phrase": "1M+ customers",
-  "postings": 34,
+  "postings": 32,
   "trades": 2,
   "seen_in": [
-   "Sales Representative - Mill Woods/Southgate Mall",
-   "Sales Representative - Oshawa",
-   "Sales Representative - Toronto Premium Outlets",
-   "Sales Representative - Calgary "
+   "Sales Representative - St. Laurent Shopping Centre ",
+   "Sales Representative - Parkland Mall",
+   "Sales Representative - Waterfront Station/Metrotown",
+   "Sales Representative - Dufferin Mall"
+  ]
+ },
+ {
+  "phrase": "cognitive disorders",
+  "postings": 31,
+  "trades": 4,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1487)",
+   "Licensed Practical Nurse (2026-1445)"
+  ]
+ },
+ {
+  "phrase": "expect intensity",
+  "postings": 31,
+  "trades": 9,
+  "seen_in": [
+   "Server Liaison - JOEY King Street",
+   "Line Cook / Prep Cook - JOEY Rideau",
+   "Line Cook / Prep Cook - JOEY Eaton Centre",
+   "Line Cook / Prep Cook - JOEY Markville"
+  ]
+ },
+ {
+  "phrase": "age-appropriate educational training",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "Discipline children according",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "health information regarding",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "feed infants",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "change diapers",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "Oversee children",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "Instruct children",
+  "postings": 31,
+  "trades": 5,
+  "seen_in": [
+   "child caregiver - private home",
+   "nanny",
+   "child care provider - private home",
+   "home child care provider"
+  ]
+ },
+ {
+  "phrase": "CAD base wage",
+  "postings": 31,
+  "trades": 1,
+  "seen_in": [
+   "Sales Representative - St. Laurent Shopping Centre ",
+   "Sales Representative - Parkland Mall",
+   "Sales Representative - Waterfront Station/Metrotown",
+   "Sales Representative - Dufferin Mall"
+  ]
+ },
+ {
+  "phrase": "uncapped instant commission",
+  "postings": 31,
+  "trades": 1,
+  "seen_in": [
+   "Sales Representative - St. Laurent Shopping Centre ",
+   "Sales Representative - Parkland Mall",
+   "Sales Representative - Waterfront Station/Metrotown",
+   "Sales Representative - Dufferin Mall"
+  ]
+ },
+ {
+  "phrase": "Set staff",
+  "postings": 31,
+  "trades": 9,
+  "seen_in": [
+   "restaurant assistant manager",
+   "manager, food and beverage service",
+   "restaurant manager",
+   "assistant manager, restaurant"
+  ]
+ },
+ {
+  "phrase": "Carewest policies",
+  "postings": 30,
+  "trades": 3,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
+  ]
+ },
+ {
+  "phrase": "machine dictation",
+  "postings": 30,
+  "trades": 8,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "corporate law legal assistant",
+   "administrative secretary"
+  ]
+ },
+ {
+  "phrase": "handwritten copy",
+  "postings": 30,
+  "trades": 8,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "corporate law legal assistant",
+   "administrative secretary"
+  ]
+ },
+ {
+  "phrase": "information internally",
+  "postings": 30,
+  "trades": 8,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "corporate law legal assistant",
+   "administrative secretary"
+  ]
+ },
+ {
+  "phrase": "Greet visitors",
+  "postings": 30,
+  "trades": 10,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "Receptionist (FT Evening)",
+   "administrative secretary"
+  ]
+ },
+ {
+  "phrase": "oversee staff training",
+  "postings": 30,
+  "trades": 9,
+  "seen_in": [
+   "restaurant assistant manager",
+   "manager, food and beverage service",
+   "restaurant manager",
+   "assistant manager, restaurant"
+  ]
+ },
+ {
+  "phrase": "modify procedures",
+  "postings": 30,
+  "trades": 9,
+  "seen_in": [
+   "restaurant assistant manager",
+   "manager, food and beverage service",
+   "restaurant manager",
+   "assistant manager, restaurant"
+  ]
+ },
+ {
+  "phrase": "electronic mail",
+  "postings": 29,
+  "trades": 9,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "unit clerk",
+   "administrative secretary"
+  ]
+ },
+ {
+  "phrase": "electronic enquiries",
+  "postings": 29,
+  "trades": 9,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "unit clerk",
+   "administrative secretary"
+  ]
+ },
+ {
+  "phrase": "compile data",
+  "postings": 29,
+  "trades": 9,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
+  ]
+ },
+ {
+  "phrase": "Answer telephone",
+  "postings": 28,
+  "trades": 8,
+  "seen_in": [
+   "administrative assistant - office",
+   "administrative assistant",
+   "Dining Reservations Agent",
+   "administrative secretary"
   ]
  },
  {
   "phrase": "environnement comparable",
-  "postings": 34,
-  "trades": 10,
+  "postings": 28,
+  "trades": 5,
   "seen_in": [
    "Conseiller technologique infonuagique - intermédiaire",
    "Conseiller en architecture technologique senior",
@@ -1386,1719 +1980,595 @@
   ]
  },
  {
-  "phrase": "unload cargo",
-  "postings": 34,
-  "trades": 10,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "fuel consumption",
-  "postings": 33,
-  "trades": 8,
-  "seen_in": [
-   "Sales Development Representative",
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver"
-  ]
- },
- {
-  "phrase": "journey starts",
-  "postings": 33,
-  "trades": 7,
-  "seen_in": [
-   "General Application Form - JOEY Kenaston",
-   "General Application Form - JOEY Coquitlam",
-   "General Application Form - JOEY South Common",
-   "General Application Form - JOEY Crowfoot"
-  ]
- },
- {
-  "phrase": "cold storage",
-  "postings": 33,
-  "trades": 8,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "Warehouse Associate",
-   "truck driver"
-  ]
- },
- {
-  "phrase": "Shift Leader",
-  "postings": 33,
-  "trades": 5,
-  "seen_in": [
-   "Shift Leader - JOEY Yorkdale",
-   "Shift Leader",
-   "Shift Leader - JOEY Burnaby",
-   "Shift Leader - LOCAL Public Eatery, Sherwood Park"
-  ]
- },
- {
-  "phrase": "multi-million-dollar business",
-  "postings": 33,
-  "trades": 9,
-  "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide",
-   "Restaurant Manager",
-   "Sous Chef / Kitchen Leadership - LOCAL Public Eatery, Jasper Ave"
-  ]
- },
- {
-  "phrase": "Undergraduate course calendar",
-  "postings": 32,
-  "trades": 10,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Education Instructor ECEC 3P51 Winter D3 S1",
-   "Instructor MPHA 5P09 Winter D5"
-  ]
- },
- {
-  "phrase": "straight-body trucks weighing",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "long-combination vehicle",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "Obtain special permits",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "Record cargo information",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "emergency roadside repairs",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "transport hazardous products",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "Plan trip",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "turning signals",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "secured properly",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "transport cargo",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "distance travelled",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "Administer bills",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "log books",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "board computers",
-  "postings": 32,
-  "trades": 7,
-  "seen_in": [
-   "long haul truck driver",
-   "long haul driver",
-   "truck driver",
-   "driver, truck"
-  ]
- },
- {
-  "phrase": "thérapeutes conjugaux",
-  "postings": 32,
-  "trades": 5,
-  "seen_in": [
-   "Travailleur(euse) social(e) - SAD à Chute-aux-Outardes | Côte-Nord",
-   "Technicienne en travail social (SAPA) en Cote Nord",
-   "Travailleur(se) social - Programme dépendance - Cote Nord",
-   "Travailleur(se) Social(e)- DPJ Application des Mesures-Kuujjuaraapik | Baie-Jame"
-  ]
- },
- {
-  "phrase": "special diets",
-  "postings": 32,
-  "trades": 11,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "general direction",
-  "postings": 32,
-  "trades": 11,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "Guest Service Leader",
-  "postings": 31,
+  "phrase": "Aide program",
+  "postings": 27,
   "trades": 2,
   "seen_in": [
-   "Host / Hostess / Guest Service Leader - JOEY Yorkdale",
-   "Host / Hostess - LOCAL Public Eatery, Penticton",
-   "Host / Hostess / Guest Service Leader - JOEY Barlow",
-   "Host / Hostess & Support - LOCAL Public Eatery, Adelaide"
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
   ]
  },
  {
-  "phrase": "Investment Advisor",
-  "postings": 31,
-  "trades": 5,
+  "phrase": "computerized information filing systems",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "Investment Advisor",
-   "Investment Advisor, BMO Nesbitt Burns",
-   "Developing Investment Advisor (Kelowna)",
-   "Investment Advisor (Phone)"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "Administer bedside",
-  "postings": 31,
-  "trades": 9,
+  "phrase": "relay telephone calls",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "washing dishes",
-  "postings": 31,
-  "trades": 10,
+  "phrase": "Arrange travel schedules",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "home support worker",
-   "Catering Associate",
-   "live-in caregiver - seniors",
-   "disability support worker"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "Academic terms generally run",
-  "postings": 30,
-  "trades": 8,
+  "phrase": "train office staff",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Education Instructor ECEC 3P51 Winter D3 S1",
-   "Instructor MPHA 5P09 Winter D5",
-   "Instructor MPHA 5P27 Winter D5"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "seniority date",
-  "postings": 30,
-  "trades": 9,
+  "phrase": "distribute incoming",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Instructor MPHA 5P09 Winter D5",
-   "Instructor MPHA 5P27 Winter D5"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "course enrolments",
-  "postings": 30,
-  "trades": 9,
+  "phrase": "confirm appointments",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Instructor MPHA 5P09 Winter D5",
-   "Instructor MPHA 5P27 Winter D5"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "budgetary approval",
-  "postings": 30,
-  "trades": 9,
+  "phrase": "ascertain nature",
+  "postings": 26,
+  "trades": 6,
   "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Instructor MPHA 5P09 Winter D5",
-   "Instructor MPHA 5P27 Winter D5"
+   "administrative assistant - office",
+   "administrative assistant",
+   "administrative secretary",
+   "office administrative assistant"
   ]
  },
  {
-  "phrase": "Course descriptions",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Instructor MPHA 5P09 Winter D5",
-   "Instructor MPHA 5P27 Winter D5"
-  ]
- },
- {
-  "phrase": "established routes",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "delivery driver",
-   "driver, school bus",
-   "route driver",
-   "food delivery driver"
-  ]
- },
- {
-  "phrase": "family disruption",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "feeding clients",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "routine health",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "changing non",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "collecting specimens",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "agency supervisor",
-  "postings": 30,
-  "trades": 9,
-  "seen_in": [
-   "home support worker",
-   "live-in caregiver - seniors",
-   "disability support worker",
-   "home health care worker"
-  ]
- },
- {
-  "phrase": "Engage customers",
-  "postings": 29,
-  "trades": 10,
-  "seen_in": [
-   "Personal Banking Associate Trainee",
-   "Credit Card Representative- Travel Team",
-   "Sales Representative (Full-Time/ Part-Time) - Cornwall, ON",
-   "Personal Banking Associate"
-  ]
- },
- {
-  "phrase": "Record information",
-  "postings": 29,
-  "trades": 9,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "empowering people everywhere",
-  "postings": 29,
-  "trades": 10,
-  "seen_in": [
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)",
-   "Seasonal Sales Associate (Upper Canada Mall)"
-  ]
- },
- {
-  "phrase": "fastest-growing intimate",
-  "postings": 29,
-  "trades": 10,
-  "seen_in": [
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)",
-   "Seasonal Sales Associate (Upper Canada Mall)"
-  ]
- },
- {
-  "phrase": "Sushi Chef",
-  "postings": 28,
-  "trades": 2,
-  "seen_in": [
-   "Sushi Chef - JOEY Bentall",
-   "General Application Form - JOEY Kenaston",
-   "General Application Form - JOEY South Common",
-   "Sushi Chef - JOEY Burnaby"
-  ]
- },
- {
-  "phrase": "Client Engagement Associate",
-  "postings": 28,
+  "phrase": "prescribed medications accurately",
+  "postings": 25,
   "trades": 1,
   "seen_in": [
-   "Client Engagement Associate - Part-time (25hours/week)",
-   "Client Engagement Associate",
-   "Client Engagement Associate - Part-time (15 hours/week)",
-   "Client Engagement Associate [Hourly]"
-  ]
- },
- {
-  "phrase": "Branch Manager",
-  "postings": 28,
-  "trades": 6,
-  "seen_in": [
-   "Branch Manager",
-   "Branch Manager, College & Bathurst Branch",
-   "Branch Manager I",
-   "Branch Manager II - Gander"
-  ]
- },
- {
-  "phrase": "retain talent",
-  "postings": 28,
-  "trades": 8,
-  "seen_in": [
-   "Restaurant Manager - JOEY Kenaston",
-   "Shift Leader - JOEY Yorkdale",
-   "Shift Leader - JOEY Burnaby",
-   "Restaurant Manager"
-  ]
- },
- {
-  "phrase": "Senior Consultant",
-  "postings": 28,
-  "trades": 8,
-  "seen_in": [
-   "Acumatica Senior Consultant (Construction)",
-   "Senior Consultant – Manufacturing Solutions",
-   "Senior Consultant, Analytics and Data Solutions",
-   "Senior Consultant, Strategy, Sunlife Health"
-  ]
- },
- {
-  "phrase": "LOCAL Public Eatery Accelerated",
-  "postings": 28,
-  "trades": 8,
-  "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide",
-   "Sous Chef / Kitchen Leadership - LOCAL Public Eatery, Jasper Ave",
-   "Sous Chef - LOCAL Public Eatery, Lansdowne"
-  ]
- },
- {
-  "phrase": "LOCAL Public Eatery leads",
-  "postings": 28,
-  "trades": 8,
-  "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide",
-   "Sous Chef / Kitchen Leadership - LOCAL Public Eatery, Jasper Ave",
-   "Sous Chef - LOCAL Public Eatery, Lansdowne"
-  ]
- },
- {
-  "phrase": "exploration program",
-  "postings": 28,
-  "trades": 8,
-  "seen_in": [
-   "Chef / Sous Chef - LOCAL Public Eatery",
-   "Chef / Sous Chef - LOCAL Public Eatery, Adelaide",
-   "Sous Chef / Kitchen Leadership - LOCAL Public Eatery, Jasper Ave",
-   "Sous Chef - LOCAL Public Eatery, Lansdowne"
-  ]
- },
- {
-  "phrase": "service social",
-  "postings": 28,
-  "trades": 6,
-  "seen_in": [
-   "ARH - Agent de relations humaines pour la Cote Nord",
-   "Travailleur(se) social - Programme dépendance - Cote Nord",
-   "ARH - Agent de relations humaines / Santé mentale - Forestville",
-   "Travailleur(se) social pour Baie-Comeau en Cote Nord"
-  ]
- },
- {
-  "phrase": "Guest Service",
-  "postings": 27,
-  "trades": 9,
-  "seen_in": [
-   "General Application Form - JOEY Kenaston",
-   "Travel Center General Manager",
-   "Barber / Stylist",
-   "General Application Form - JOEY South Common"
-  ]
- },
- {
-  "phrase": "turn guests",
-  "postings": 27,
-  "trades": 4,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Host / Hostess - LOCAL Public Eatery, Penticton",
-   "Host / Hostess & Support - LOCAL Public Eatery, Adelaide"
-  ]
- },
- {
-  "phrase": "coming back",
-  "postings": 27,
-  "trades": 4,
-  "seen_in": [
-   "Bartender - LOCAL Public Eatery, Penticton",
-   "Server - LOCAL Public Eatery, Jasper Ave",
-   "Host / Hostess - LOCAL Public Eatery, Penticton",
-   "Host / Hostess & Support - LOCAL Public Eatery, Adelaide"
-  ]
- },
- {
-  "phrase": "Base Pay Grade",
-  "postings": 27,
-  "trades": 9,
-  "seen_in": [
-   "Senior Software Engineer, Backend (Capacity Modeling)",
-   "Senior Software Engineer, Fullstack (App Experience)",
-   "Leadership Development Manager",
-   "Software Engineer I, Backend (Continuous Delivery)"
-  ]
- },
- {
-  "phrase": "Actual dates",
-  "postings": 27,
-  "trades": 6,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Instructor MPHA 5P09 Winter D5",
-   "Instructor MPHA 5P27 Winter D5",
-   "Teaching Assistant MPHA 5P04 Winter D5"
-  ]
- },
- {
-  "phrase": "web page",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Instructor MPHA 5P09 Winter D5",
-   "Teaching Assistant MPHA 5P04 Winter D5",
-   "Teaching Assistant MPHA 5P02 Winter D5"
-  ]
- },
- {
-  "phrase": "Niagara region",
-  "postings": 27,
-  "trades": 8,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Student Accessiblity Case Manager",
-   "Instructor MPHA 5P09 Winter D5"
-  ]
- },
- {
-  "phrase": "Plan delivery travel schedules",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "telephone directories",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "service routes",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "vehicle mileage",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "fuel costs",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "problems encountered",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "delivered goods",
-  "postings": 27,
-  "trades": 7,
-  "seen_in": [
-   "delivery driver",
-   "route driver",
-   "food delivery driver",
-   "delivery truck driver"
-  ]
- },
- {
-  "phrase": "large code base",
-  "postings": 26,
-  "trades": 4,
-  "seen_in": [
-   "Senior Software Engineer, Backend (Capacity Modeling)",
-   "Senior Software Engineer, Fullstack (App Experience)",
-   "Senior Software Engineer",
-   "Software Engineer I, Backend (Continuous Delivery)"
-  ]
- },
- {
-  "phrase": "first hello",
-  "postings": 26,
-  "trades": 6,
-  "seen_in": [
-   "Credit Card Representative- Travel Team",
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)"
-  ]
- },
- {
-  "phrase": "healthy environment",
-  "postings": 26,
-  "trades": 5,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "Accurately record customer transactions",
-  "postings": 25,
-  "trades": 5,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Store Associate (Part-Time)"
-  ]
- },
- {
-  "phrase": "SKU changes",
-  "postings": 25,
-  "trades": 5,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Store Associate (Part-Time)"
-  ]
- },
- {
-  "phrase": "signing standards",
-  "postings": 25,
-  "trades": 5,
-  "seen_in": [
-   "Store Associate (Part-Time/Temporary)",
-   "Softgoods Associate (Part-Time)",
-   "Hardgoods Associate (Full-Time)",
-   "Store Associate (Part-Time)"
-  ]
- },
- {
-  "phrase": "social development",
-  "postings": 25,
-  "trades": 7,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "driven environment",
-  "postings": 25,
-  "trades": 8,
-  "seen_in": [
-   "Sales Manager",
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)"
-  ]
- },
- {
-  "phrase": "feed infants",
-  "postings": 25,
-  "trades": 5,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "Daycare teacher"
-  ]
- },
- {
-  "phrase": "child-care programs",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "school-age children",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "reading stories",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "local points",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "dramatic play",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "discuss progress",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "Observe children",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "behavioural problems",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "toilet habits",
-  "postings": 24,
-  "trades": 6,
-  "seen_in": [
-   "early childhood educator (ECE) assistant",
-   "registered early childhood educator  (RECE)",
-   "early childhood assistant",
-   "early childhood educator (ECE)"
-  ]
- },
- {
-  "phrase": "recognizes intersectionality",
-  "postings": 24,
-  "trades": 7,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Student Accessiblity Case Manager",
-   "Teaching Assistant MPHA 5P04 Winter D5"
-  ]
- },
- {
-  "phrase": "innovative products",
-  "postings": 24,
-  "trades": 8,
-  "seen_in": [
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)",
-   "Seasonal Sales Associate (Upper Canada Mall)"
-  ]
- },
- {
-  "phrase": "Staff Product Manager",
-  "postings": 24,
-  "trades": 1,
-  "seen_in": [
-   "Staff Product Manager, Mistplay Audience Network",
-   "Staff Product Manager, In Store Offerings",
-   "Staff Product Manager, AI Builder Experience",
-   "Staff Product Manager, Canada Expansion"
-  ]
- },
- {
-  "phrase": "age-appropriate educational training",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "Discipline children according",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "health information regarding",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "change diapers",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "serve meals",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "Oversee children",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "rest periods",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "Instruct children",
-  "postings": 24,
-  "trades": 4,
-  "seen_in": [
-   "home child care provider",
-   "child caregiver - private home",
-   "child care provider - private home",
-   "child care live-in caregiver"
-  ]
- },
- {
-  "phrase": "natural beauty",
-  "postings": 24,
-  "trades": 8,
-  "seen_in": [
-   "Seasonal Ambassador - Coquitlam Centre",
-   "Advancement Coordinator",
-   "Temporary Assistant Manager - Polo Park",
-   "Temporary Full Time Floor Leader - Cataraqui"
-  ]
- },
- {
-  "phrase": "total estimated tips",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Dishwasher - LOCAL Public Eatery, River District",
-   "Host / Hostess - LOCAL Public Eatery, Penticton",
-   "Experienced Prep Cook - LOCAL Public Eatery, Kamloops"
-  ]
- },
- {
-  "phrase": "interconnected identities",
-  "postings": 23,
-  "trades": 6,
-  "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Student Accessiblity Case Manager",
-   "Teaching Assistant MPHA 5P04 Winter D5"
-  ]
- },
- {
-  "phrase": "Board certification",
-  "postings": 23,
-  "trades": 5,
-  "seen_in": [
-   "Licensed Physician (MD/DO) - Freelance AI Trainer",
-   "Physician (MD/DO) - Medical AI Evaluation",
-   "Physician (MD/DO) - Put Medical AI to the Test, Remote",
-   "Medical Director, Oncology Clinical Development - Hematology"
-  ]
- },
- {
-  "phrase": "meal preparation",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "Cook",
-   "unit supervisor - food services"
-  ]
- },
- {
-  "phrase": "Relationship Manager",
-  "postings": 23,
-  "trades": 4,
-  "seen_in": [
-   "Relationship Manager",
-   "Relationship Manager, Business Banking",
-   "Agriculture Credit Analyst I",
-   "Relationship Manager, Business Banking - Sherbrooke"
-  ]
- },
- {
-  "phrase": "purpose-driven career",
-  "postings": 23,
-  "trades": 5,
-  "seen_in": [
-   "SUN LIFE FINANCIAL ADVISOR - Ontario",
-   "SUN LIFE FINANCIAL ADVISOR - New Brunswick",
-   "Advisor Trainee- Advisor Development Program -Future Opportunities",
-   "SUN LIFE FINANCIAL ADVISOR - Saskatchewan"
-  ]
- },
- {
-  "phrase": "retaining top talent",
-  "postings": 23,
-  "trades": 5,
-  "seen_in": [
-   "Chef / Sous Chef - JOEY Barlow",
-   "Chef / Sous Chef - JOEY Lansdowne",
-   "Chef / Sous Chef - JOEY Burrard",
-   "Chef / Sous Chef"
-  ]
- },
- {
-  "phrase": "échelle salariale affichée",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "Associé de magasin de détails à temps plein Winners-Smartcenter Blainville",
-   "Associe/Associée de Magasin de Détail Temporaire à Temps partiel  Winners - Centennial Plaza",
-   "Associé(e) Temps Partiel Temporaire Winners-Homesense - Carrefour de L'Estrie",
-   "Associé / Associée de Magasin de Détail Temps Partiel  Winners/HomeSense - Quartier Dix30 Brossard"
-  ]
- },
- {
-  "phrase": "salariales horaires",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "Associé de magasin de détails à temps plein Winners-Smartcenter Blainville",
-   "Associe/Associée de Magasin de Détail Temporaire à Temps partiel  Winners - Centennial Plaza",
-   "Associé(e) Temps Partiel Temporaire Winners-Homesense - Carrefour de L'Estrie",
-   "Associé / Associée de Magasin de Détail Temps Partiel  Winners/HomeSense - Quartier Dix30 Brossard"
-  ]
- },
- {
-  "phrase": "agit ici",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "Associé de magasin de détails à temps plein Winners-Smartcenter Blainville",
-   "Associe/Associée de Magasin de Détail Temporaire à Temps partiel  Winners - Centennial Plaza",
-   "Associé(e) Temps Partiel Temporaire Winners-Homesense - Carrefour de L'Estrie",
-   "Associé / Associée de Magasin de Détail Temps Partiel  Winners/HomeSense - Quartier Dix30 Brossard"
-  ]
- },
- {
-  "phrase": "embauche prévue",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "Associé de magasin de détails à temps plein Winners-Smartcenter Blainville",
-   "Associe/Associée de Magasin de Détail Temporaire à Temps partiel  Winners - Centennial Plaza",
-   "Associé(e) Temps Partiel Temporaire Winners-Homesense - Carrefour de L'Estrie",
-   "Associé / Associée de Magasin de Détail Temps Partiel  Winners/HomeSense - Quartier Dix30 Brossard"
-  ]
- },
- {
-  "phrase": "offert pourrait",
-  "postings": 23,
-  "trades": 7,
-  "seen_in": [
-   "Associé de magasin de détails à temps plein Winners-Smartcenter Blainville",
-   "Associe/Associée de Magasin de Détail Temporaire à Temps partiel  Winners - Centennial Plaza",
-   "Associé(e) Temps Partiel Temporaire Winners-Homesense - Carrefour de L'Estrie",
-   "Associé / Associée de Magasin de Détail Temps Partiel  Winners/HomeSense - Quartier Dix30 Brossard"
-  ]
- },
- {
-  "phrase": "RBC Amplify",
-  "postings": 22,
-  "trades": 5,
-  "seen_in": [
-   "Business Analyst, RBC Amplify 2027, Calgary",
-   "Data Engineer, RBC Amplify 2027, Vancouver",
-   "Developer, RBC Amplify 2027, Toronto",
-   "Business Analyst, RBC Amplify 2027, Toronto"
-  ]
- },
- {
-  "phrase": "Senior Relationship Manager",
-  "postings": 22,
-  "trades": 2,
-  "seen_in": [
-   "Senior Relationship Manager, Commercial Financial Services - Diversified Asian Markets",
-   "Senior Relationship Manager (Mid-Market)",
-   "Senior Relationship Manager",
-   "Senior Manager, Commercial Partnerships, Automotive Finance - 15 Month Contract"
-  ]
- },
- {
-  "phrase": "answering questions",
-  "postings": 22,
-  "trades": 7,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "oversee staff training",
-  "postings": 22,
-  "trades": 6,
-  "seen_in": [
-   "manager, restaurant",
-   "restaurant manager",
-   "assistant manager, restaurant",
-   "restaurant assistant manager"
-  ]
- },
- {
-  "phrase": "monitor staff performance",
-  "postings": 22,
-  "trades": 6,
-  "seen_in": [
-   "manager, restaurant",
-   "restaurant manager",
-   "assistant manager, restaurant",
-   "restaurant assistant manager"
-  ]
- },
- {
-  "phrase": "Set staff",
-  "postings": 22,
-  "trades": 6,
-  "seen_in": [
-   "manager, restaurant",
-   "restaurant manager",
-   "assistant manager, restaurant",
-   "restaurant assistant manager"
-  ]
- },
- {
-  "phrase": "modify procedures",
-  "postings": 22,
-  "trades": 6,
-  "seen_in": [
-   "manager, restaurant",
-   "restaurant manager",
-   "assistant manager, restaurant",
-   "restaurant assistant manager"
-  ]
- },
- {
-  "phrase": "exceeding targets",
-  "postings": 22,
-  "trades": 6,
-  "seen_in": [
-   "Sales Development Representative - B2B",
-   "Marketing Manager",
-   "Sales Team Lead - Dixie Outlet Mall",
-   "Sales Representative, Financial Services"
-  ]
- },
- {
-  "phrase": "Enjoys engaging",
-  "postings": 22,
-  "trades": 4,
-  "seen_in": [
-   "SUN LIFE FINANCIAL ADVISOR - Ontario",
-   "SUN LIFE FINANCIAL ADVISOR - New Brunswick",
-   "Conseiller/Conseillère stagiaire, Programme de perfectionnement du conseiller -Possibilités d'emploi -futures/Advisor Trainee- Advisor Development Program -Future Opportunities",
-   "Advisor Trainee- Advisor Development Program -Future Opportunities"
-  ]
- },
- {
-  "phrase": "build long-term relationships",
-  "postings": 22,
-  "trades": 5,
-  "seen_in": [
-   "SUN LIFE FINANCIAL ADVISOR - Ontario",
-   "SUN LIFE FINANCIAL ADVISOR - New Brunswick",
-   "Advisor Trainee- Advisor Development Program -Future Opportunities",
-   "SUN LIFE FINANCIAL ADVISOR - Saskatchewan"
-  ]
- },
- {
-  "phrase": "PNL management",
-  "postings": 22,
-  "trades": 4,
-  "seen_in": [
-   "Chef / Sous Chef - JOEY Barlow",
-   "Chef / Sous Chef - JOEY Lansdowne",
-   "Chef / Sous Chef - JOEY Burrard",
-   "Chef / Sous Chef"
-  ]
- },
- {
-  "phrase": "favourite Knix products",
-  "postings": 22,
-  "trades": 3,
-  "seen_in": [
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)",
-   "Seasonal Sales Associate (Upper Canada Mall)"
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
   ]
  },
  {
   "phrase": "call efforts",
+  "postings": 25,
+  "trades": 3,
+  "seen_in": [
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Software Engineer I, Backend ",
+   "Senior Software Engineer",
+   "Staff Software Engineer, Frontend (Decisions Orchestration) "
+  ]
+ },
+ {
+  "phrase": "ll gain hands",
+  "postings": 25,
+  "trades": 5,
+  "seen_in": [
+   "Restaurant Manager - JOEY Kenaston",
+   "Chef / Sous Chef - JOEY Barlow",
+   "Restaurant Manager - JOEY Bentall",
+   "Night Restaurant Manager - JOEY Bentall"
+  ]
+ },
+ {
+  "phrase": "citoyens canadiens",
+  "postings": 25,
+  "trades": 8,
+  "seen_in": [
+   "Analyste technique de la résilience -FR 730",
+   "Postes pour étudiants et nouveaux diplômés - Technologie et analytique (hiver)",
+   "Souscriptrice ou souscripteur (12 mois)-FR 891",
+   "Conseiller(ère) en acquisition de talents"
+  ]
+ },
+ {
+  "phrase": "Associate Director",
+  "postings": 25,
+  "trades": 5,
+  "seen_in": [
+   "Associate Director, Business Data Office, Client Onboarding Solutions",
+   "Associate Director, RCM Monitoring & Testing",
+   "Associate Director of Growth Marketing",
+   "Associate Director- Estimating"
+  ]
+ },
+ {
+  "phrase": "semi-automatic flame",
+  "postings": 25,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "gas metal",
+  "postings": 25,
+  "trades": 8,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "shielded metal",
+  "postings": 25,
+  "trades": 8,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "cutting equipment",
+  "postings": 25,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "emotional status",
+  "postings": 24,
+  "trades": 2,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
+  ]
+ },
+ {
+  "phrase": "Mandat contractuel",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "Analyste d'affaires junior",
+   "Architecte logiciel - Microservices / API / Azure",
+   "Architecte infonuagique Azure",
+   "Programmeur(euse) senior BackEnd C# / .NET Core"
+  ]
+ },
+ {
+  "phrase": "service flow",
+  "postings": 24,
+  "trades": 4,
+  "seen_in": [
+   "Restaurant Manager - JOEY Kenaston",
+   "Shift Leader - JOEY Burnaby",
+   "Night Restaurant Manager - JOEY Bentall",
+   "Bartender - JOEY Burrard"
+  ]
+ },
+ {
+  "phrase": "résidents permanents",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "Analyste technique de la résilience -FR 730",
+   "Postes pour étudiants et nouveaux diplômés - Technologie et analytique (hiver)",
+   "Souscriptrice ou souscripteur (12 mois)-FR 891",
+   "Conseiller(ère) en acquisition de talents"
+  ]
+ },
+ {
+  "phrase": "doivent satisfaire",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "Analyste technique de la résilience -FR 730",
+   "Postes pour étudiants et nouveaux diplômés - Technologie et analytique (hiver)",
+   "Souscriptrice ou souscripteur (12 mois)-FR 891",
+   "Conseiller(ère) en acquisition de talents"
+  ]
+ },
+ {
+  "phrase": "Operate metal shaping machines",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "fuse metal segments",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "Repair worn parts",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "Operate manual",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "process specifications",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "gas tungsten",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "metal straightening",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "bending machines",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "extra layers",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "non-ferrous metals",
+  "postings": 24,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "JOEY standards",
+  "postings": 23,
+  "trades": 5,
+  "seen_in": [
+   "Sushi Chef - JOEY Bentall",
+   "Chef de Partie - JOEY Eau Claire",
+   "Chef de Partie - JOEY Chinook",
+   "Chef de Partie - JOEY Bentall"
+  ]
+ },
+ {
+  "phrase": "HCA observes",
+  "postings": 23,
+  "trades": 1,
+  "seen_in": [
+   "Health Care Aide (2026-1486)",
+   "Health Care Aide (2026-1485)",
+   "Health Care Aide (2026-1422)",
+   "Health Care Aide (2026-1487)"
+  ]
+ },
+ {
+  "phrase": "design standards",
+  "postings": 23,
+  "trades": 7,
+  "seen_in": [
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Senior Software Engineer",
+   "Staff Software Engineer, Frontend (Decisions Orchestration) ",
+   "Staff Software Engineer, Backend (Ledger Engineering)"
+  ]
+ },
+ {
+  "phrase": "Senior Advisor",
+  "postings": 23,
+  "trades": 3,
+  "seen_in": [
+   "Senior Advisor, Government Relations (British Columbia and Yukon)",
+   "Senior Advisor, Risk management",
+   "Senior Advisor, P&C insurance",
+   "Senior Advisor, Claims"
+  ]
+ },
+ {
+  "phrase": "infrastructures technologiques",
+  "postings": 23,
+  "trades": 8,
+  "seen_in": [
+   "Analyste en exploitation et support bureautique sénior",
+   "Conseiller en infrastructures technologiques M365",
+   "Analyste en soutien des infrastructures technologiques senior",
+   "Administrateur de systèmes Windows"
+  ]
+ },
+ {
+  "phrase": "weld ferrous",
+  "postings": 23,
+  "trades": 7,
+  "seen_in": [
+   "welder",
+   "welder-assembler",
+   "welder, production line",
+   "lead welder"
+  ]
+ },
+ {
+  "phrase": "School Board",
+  "postings": 22,
+  "trades": 7,
+  "seen_in": [
+   "French as a Second Language Teacher, Long-Term Occasional Assignment",
+   "Semester 2 LTO - 2 Periods Guidance",
+   "Semester 2 LTO - 1 Period Gr. 9-10 Technology & The Skilled Trades (TAS)",
+   "Semester 2 LTO - 3 Periods Special Education - County Class S10 (Formerly Life Skills)"
+  ]
+ },
+ {
+  "phrase": "coordinated service",
+  "postings": 22,
+  "trades": 3,
+  "seen_in": [
+   "Chef de Partie - JOEY Eau Claire",
+   "Chef de Partie - JOEY Chinook",
+   "Chef de Partie - JOEY Bentall",
+   "Line Cook / Kitchen Leader - JOEY Bentall"
+  ]
+ },
+ {
+  "phrase": "Staff Engineer",
+  "postings": 22,
+  "trades": 5,
+  "seen_in": [
+   "Staff Engineer, Site Reliability",
+   "Senior / Staff Engineer, Applied AI (Float Intelligence)",
+   "Principal Engineer (AI, Office of the CEO)",
+   "Staff Engineer - AI Security"
+  ]
+ },
+ {
+  "phrase": "reconcile accounts",
+  "postings": 22,
+  "trades": 7,
+  "seen_in": [
+   "bookkeeper",
+   "Accounting technician",
+   "senior bookkeeper",
+   "budget officer"
+  ]
+ },
+ {
+  "phrase": "large code base",
   "postings": 21,
   "trades": 3,
   "seen_in": [
    "Senior Software Engineer, Backend (Capacity Modeling)",
-   "Senior Software Engineer, Fullstack (App Experience)",
+   "Software Engineer I, Backend ",
    "Senior Software Engineer",
-   "Senior Software Engineer, Backend (Consumer)"
+   "Senior Machine Learning Engineer (Fraud)"
   ]
  },
  {
-  "phrase": "keep track",
+  "phrase": "Dry cleaning",
   "postings": 21,
-  "trades": 5,
+  "trades": 7,
   "seen_in": [
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Closing Line Cook - LOCAL Public Eatery, Gastown",
-   "Chef de Partie - LOCAL Public Eatery, Kitsilano",
-   "Bilingual Strategic Cuisines Account Executive (Mandarin) - Vancouver, BC"
+   "Laundry Attendant",
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver"
   ]
  },
  {
-  "phrase": "aforementioned groups",
+  "phrase": "Senior Analyst",
   "postings": 21,
   "trades": 4,
   "seen_in": [
-   "Teaching Assistant MPHA 5P11 Winter D5",
-   "Lab Demonstrator ERSC 4P05 Winter D3-2",
-   "Teaching Assistant MPHA 5P04 Winter D5",
-   "Teaching Assistant MPHA 5P02 Winter D5"
+   "Senior Analyst, Finance",
+   "Senior Analyst, Commercial QA (12 month contract)",
+   "Senior Analyst",
+   "Senior Analyst, Procurement (13-month Fixed Term Contract)"
   ]
  },
  {
-  "phrase": "credit card products",
+  "phrase": "remittance forms",
   "postings": 21,
   "trades": 7,
   "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
+   "bookkeeper",
+   "senior bookkeeper",
+   "budget officer",
+   "accounting technician"
   ]
  },
  {
-  "phrase": "product authority inside",
+  "phrase": "contribution forms",
   "postings": 21,
   "trades": 7,
   "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
+   "bookkeeper",
+   "senior bookkeeper",
+   "budget officer",
+   "accounting technician"
   ]
  },
  {
-  "phrase": "leave customers feeling",
+  "phrase": "recording financial transactions",
   "postings": 21,
   "trades": 7,
   "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
+   "bookkeeper",
+   "senior bookkeeper",
+   "budget officer",
+   "accounting technician"
   ]
  },
  {
-  "phrase": "Safeguard customer data",
-  "postings": 21,
-  "trades": 7,
+  "phrase": "tech talks",
+  "postings": 20,
+  "trades": 3,
   "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Senior Software Engineer",
+   "Staff Software Engineer, Frontend (Decisions Orchestration) ",
+   "Staff Software Engineer, Backend (Ledger Engineering)"
   ]
  },
  {
-  "phrase": "surpass personal",
-  "postings": 21,
-  "trades": 7,
-  "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
-  ]
- },
- {
-  "phrase": "client brand",
-  "postings": 21,
-  "trades": 7,
-  "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
-  ]
- },
- {
-  "phrase": "memorable interactions",
-  "postings": 21,
-  "trades": 7,
-  "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
-  ]
- },
- {
-  "phrase": "engagement style",
-  "postings": 21,
-  "trades": 7,
-  "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
-  ]
- },
- {
-  "phrase": "productive partnerships",
-  "postings": 21,
-  "trades": 7,
-  "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
-  ]
- },
- {
-  "phrase": "store staff",
-  "postings": 21,
-  "trades": 7,
-  "seen_in": [
-   "Retail Sales Representative-Timmins",
-   "Credit Card Sales Representative- Mississauga",
-   "Credit Card Sales Representative - Regina (SK)",
-   "Field Sales Representative- (Full-Time/Part-Time) - Peterborough,"
-  ]
- },
- {
-  "phrase": "leading brands",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "handle objections",
-  "postings": 21,
-  "trades": 6,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Dealership Success Manager",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON"
-  ]
- },
- {
-  "phrase": "food order summaries",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "special diet trays",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "plan cafeteria menus",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "order ingredients",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "chef according",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "food trolleys",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "hospital patients",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "food service supervisor",
-   "restaurant supervisor",
-   "unit supervisor - food services",
-   "kitchen supervisor"
-  ]
- },
- {
-  "phrase": "Senior Specialist",
-  "postings": 21,
-  "trades": 5,
-  "seen_in": [
-   "Senior Specialist, Supplier Strategy & Integration",
-   "Senior Specialist Sales Engineer, ZT Branch",
-   "Spécialiste principal(e), Projets nationaux d’infrastructure/Senior Specialist, National Infrastructure Projects",
-   "Senior Specialist, Platform Operations & Observability/Spécialiste principal des opérations de plateforme et de l’observabilité"
-  ]
- },
- {
-  "phrase": "Forward Deployed Engineer",
-  "postings": 21,
+  "phrase": "quality code",
+  "postings": 20,
   "trades": 4,
   "seen_in": [
-   "Forward Deployed Engineer, Agentic Platform",
-   "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
-   "Forward Deployed Engineer, AI Products",
-   "Forward Deployed Engineer (FDE) - GenAI / Agentic AI"
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+   "Senior Software Engineer",
+   "Staff Software Engineer, Frontend (Decisions Orchestration) "
   ]
  },
  {
-  "phrase": "perfect fit",
-  "postings": 21,
-  "trades": 5,
+  "phrase": "easily understood",
+  "postings": 20,
+  "trades": 3,
   "seen_in": [
-   "Seasonal Sales Associate (Toronto Premium Outlets)",
-   "Learning & Development Business Partner | Remote",
-   "Seasonal Sales Associate (Westboro)",
-   "Seasonal Sales Associate (Polo Park)"
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Software Engineer I, Backend ",
+   "Senior Software Engineer",
+   "Staff Software Engineer, Frontend (Decisions Orchestration) "
   ]
  },
  {
-  "phrase": "Service Leader",
-  "postings": 21,
-  "trades": 4,
+  "phrase": "office administrator",
+  "postings": 20,
+  "trades": 1,
   "seen_in": [
-   "Shift Leader - LOCAL Public Eatery, Sherwood Park",
-   "Shift Leader - LOCAL Public Eatery, Penticton",
-   "Restaurant Manager - LOCAL Public Eatery, Sherwood Park",
-   "Restaurant Manager - LOCAL Public Eatery, Kitsilano"
+   "office administrator",
+   "Office Administrator"
   ]
  },
  {
-  "phrase": "Early Childhood",
+  "phrase": "Guest Service Leader",
   "postings": 20,
   "trades": 2,
   "seen_in": [
-   "Early Childhood Sports Coach",
-   "early childhood educator (ECE) assistant",
-   "Early Childhood Educator",
-   "early childhood educator (ECE)"
+   "Host / Hostess / Guest Service Leader - JOEY Yorkdale",
+   "Host / Hostess / Guest Service Leader - JOEY Barlow",
+   "Host / Hostess / Guest Service Leader - JOEY Don Mills",
+   "Host / Hostess / Guest Service Leader - JOEY Bell Tower"
   ]
  },
  {
-  "phrase": "residency training",
-  "postings": 20,
-  "trades": 3,
-  "seen_in": [
-   "Licensed Physician (MD/DO) - Freelance AI Trainer",
-   "Physician (MD/DO) - Medical AI Evaluation",
-   "Physician (MD/DO) - Put Medical AI to the Test, Remote",
-   "Physician Reviewer (MD/DO) - Medical AI Evaluation"
-  ]
- },
- {
-  "phrase": "Account Director",
-  "postings": 20,
-  "trades": 3,
-  "seen_in": [
-   "Directeur·trice de comptes / Account Director",
-   "Account Director for SaaS Solution | REMOTE (Vancouver)",
-   "Account Director, Social Media",
-   "Implementation Consultant | REMOTE (Ontario)"
-  ]
- },
- {
-  "phrase": "share wins",
-  "postings": 20,
-  "trades": 5,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "Solutions Architect",
+  "phrase": "exceptional dining",
   "postings": 20,
   "trades": 4,
   "seen_in": [
-   "Solutions Architect",
-   "Senior Specialist Sales Engineer, ZT Branch",
-   "Solutions Architect (Insurance) - Fully Remote",
-   "Solutions Architect, AI/ML"
-  ]
- },
- {
-  "phrase": "safety focused",
-  "postings": 20,
-  "trades": 6,
-  "seen_in": [
-   "School Bus Driver St. Thomas",
-   "School Bus Driver (Part-Time) - West Ottawa Region",
-   "School Bus Driver - York Region",
-   "Civil Equipment Operator (NORPAC Construction)"
-  ]
- },
- {
-  "phrase": "solutions personnalisées",
-  "postings": 20,
-  "trades": 5,
-  "seen_in": [
-   "Agent·e de ventes",
-   "Agent·e de ventes, Saint-Bruno",
-   "Agent·e de ventes, Place Laurier",
-   "Analyste en planification financière"
-  ]
- },
- {
-  "phrase": "changing situations",
-  "postings": 20,
-  "trades": 6,
-  "seen_in": [
-   "Sales Coordinator (Montreal) / Coordonnateur(trice) des ventes (Montréal)",
-   "Seasonal Ambassador - Coquitlam Centre",
-   "Kitchen Assistant Lead",
-   "Seasonal Ambassador - Cross Iron Mills"
-  ]
- },
- {
-  "phrase": "Automotive Service Technician",
-  "postings": 20,
-  "trades": 6,
-  "seen_in": [
-   "Fork Lift Technician",
-   "Journeyman Automotive Service Technician",
-   "automotive service technician",
-   "Journeyman (Red-Seal) Automotive Service Technician - Destination Honda Burnaby"
+   "Host / Hostess / Guest Service Leader - JOEY Barlow",
+   "Server - JOEY Bentall",
+   "Server / Server Liaison - JOEY Crowfoot",
+   "Server - JOEY Kenaston"
   ]
  },
  {
@@ -3113,190 +2583,714 @@
   ]
  },
  {
-  "phrase": "articulating technical constraints",
+  "phrase": "Sushi Chef",
   "postings": 19,
   "trades": 2,
   "seen_in": [
-   "Senior Software Engineer, Backend (Capacity Modeling)",
-   "Senior Software Engineer, Fullstack (App Experience)",
-   "Senior Software Engineer",
-   "Senior Software Engineer, Backend (Consumer)"
+   "Sushi Chef - JOEY Bentall",
+   "Sushi Chef - JOEY Burnaby",
+   "General Application Form - JOEY Don Mills",
+   "General Application Form - JOEY Sherway Gardens"
   ]
  },
  {
-  "phrase": "intrigues guests",
+  "phrase": "personne retenue contribuera",
+  "postings": 19,
+  "trades": 6,
+  "seen_in": [
+   "Administrateur de bases de données IDMS",
+   "Programmeur(euse) senior BackEnd C# / .NET Core",
+   "Administrateur de bases de données PostgreSQL",
+   "Conseiller en architecture logicielle senior Web"
+  ]
+ },
+ {
+  "phrase": "genuine connections",
   "postings": 19,
   "trades": 3,
   "seen_in": [
-   "Line Cook / Prep Cook - LOCAL Public Eatery, River District",
-   "Closing Line Cook - LOCAL Public Eatery, Gastown",
-   "Chef de Partie - LOCAL Public Eatery, Kitsilano",
-   "Line Cook / Prep Cook - LOCAL Public Eatery, Sherwood Park"
+   "General Application Form - JOEY Kenaston",
+   "General Application Form - JOEY Coquitlam",
+   "General Application Form - JOEY South Common",
+   "IT Portfolio Manager"
+  ]
+ },
+ {
+  "phrase": "private home",
+  "postings": 19,
+  "trades": 2,
+  "seen_in": [
+   "child caregiver - private home",
+   "child care provider - private home"
+  ]
+ },
+ {
+  "phrase": "Shift Leader",
+  "postings": 19,
+  "trades": 4,
+  "seen_in": [
+   "Shift Leader - JOEY Yorkdale",
+   "Shift Leader - JOEY Sherway Gardens",
+   "Shift Leader - JOEY Burnaby",
+   "Shift Leader - JOEY Crowfoot"
+  ]
+ },
+ {
+  "phrase": "heavy construction",
+  "postings": 19,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "Heavy Equipment Mechanic Foreman."
+  ]
+ },
+ {
+  "phrase": "JOEY specifications",
+  "postings": 19,
+  "trades": 4,
+  "seen_in": [
+   "Line Cook / Kitchen Leader - JOEY Bentall",
+   "Grill Cook - JOEY Chinook",
+   "Line Cook / Prep Cook - JOEY Eau Claire",
+   "Grill Cook - JOEY Barlow"
+  ]
+ },
+ {
+  "phrase": "Educate patients concerning",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "schedule patient appointments",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "remove temporary crowns",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "preliminary impressions",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "diagnostic casts",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "remove sutures",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "desensitizing agents",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "topical anaesthetic",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "anticariogenic agents",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "coronal whitening",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "remove rubber",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "pulp vitality",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "periodontal screening",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "dental assistant",
+   "certified dental assistant",
+   "Certified intra-oral dental assistant",
+   "registered dental assistant"
+  ]
+ },
+ {
+  "phrase": "exceptional people",
+  "postings": 18,
+  "trades": 5,
+  "seen_in": [
+   "General Application Form - JOEY Kenaston",
+   "General Application Form - JOEY Coquitlam",
+   "General Application Form - JOEY South Common",
+   "General Application Form - JOEY Crowfoot"
+  ]
+ },
+ {
+  "phrase": "interview questions",
+  "postings": 18,
+  "trades": 3,
+  "seen_in": [
+   "Semester 2 LTO - 2 Periods Guidance",
+   "Semester 2 LTO - 1 Period Gr. 9-10 Technology & The Skilled Trades (TAS)",
+   "Semester 2 LTO - 3 Periods Special Education - County Class S10 (Formerly Life Skills)",
+   "Semester 2 LTO - 3 Periods I/S Family Studies"
+  ]
+ },
+ {
+  "phrase": "Server Liaison",
+  "postings": 18,
+  "trades": 4,
+  "seen_in": [
+   "Server Liaison - JOEY King Street",
+   "Host / Hostess / Server Liaison - JOEY Lansdowne",
+   "Server Liaison - JOEY Kelowna",
+   "Server / Server Liaison - JOEY Crowfoot"
+  ]
+ },
+ {
+  "phrase": "Service Bus",
+  "postings": 18,
+  "trades": 5,
+  "seen_in": [
+   "Architecte logiciel - Microservices / API / Azure",
+   "Architecte infonuagique Azure",
+   "Programmeur(euse) FullStack Angular / C# .NET Core - Azure",
+   "Programmeur(euse) senior BackEnd C# / .NET Core"
+  ]
+ },
+ {
+  "phrase": "Diagnose faults",
+  "postings": 18,
+  "trades": 5,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "Record information",
+  "postings": 18,
+  "trades": 6,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "store supervisor",
+  "postings": 18,
+  "trades": 1,
+  "seen_in": [
+   "retail store supervisor",
+   "Retail store supervisor"
+  ]
+ },
+ {
+  "phrase": "articulating technical constraints",
+  "postings": 17,
+  "trades": 2,
+  "seen_in": [
+   "Senior Software Engineer, Backend (Capacity Modeling)",
+   "Senior Software Engineer",
+   "Software Engineer II, Fullstack (Zero to One Labs)",
+   "Senior Software Engineer, Backend (Continuous Delivery)"
+  ]
+ },
+ {
+  "phrase": "Simcoe County District",
+  "postings": 17,
+  "trades": 2,
+  "seen_in": [
+   "Semester 2 LTO - 2 Periods Guidance",
+   "Semester 2 LTO - 1 Period Gr. 9-10 Technology & The Skilled Trades (TAS)",
+   "Semester 2 LTO - 3 Periods Special Education - County Class S10 (Formerly Life Skills)",
+   "Semester 2 LTO - 3 Periods I/S Family Studies"
+  ]
+ },
+ {
+  "phrase": "Assignment Details",
+  "postings": 17,
+  "trades": 2,
+  "seen_in": [
+   "Semester 2 LTO - 2 Periods Guidance",
+   "Semester 2 LTO - 1 Period Gr. 9-10 Technology & The Skilled Trades (TAS)",
+   "Semester 2 LTO - 3 Periods Special Education - County Class S10 (Formerly Life Skills)",
+   "Semester 2 LTO - 3 Periods I/S Family Studies"
+  ]
+ },
+ {
+  "phrase": "interview responses",
+  "postings": 17,
+  "trades": 2,
+  "seen_in": [
+   "Semester 2 LTO - 2 Periods Guidance",
+   "Semester 2 LTO - 1 Period Gr. 9-10 Technology & The Skilled Trades (TAS)",
+   "Semester 2 LTO - 3 Periods Special Education - County Class S10 (Formerly Life Skills)",
+   "Semester 2 LTO - 3 Periods I/S Family Studies"
+  ]
+ },
+ {
+  "phrase": "count features",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "AI Speech Tester (French native speaker - Canada regional variant)",
+   "Data collector / Driver in Toronto, ON",
+   "Driver / Data Collector in New Glasgow, Canada",
+   "Data collector / Driver in Ottawa, ON"
+  ]
+ },
+ {
+  "phrase": "record speech",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "AI Speech Tester (French native speaker - Canada regional variant)",
+   "Data collector / Driver in Toronto, ON",
+   "Driver / Data Collector in New Glasgow, Canada",
+   "Data collector / Driver in Ottawa, ON"
+  ]
+ },
+ {
+  "phrase": "store supplies",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "Kitchen helper",
+   "kitchen helper",
+   "cook's helper",
+   "Class 3 Straight Truck Driver"
+  ]
+ },
+ {
+  "phrase": "Test repaired equipment",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "detect faults",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "determine extent",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "Service attachments",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "tillage equipment",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "side booms",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "attach components",
+  "postings": 17,
+  "trades": 4,
+  "seen_in": [
+   "heavy equipment mechanic",
+   "farm equipment mechanic",
+   "heavy-duty equipment mechanic",
+   "agricultural equipment technician"
+  ]
+ },
+ {
+  "phrase": "Non Union GSS Rate",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "Therapy Assistant (2026-0010)",
+   "Food Services Assistant (2026-1459)",
+   "Therapy Assistant (2026-1230)",
+   "Unit Clerk (2026-1491)"
+  ]
+ },
+ {
+  "phrase": "front door",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "Host / Hostess / Guest Service Leader - JOEY Barlow",
+   "Architecte infonuagique Azure",
+   "Host / Hostess / Guest Service Leader - JOEY Bell Tower",
+   "Host / Hostess / Guest Service Leader - JOEY Sherwood Park"
+  ]
+ },
+ {
+  "phrase": "Plan delivery travel schedules",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "telephone directories",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "service routes",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "established routes",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "vehicle mileage",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "fuel costs",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "problems encountered",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "delivered goods",
+  "postings": 17,
+  "trades": 5,
+  "seen_in": [
+   "parcel delivery driver",
+   "delivery truck driver",
+   "delivery driver",
+   "pizza delivery driver"
+  ]
+ },
+ {
+  "phrase": "JOEY plays",
+  "postings": 17,
+  "trades": 3,
+  "seen_in": [
+   "Line Cook / Kitchen Leader - JOEY Bentall",
+   "Grill Cook - JOEY Chinook",
+   "Line Cook / Prep Cook - JOEY Eau Claire",
+   "Grill Cook - JOEY Barlow"
+  ]
+ },
+ {
+  "phrase": "think bigger",
+  "postings": 16,
+  "trades": 3,
+  "seen_in": [
+   "General Application Form - JOEY Kenaston",
+   "General Application Form - JOEY Coquitlam",
+   "General Application Form - JOEY South Common",
+   "General Application Form - JOEY Crowfoot"
+  ]
+ },
+ {
+  "phrase": "hiring exceptional people",
+  "postings": 16,
+  "trades": 5,
+  "seen_in": [
+   "Senior Research Scientist, Model Evaluation",
+   "Senior Member of Technical Staff, Safety and Security for Agents",
+   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+   "VP of Sales - Public Sector"
+  ]
+ },
+ {
+  "phrase": "mop floors",
+  "postings": 16,
+  "trades": 4,
+  "seen_in": [
+   "kitchen helper",
+   "Cleaner",
+   "Kitchen General Helper - Mackenzie Richmond Hill Hospital Busy Retail Food Site: (0087198005)",
+   "cook's helper"
+  ]
+ },
+ {
+  "phrase": "Server Liaisons",
+  "postings": 16,
+  "trades": 2,
+  "seen_in": [
+   "Server - JOEY Bentall",
+   "Server - JOEY Kenaston",
+   "General Application Form - JOEY Don Mills",
+   "Server - JOEY Barlow"
+  ]
+ },
+ {
+  "phrase": "Forward Deployed Engineer",
+  "postings": 16,
+  "trades": 3,
+  "seen_in": [
+   "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
+   "Forward Deployed Engineer – Digital, Data & AI",
+   "Forward Deployed Engineer - Language Models",
+   "Forward Deployed Engineer, Infrastructure Specialist (Canada)"
+  ]
+ },
+ {
+  "phrase": "Senior Engineering Manager",
+  "postings": 16,
+  "trades": 2,
+  "seen_in": [
+   "Senior Engineering Manager, Storage Execution",
+   "Senior Engineering Manager, OLO",
+   "Senior Engineering Manager, Grafana AI | Canada | Remote",
+   "Senior Engineering Manager - Brand"
+  ]
+ },
+ {
+  "phrase": "Bring Genuine Warmth",
+  "postings": 15,
+  "trades": 2,
+  "seen_in": [
+   "General Application Form - JOEY Kenaston",
+   "General Application Form - JOEY Coquitlam",
+   "General Application Form - JOEY South Common",
+   "General Application Form - JOEY Crowfoot"
+  ]
+ },
+ {
+  "phrase": "office locations listed",
+  "postings": 15,
+  "trades": 4,
+  "seen_in": [
+   "Senior Research Scientist, Model Evaluation",
+   "Senior Member of Technical Staff, Safety and Security for Agents",
+   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+   "VP of Sales - Public Sector"
+  ]
+ },
+ {
+  "phrase": "please check",
+  "postings": 15,
+  "trades": 4,
+  "seen_in": [
+   "Senior Research Scientist, Model Evaluation",
+   "Senior Member of Technical Staff, Safety and Security for Agents",
+   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+   "VP of Sales - Public Sector"
   ]
  },
  {
   "phrase": "location listed",
-  "postings": 19,
-  "trades": 6,
+  "postings": 15,
+  "trades": 4,
   "seen_in": [
    "Senior Research Scientist, Model Evaluation",
-   "Member of Technical Staff, Data Analysis and Evaluation",
    "Senior Member of Technical Staff, Safety and Security for Agents",
-   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)"
+   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+   "VP of Sales - Public Sector"
   ]
  },
  {
   "phrase": "alignment expected",
-  "postings": 19,
-  "trades": 6,
+  "postings": 15,
+  "trades": 4,
   "seen_in": [
    "Senior Research Scientist, Model Evaluation",
-   "Member of Technical Staff, Data Analysis and Evaluation",
    "Senior Member of Technical Staff, Safety and Security for Agents",
-   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)"
+   "Member of Technical Staff - Post-Training (Reinforcement Learning & Generalization)",
+   "VP of Sales - Public Sector"
   ]
  },
  {
-  "phrase": "re gaining confidence",
-  "postings": 19,
-  "trades": 4,
+  "phrase": "alcohol service",
+  "postings": 15,
+  "trades": 3,
   "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
+   "Restaurant Manager - JOEY Kenaston",
+   "Bartender - JOEY Burrard",
+   "Server / Bartender - JOEY Sherwood Park",
+   "Restaurant Manager - JOEY Bell Tower"
   ]
  },
  {
-  "phrase": "Introduce Bell Internet",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "Puulse partners",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "latest promotions",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "people find",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "best internet",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "mobile plan",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "customers face",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "right services",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "Enjoy talking",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "handle hearing",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Entry-Level Sales Representative | Sault St. Marie, ON",
-   "Entry-Level Sales Representative | Winnipeg, MB",
-   "Direct Sales Representative | Kingston, ON",
-   "Customer Sales Representative | North York, ON"
-  ]
- },
- {
-  "phrase": "larger projects",
-  "postings": 19,
-  "trades": 4,
-  "seen_in": [
-   "Future Leaders Program – Management Trainee",
-   "Senior Software Engineer, Fullstack (App Experience)",
-   "Electrical Engineer - Traffic Signal",
-   "Software Engineer II, Fullstack (Contact Channels)"
-  ]
- },
- {
-  "phrase": "participant activement",
-  "postings": 19,
+  "phrase": "escalating concerns",
+  "postings": 15,
   "trades": 5,
   "seen_in": [
-   "Agent·e de ventes",
-   "Agent·e de ventes, Saint-Bruno",
-   "Agent·e de ventes, Place Laurier",
-   "Programmeur(euse)-analyste, Base de données et BI"
+   "Chef de Partie - JOEY Eau Claire",
+   "Chef de Partie - JOEY Chinook",
+   "Chef de Partie - JOEY Bentall",
+   "Chef de Partie - JOEY Mayfield"
   ]
  }
 ]
