@@ -1,56 +1,44 @@
 {
  "summary": {
-  "updatedAt": "2026-12-24T17:40:12.755Z",
-  "total": 13618,
-  "totalBefore": 14574,
+  "updatedAt": "2026-12-25T17:39:51.904Z",
+  "total": 13535,
+  "totalBefore": 13618,
   "boilerplate": {
-   "postings": 6042,
-   "lines": 45972,
-   "wordsShare": 23.7
+   "postings": 6271,
+   "lines": 47457,
+   "wordsShare": 23.9
   },
-  "old90": 22,
-  "old365": 520,
-  "working": 12,
-  "partly": 3,
-  "broken": 0,
+  "old90": 21,
+  "old365": 518,
+  "working": 13,
+  "partly": 1,
+  "broken": 1,
   "off": 2
  },
  "rows": [
   {
-   "source": "Job Bank",
-   "status": "partly",
-   "jobs": 1683,
-   "before": 1819,
-   "change": -136,
-   "failed": 1,
+   "source": "Workable jobs",
+   "status": "broken",
+   "jobs": 0,
+   "before": 200,
+   "change": -200,
+   "failed": 2,
    "error": "",
-   "onSite": 1468,
-   "old90": 0,
-   "medianText": 0
+   "onSite": 1025,
+   "old90": 74,
+   "medianText": 2095
   },
   {
    "source": "Workday",
    "status": "partly",
-   "jobs": 774,
-   "before": 1353,
-   "change": -579,
-   "failed": 72,
+   "jobs": 1309,
+   "before": 774,
+   "change": 535,
+   "failed": 49,
    "error": "HTTP 429",
-   "onSite": 694,
-   "old90": 8,
-   "medianText": 3493
-  },
-  {
-   "source": "Workable jobs",
-   "status": "partly",
-   "jobs": 200,
-   "before": 200,
-   "change": 0,
-   "failed": 2,
-   "error": "",
-   "onSite": 1186,
-   "old90": 71,
-   "medianText": 2263
+   "onSite": 1167,
+   "old90": 7,
+   "medianText": 3908
   },
   {
    "source": "Job Bank open data",
@@ -67,110 +55,122 @@
   {
    "source": "Adzuna",
    "status": "working",
-   "jobs": 3719,
-   "before": 3714,
-   "change": 5,
+   "jobs": 3699,
+   "before": 3719,
+   "change": -20,
    "failed": 0,
    "error": "",
-   "onSite": 2853,
+   "onSite": 2828,
    "old90": 0,
    "medianText": 500
   },
   {
    "source": "SmartRecruiters",
    "status": "working",
-   "jobs": 3065,
-   "before": 3072,
-   "change": -7,
+   "jobs": 3062,
+   "before": 3065,
+   "change": -3,
    "failed": 0,
    "error": "",
-   "onSite": 2345,
+   "onSite": 2338,
    "old90": 25,
-   "medianText": 2177
+   "medianText": 2191
   },
   {
    "source": "Workable",
    "status": "working",
    "jobs": 2073,
-   "before": 2071,
-   "change": 2,
+   "before": 2073,
+   "change": 0,
    "failed": 0,
    "error": "",
-   "onSite": 1186,
-   "old90": 71,
-   "medianText": 2263
+   "onSite": 1025,
+   "old90": 74,
+   "medianText": 2095
   },
   {
    "source": "Greenhouse",
    "status": "working",
-   "jobs": 1684,
-   "before": 1692,
-   "change": -8,
+   "jobs": 1686,
+   "before": 1684,
+   "change": 2,
    "failed": 0,
    "error": "",
-   "onSite": 1525,
-   "old90": 31,
-   "medianText": 4190
+   "onSite": 1526,
+   "old90": 30,
+   "medianText": 4189
+  },
+  {
+   "source": "Job Bank",
+   "status": "working",
+   "jobs": 1363,
+   "before": 1683,
+   "change": -320,
+   "failed": 0,
+   "error": "",
+   "onSite": 1152,
+   "old90": 0,
+   "medianText": 0
   },
   {
    "source": "Lever",
    "status": "working",
-   "jobs": 1096,
-   "before": 1124,
-   "change": -28,
+   "jobs": 1048,
+   "before": 1096,
+   "change": -48,
    "failed": 0,
    "error": "",
-   "onSite": 1043,
-   "old90": 33,
-   "medianText": 3938
+   "onSite": 995,
+   "old90": 35,
+   "medianText": 3769
   },
   {
    "source": "Jooble",
    "status": "working",
-   "jobs": 931,
-   "before": 930,
-   "change": 1,
+   "jobs": 928,
+   "before": 931,
+   "change": -3,
    "failed": 0,
    "error": "",
-   "onSite": 396,
-   "old90": 5,
+   "onSite": 390,
+   "old90": 4,
    "medianText": 275
   },
   {
    "source": "Ashby",
    "status": "working",
-   "jobs": 781,
-   "before": 779,
-   "change": 2,
+   "jobs": 784,
+   "before": 781,
+   "change": 3,
    "failed": 0,
    "error": "",
-   "onSite": 777,
+   "onSite": 780,
    "old90": 26,
-   "medianText": 4421
+   "medianText": 4420
   },
   {
    "source": "BambooHR",
    "status": "working",
-   "jobs": 743,
-   "before": 757,
-   "change": -14,
+   "jobs": 744,
+   "before": 743,
+   "change": 1,
    "failed": 0,
    "error": "",
-   "onSite": 693,
+   "onSite": 694,
    "old90": 34,
-   "medianText": 4248
+   "medianText": 4257
   },
   {
    "source": "Breezy",
    "status": "working",
-   "jobs": 509,
-   "before": 520,
-   "change": -11,
+   "jobs": 511,
+   "before": 509,
+   "change": 2,
    "failed": 0,
    "error": "",
-   "onSite": 330,
+   "onSite": 332,
    "old90": 6,
-   "medianText": 1684
+   "medianText": 1703
   },
   {
    "source": "Recruitee",
@@ -188,8 +188,8 @@
    "source": "Teamtailor",
    "status": "working",
    "jobs": 133,
-   "before": 130,
-   "change": 3,
+   "before": 133,
+   "change": 0,
    "failed": 0,
    "error": "",
    "onSite": 115,
@@ -221,5 +221,7 @@
    "medianText": null
   }
  ],
- "alerts": []
+ "alerts": [
+  "Workable jobs brought nothing this time (200 postings the run before)."
+ ]
 }
