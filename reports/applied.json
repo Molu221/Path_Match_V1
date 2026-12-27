@@ -1,41 +1,43 @@
 {
- "at": "2026-12-20T15:35:02.878Z",
+ "at": "2026-12-27T16:38:20.280Z",
  "boards": {
   "workable": [
-   "kognitive-sales-solutions"
-  ],
-  "greenhouse": [
-   "bgbx",
-   "bradken",
-   "purposemed",
-   "axon",
-   "grafanalabs"
+   "solution-sft"
   ],
   "bamboohr": [
-   "volatus",
-   "ajmenvironmental",
-   "terrestrialenergy",
-   "broadway",
-   "eaglebuilderslp",
-   "facetofacegames",
-   "estruxture",
-   "inuvialuit",
-   "linmac",
-   "makespace",
-   "minga",
-   "vendasta"
+   "coast",
+   "canadasoccer",
+   "catalera",
+   "centurion",
+   "protocase",
+   "abcellera"
   ],
-  "lever": [
-   "okanagan"
-  ],
-  "breezy": [
-   "spark-power",
-   "google"
+  "ashby": [
+   "paradox",
+   "geoforce",
+   "jane",
+   "ourritual",
+   "wrapbook"
   ],
   "smartrecruiters": [
-   "sapitbusinesssysteme",
-   "pilotcompany",
-   "scalian"
+   "manitoulingroupofcompanies",
+   "medfar",
+   "cityofmission",
+   "wcginternationalconsultantsltd",
+   "alten"
+  ],
+  "greenhouse": [
+   "monks",
+   "teknema",
+   "abcellera"
+  ],
+  "lever": [
+   "achievers",
+   "kabam"
+  ],
+  "teamtailor": [
+   "centurion",
+   "woodgreen"
   ]
  },
  "workday": [],
